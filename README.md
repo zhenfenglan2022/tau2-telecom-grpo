@@ -108,16 +108,23 @@
 训练用 TRL 1.17.1 的 `GRPOTrainer`，一局怎么跑由项目自己的多轮循环管：模型写一轮、tau2 的环境执行工具、照评测协议判断结束，再把整局的 token、遮罩和奖励交给 TRL 算损失。
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 360}}}%%
 flowchart LR
-  A["tau2 telecom 2,285 题"] --> B["split_core.py 划分<br/>测试 40 · 留出 100 · 隔离 1 · 训练池 2,144"]
-  B --> C["摸底：每题 8 局<br/>有成有败的 105 题进训练清单"]
-  C --> D["rollout.py 多轮循环<br/>vLLM 采样 ↔ env_core.py 执行工具、判结束"]
-  D --> E["TRL GRPOTrainer<br/>组内优势 · DAPO 损失 · token_truncate · β=0.001"]
-  E -->|每步同步权重| D
-  E --> F["checkpoint-20 = T02"]
-  F --> G["run_tau2.py 评测<br/>vLLM 服务 + tau2 solo"]
-  G --> H["eval_report.py / evalstats.py<br/>pass^k · 按题配对 bootstrap"]
-  G --> I["事后审计 R1 · R2 · R3<br/>audit_tables.py"]
+  subgraph T["训练"]
+    direction TB
+    A["tau2 telecom 2,285 题"] --> B["split_core.py 划分<br/>测试 40 · 留出 100 · 隔离 1 · 训练池 2,144"]
+    B --> C["摸底：每题 8 局<br/>有成有败的 105 题进训练清单"]
+    C --> D["rollout.py 多轮循环<br/>vLLM 采样 ↔ env_core.py 执行工具、判结束"]
+    D --> E["TRL GRPOTrainer<br/>组内优势 · DAPO 损失<br/>token_truncate · β=0.001"]
+    E -->|每步同步权重| D
+  end
+  subgraph V["评测与审计"]
+    direction TB
+    F["checkpoint-20 = T02"] --> G["run_tau2.py 评测<br/>vLLM 服务 + tau2 solo"]
+    G --> H["eval_report.py<br/>evalstats.py<br/>pass^k · 按题配对 bootstrap"]
+    G --> I["事后审计 R1 · R2 · R3<br/>audit_tables.py"]
+  end
+  T --> V
 ```
 
 | 项 | 设置 |
