@@ -46,7 +46,7 @@ from collections import Counter, defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from evalstats import paired_bootstrap_diff_ci, success_counts  # noqa: E402
-from load_results import episode_row, raw_choice, results_path  # noqa: E402
+from load_results import episode_row, raw_choice, results_path, trial_problems  # noqa: E402
 
 TRANSFER = "transfer_to_human_agents"
 # tau2 989d3285 里修法是 None 的三种故障。新版 tau2 加了别的，这里要跟着加。
@@ -136,8 +136,9 @@ def read_run(path):
     return rpath, want, listed, per_task
 
 
-def check_complete(rpath, want, listed, per_task):
-    """清单上每道题都该有 want 局，清单外不该有局。不齐就停下。"""
+def check_complete(rpath, want, listed, per_task, trials=None):
+    """清单上每道题都该有 want 局，清单外不该有局。不齐就停下。
+    给了 trials（题号 → 每局的 trial）时，再核编号：同一局记了两次，局数也可能对得上。"""
     if not isinstance(want, int) or want < 1:
         sys.exit(f"停下：{rpath} 没记每题几次（num_trials={want!r}），核对不了局数")
     on_list = set(listed)
@@ -149,6 +150,10 @@ def check_complete(rpath, want, listed, per_task):
         sys.exit(f"停下：{rpath} 清单上 {len(listed)} 道题，每题该有 {want} 局。"
                  f"局数不对的 {len(wrong)} 道，清单外有局的 {len(extra)} 道：\n" + "\n".join(lines)
                  + "\n多半是评测中途断了、没续跑，续跑完再数。")
+    bad = trial_problems(trials or {}, want)
+    if bad:
+        sys.exit(f"停下：{rpath} 试次编号不对的题 {len(bad)} 道：\n" + "\n".join(f"  {t}：{s}" for t, s in bad)
+                 + "\n同一局记了两次，或编号越界；先查清结果文件再数。")
 
 
 def won(row):
@@ -201,8 +206,8 @@ def main():
     if len(args.runs) > 2:
         p.error("最多两个运行")
     loaded = [read_run(r) for r in args.runs]
-    for item in loaded:
-        check_complete(*item)
+    for rpath, want, listed, per_task in loaded:
+        check_complete(rpath, want, listed, per_task, {t: [r["trial"] for r in rows] for t, rows in per_task.items()})
     labels = ["A：训练前", "B：训练后"] if len(loaded) == 2 else ["运行"]
     rates = []
     for label, item in zip(labels, loaded):

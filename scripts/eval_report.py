@@ -29,6 +29,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from load_results import (  # noqa: E402
     ENDINGS, NO_CALL_ENDINGS, NO_NOTES, RUNS_SUFFIX, SELF_STOP_ENDINGS, load_run, pad, protocol_summary, steps_label,
+    trial_problems,
 )
 
 try:
@@ -97,15 +98,23 @@ def check_complete(info, episodes, args):
     short = [t for t in order if have.get(t, 0) < (want or 0)]
     empty = [t for t in short if not have.get(t)]
     over = sorted(t for t in have if t not in listed or (want and have[t] > want))
+    trials = {}
+    for e in episodes:
+        trials.setdefault(e["task_id"], []).append(e["trial"])
+    bad_trials = trial_problems(trials, want) if isinstance(want, int) and want >= 1 else []
     if not isinstance(want, int) or want < 1:
         problem = f"results.json 没记每题几次（num_trials={want!r}），核对不了局数"
-    elif short or over:
+    elif short or over or bad_trials:
         parts = []
         if short:
             parts.append(f"缺局的题 {len(short)} 道（其中一局都没有的 {len(empty)} 道），例如 {short[:2]}")
         if over:
             parts.append(f"局数多出来、或不在题目清单里的题 {len(over)} 道，例如 {over[:2]}")
-        problem = (f"局数不齐：{len(order)} 道题 × 每题 {want} 次 = {len(order) * want} 局，实有 {len(episodes)} 局。"
+        if bad_trials:
+            parts.append(f"试次编号不对的题 {len(bad_trials)} 道，例如 "
+                         + "；".join(f"{t} 的 {s}" for t, s in bad_trials[:2]))
+        head = "局数不齐" if short or over else "试次编号不对"
+        problem = (f"{head}：{len(order)} 道题 × 每题 {want} 次 = {len(order) * want} 局，实有 {len(episodes)} 局。"
                    + "；".join(parts))
     else:
         return None

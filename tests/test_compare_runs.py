@@ -42,6 +42,26 @@ def test_first_difference_counts_from_one():
     assert cr.first_difference(cr.replies(a), cr.replies(b)) == 2
 
 
+def raw(content="", calls=()):
+    """vLLM 原样返回的一条回复，放进 raw_data。calls 是 (工具名, 参数的 JSON 文字)。"""
+    message = {"content": content,
+               "tool_calls": [{"id": "x", "type": "function", "function": {"name": n, "arguments": a}}
+                              for n, a in calls] or None}
+    return {"choices": [{"message": message, "finish_reason": "stop"}]}
+
+
+def test_last_turn_rewritten_to_stop_is_told_apart_by_the_raw_reply():
+    a = sim("t1", 0, [msg("hi"), dict(msg("###STOP###"), raw_data=raw("All set."))])
+    b = sim("t1", 0, [msg("hi"), dict(msg("###STOP###"), raw_data=raw("", [("done", "{}")]))])
+    assert cr.first_difference(cr.replies(a), cr.replies(b)) == 2
+
+
+def test_raw_reply_argument_order_does_not_matter():
+    a = sim("t1", 0, [dict(msg("", [("f", {"x": 1, "y": 2}, "i")]), raw_data=raw("", [("f", '{"x": 1, "y": 2}')]))])
+    b = sim("t1", 0, [dict(msg("", [("f", {"y": 2, "x": 1}, "j")]), raw_data=raw("", [("f", '{"y": 2, "x": 1}')]))])
+    assert cr.first_difference(cr.replies(a), cr.replies(b)) is None
+
+
 def test_tool_messages_are_not_compared():
     a = sim("t1", 0, [msg("hi"), tool("返回一")])
     b = sim("t1", 0, [msg("hi"), tool("返回二")])

@@ -27,6 +27,8 @@ TASKS=${3:-data/splits/test.txt}
 TRIALS=${4:-8}
 NAME=${SERVED_NAME:-qwen3.5-2b}
 PORT=${PORT:-8000}
+# 相对路径先补成绝对路径：tau2 会把相对的 --save-to 放到它自己的数据目录下，和这里查重、出报告读的就不是一处。
+case "$OUT" in /*) ;; *) OUT="$PWD/$OUT" ;; esac
 TAG=$(basename "$OUT")
 
 if [ ! -f scripts/run_tau2.py ]; then echo "[reproduce_eval] 请在仓库根目录跑" >&2; exit 2; fi
@@ -43,6 +45,12 @@ if [ "${ALLOW_TEST:-0}" = 1 ]; then ALLOW=(--allow-test); fi
 
 mkdir -p logs "$(dirname "$OUT")"
 SERVE_LOG="logs/vllm-serve-$TAG.txt"
+
+# 端口上已经有服务在答，就不起：否则新服务起不来，评测却会连到旧服务，评的就不是这份权重。
+if curl -s -o /dev/null --max-time 5 "http://127.0.0.1:$PORT/v1/models"; then
+  echo "[reproduce_eval] 端口 $PORT 上已经有服务在答：先关掉它，或用 PORT=别的端口" >&2
+  exit 2
+fi
 
 # setsid 让服务自成一个进程组，结束时连同它起的子进程一起关掉。
 setsid vllm serve "$MODEL" \
@@ -62,14 +70,21 @@ stop_server() {
 }
 trap stop_server EXIT
 
-echo "[reproduce_eval] 起服务：$MODEL，名字 $NAME，日志 $SERVE_LOG。最多等 20 分钟"
+echo "[reproduce_eval] 起服务：$MODEL，名字 $NAME，日志 $SERVE_LOG，输出到 $OUT。最多等 20 分钟"
 ready=0
 for _ in $(seq 1 240); do
-  if curl -sf "http://127.0.0.1:$PORT/v1/models" >/dev/null; then ready=1; break; fi
   if ! kill -0 "$SERVER" 2>/dev/null; then echo "[reproduce_eval] 服务没起来，看 $SERVE_LOG" >&2; exit 1; fi
+  if curl -sf "http://127.0.0.1:$PORT/v1/models" >/dev/null; then ready=1; break; fi
   sleep 5
 done
 if [ "$ready" != 1 ]; then echo "[reproduce_eval] 20 分钟还没就绪，看 $SERVE_LOG" >&2; exit 1; fi
+served=$(curl -sf "http://127.0.0.1:$PORT/v1/models" \
+  | python -c 'import json, sys; print(" ".join(m["id"] for m in json.load(sys.stdin)["data"]))') \
+  || { echo "[reproduce_eval] 读不出端口 $PORT 上服务的模型名，看 $SERVE_LOG" >&2; exit 1; }
+case " $served " in
+  *" $NAME "*) ;;
+  *) echo "[reproduce_eval] 端口 $PORT 上的服务报的模型名是「$served」，不是 $NAME" >&2; exit 1 ;;
+esac
 echo "[reproduce_eval] 服务就绪。权重精度：$(grep -m1 -o 'dtype=torch[.a-z0-9]*' "$SERVE_LOG" || echo 日志里没找到)"
 
 python scripts/run_tau2.py run \

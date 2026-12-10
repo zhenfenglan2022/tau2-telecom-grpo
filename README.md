@@ -182,7 +182,7 @@ hf download HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b --revision c78060103978b4c5d7f
 ALLOW_TEST=1 bash scripts/reproduce_eval.sh 模型目录 ~/ai/artifacts/runs/repro-test-t02-n8
 ```
 
-- 脚本起 vLLM 服务，照上面的协议跑，出报告，再关服务。报告在 `logs/repro-test-t02-n8-report.txt`。
+- 脚本起 vLLM 服务，照上面的协议跑，出报告，再关服务。报告在 `logs/repro-test-t02-n8-report.txt`。端口（默认 8000，`PORT=` 可改）上已有别的服务时，脚本直接停下，免得评到别的权重。
 - `ALLOW_TEST=1`：`run_tau2.py` 有测试集护栏，题里有测试集的题、又没明说，就停下不跑。
 - 底座和 T02 各评一次，`python scripts/eval_report.py 底座的输出目录 T02 的输出目录` 出配对差和区间。
 - 第 3、4 个参数是题号清单和每题局数，默认 `data/splits/test.txt` 和 8；评留出集：`data/splits/holdout.txt 4`。评到一半断了，加 `RESUME=1` 再跑同一条命令。
@@ -214,7 +214,7 @@ python -m pytest -q tests/
 - **转人工的判分口子。** tau2 判转人工只看有没有 `transfer_to_human_agents` 调用，不管调用报没报错。测试集上 T02「调了但报错却得分」的是 0 局（[`results/test/test-base-vs-t02-transfer.txt`](results/test/test-base-vs-t02-transfer.txt)），但口子在。
 - **严格与三规则口径是事后口径。** 规则是看到奖励投机以后定的，冻结后才重算；逐局标注和审计脚本随 v2.0 发布。
 - **适用范围。** 只有 Qwen3.5-2B、只有 telecom、只有单人模式；思考模式的基线和损失项消融都没做。
-- **独立审查留下的问题。** 公开前做过一轮只读独立审查，共 15 条，主结果和已报的辅助数字经原始轨迹复核无偏差。文档与许可类 4 条在导出前已处理；其余 11 条是脚本边界的加固，列在 [`results/README.md`](results/README.md) 末尾，都不影响已报数字。
+- **独立审查留下的问题。** 公开前做过一轮只读独立审查，共 15 条，主结果和已报的辅助数字经原始轨迹复核无偏差。文档与许可类 4 条在导出前已处理；复现脚本、试次编号和复跑比对的 4 条在导出后修了，见 git log；其余 7 条是脚本边界的加固。修了什么、还剩什么，列在 [`results/README.md`](results/README.md) 末尾，都不影响已报数字。
 
 ## 仓库里有什么
 

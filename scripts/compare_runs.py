@@ -8,9 +8,11 @@
 怎么配对：按「题号 + 第几局」（tau2 记的 task_id 和 trial）配。配不上的局单列，不进数。
 两边同一对的种子不一样，打一行提醒：那就不是同种子重跑，逐条相同的局本来就该很少。
 
-什么算逐条相同：两局模型的每一条回复都一样，条数也一样。一条回复比两样：
+什么算逐条相同：两局模型的每一条回复都一样，条数也一样。一条回复比三样：
     文字 content；
     调用：每个调用的工具名和参数，按先后比。调用的 id 是 vLLM 每次随机起的，不比。
+    vLLM 原样返回的回复（raw_data 里的文字和调用），存了的话。收尾那一轮存下的消息被改写成
+    ###STOP###、调用清空，一边只写文字、一边调 done，存下来是一样的，只有这里分得开。
 工具返回和判分不比：调用一样，tau2 的工具返回就一样。
 
 不一样的局，再报第一次不一样出在模型的第几条回复，从 1 数。一边回复多、前面都一样的，
@@ -25,6 +27,10 @@ import os
 import statistics
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from load_results import raw_choice  # noqa: E402
+
 
 def load_sims(path):
     if os.path.isdir(path):
@@ -33,15 +39,33 @@ def load_sims(path):
         return path, json.load(f)["simulations"]
 
 
+def raw_reply(m):
+    """vLLM 原样返回的这条回复：(文字, ((工具名, 参数), …))；没存 raw_data 时返回 None。
+    参数是 JSON 文字，读得出来就按键排序再比，和存下的调用一样不比参数的先后。"""
+    raw = raw_choice(m).get("message")
+    if not raw:
+        return None
+    calls = []
+    for c in raw.get("tool_calls") or []:
+        f = c.get("function") or {}
+        args = f.get("arguments")
+        try:
+            args = json.dumps(json.loads(args), sort_keys=True, ensure_ascii=False)
+        except (TypeError, ValueError):
+            pass
+        calls.append((f.get("name"), args))
+    return (raw.get("content") or "", tuple(calls))
+
+
 def replies(sim):
-    """模型的每一条回复，变成可以直接比的样子：(文字, ((工具名, 参数), …))。"""
+    """模型的每一条回复，变成可以直接比的样子：(文字, ((工具名, 参数), …), 原样回复)。"""
     out = []
     for m in sim.get("messages") or []:
         if m.get("role") != "assistant":
             continue
         calls = tuple((c.get("name"), json.dumps(c.get("arguments"), sort_keys=True, ensure_ascii=False))
                       for c in (m.get("tool_calls") or []))
-        out.append((m.get("content") or "", calls))
+        out.append((m.get("content") or "", calls, raw_reply(m)))
     return out
 
 

@@ -112,6 +112,34 @@ def episode_row(sim):
     }
 
 
+def trial_problems(trials_by_task, want):
+    """按题核对 trial 编号：每道题的编号应在 0 到 want-1 之间，互不重复。
+
+    trials_by_task 是 题号 → 这道题各局的 trial。局数够不够由调用方另核；这里抓的是局数对得上、
+    编号却不对的情况，例如同一局记了两次，成功率会因此算错。
+    返回 [(题号, 说明)]，没问题时返回空列表。
+    """
+    out = []
+    for task, trials in trials_by_task.items():
+        seen = Counter(trials)
+        dup = sorted((k for k, c in seen.items() if c > 1), key=_trial_key)
+        bad = sorted((k for k in seen if not (type(k) is int and 0 <= k < want)), key=_trial_key)
+        if not dup and not bad:
+            continue
+        parts = [f"重复的 {dup}"] if dup else []
+        if bad:
+            parts.append(f"不在 0～{want - 1} 里的 {bad}")
+        missing = [k for k in range(want) if k not in seen]
+        if missing:
+            parts.append(f"缺 {missing}")
+        out.append((task, "trial " + "，".join(parts)))
+    return out
+
+
+def _trial_key(k):
+    return (0, k) if type(k) is int else (1, repr(k))
+
+
 def steps_label(max_steps):
     """把 tau2 的步数上限写成人看得懂的样子。
 

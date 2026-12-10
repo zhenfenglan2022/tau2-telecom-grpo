@@ -201,6 +201,48 @@ def test_count_transfer_stops_when_episodes_are_missing():
     ct.check_complete("r.json", 8, ["t1", "t2"], {"t1": [{}] * 8, "t2": [{}] * 8})
 
 
+def test_count_transfer_stops_when_a_trial_is_recorded_twice():
+    per_task = {"t1": [{}] * 8, "t2": [{}] * 8}
+    ct.check_complete("r.json", 8, ["t1", "t2"], per_task, {"t1": list(range(8)), "t2": list(range(8))})
+    twice = list(range(7)) + [0]
+    assert raises(SystemExit, ct.check_complete, "r.json", 8, ["t1", "t2"], per_task,
+                  {"t1": list(range(8)), "t2": twice})
+
+
+# ---------- load_results.trial_problems 与各脚本的局数核对 ----------
+
+
+def test_trial_problems_reports_duplicates_out_of_range_and_missing():
+    import load_results
+    assert load_results.trial_problems({"t1": [0, 1], "t2": [1, 0]}, 2) == []
+    assert load_results.trial_problems({"t1": [0, 0]}, 2) == [("t1", "trial 重复的 [0]，缺 [1]")]
+    assert load_results.trial_problems({"t1": [0, 2]}, 2) == [("t1", "trial 不在 0～1 里的 [2]，缺 [1]")]
+    assert load_results.trial_problems({"t1": [0, None]}, 2) == [("t1", "trial 不在 0～1 里的 [None]，缺 [1]")]
+    assert load_results.trial_problems({"t1": [0]}, 2) == []  # 只缺局、编号不重不越界：由局数核对去报
+
+
+def test_eval_report_stops_when_counts_match_but_a_trial_repeats():
+    class Args:
+        allow_incomplete = False
+        save_groups = None
+    info_ = {"num_trials": 2, "task_order": ["t1", "t2"]}
+    ok = [{"task_id": t, "trial": i} for t in ("t1", "t2") for i in (0, 1)]
+    assert er.check_complete(info_, ok, Args) is None
+    repeated = ok[:3] + [{"task_id": "t2", "trial": 0}]
+    assert raises(SystemExit, er.check_complete, info_, repeated, Args)
+    Args.allow_incomplete = True
+    with contextlib.redirect_stdout(io.StringIO()):
+        problem = er.check_complete(info_, repeated, Args)
+    assert problem.startswith("试次编号不对") and "t2 的 trial 重复的 [0]，缺 [1]" in problem
+
+
+def test_count_roaming_stops_when_a_trial_repeats():
+    import count_roaming as cro
+    per_task = {"t1": [False, False], "t2": [True, False]}
+    cro.check_complete("r.json", 2, ["t1", "t2"], per_task, {"t1": [0, 1], "t2": [1, 0]})
+    assert raises(SystemExit, cro.check_complete, "r.json", 2, ["t1", "t2"], per_task, {"t1": [0, 1], "t2": [1, 1]})
+
+
 # ---------- breakdown_report.py ----------
 
 

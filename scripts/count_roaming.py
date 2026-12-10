@@ -36,7 +36,7 @@ from collections import defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from evalstats import paired_bootstrap_diff_ci  # noqa: E402
-from load_results import results_path  # noqa: E402
+from load_results import results_path, trial_problems  # noqa: E402
 
 ROAMING_TOOLS = ("toggle_roaming", "enable_roaming")
 
@@ -67,22 +67,25 @@ def changed_roaming(sim):
 
 
 def read_run(path):
-    """读一次运行。返回 (results.json 的路径, 每题几次, 清单上的题号, 题号 → 每局改没改)。
-    最后一项是 results.json 里全部的局，清单外的也在，核局数要用。读完就丢掉原始的 JSON，省内存。"""
+    """读一次运行。返回 (results.json 的路径, 每题几次, 清单上的题号, 题号 → 每局改没改, 题号 → 每局的 trial)。
+    后两项是 results.json 里全部的局，清单外的也在，核局数要用。读完就丢掉原始的 JSON，省内存。"""
     rpath = results_path(path)
     with open(rpath, encoding="utf-8") as f:
         r = json.load(f)
     want = (r.get("info") or {}).get("num_trials")
     listed = [t.get("id") for t in r.get("tasks") or []]
     per_task = defaultdict(list)
+    trials = defaultdict(list)
     for sim in r.get("simulations") or []:
         per_task[sim.get("task_id")].append(changed_roaming(sim))
+        trials[sim.get("task_id")].append(sim.get("trial"))
     del r
-    return rpath, want, listed, per_task
+    return rpath, want, listed, per_task, trials
 
 
-def check_complete(rpath, want, listed, per_task):
-    """清单上每道题都该有 want 局，清单外不该有局。核全部的题，不只核要数的题。不齐就停下。"""
+def check_complete(rpath, want, listed, per_task, trials=None):
+    """清单上每道题都该有 want 局，清单外不该有局。核全部的题，不只核要数的题。不齐就停下。
+    给了 trials 时，再核每道题的 trial 编号：同一局记了两次，局数也可能对得上。"""
     if not isinstance(want, int) or want < 1:
         sys.exit(f"停下：{rpath} 没记每题几次（num_trials={want!r}），核对不了局数")
     on_list = set(listed)
@@ -96,6 +99,10 @@ def check_complete(rpath, want, listed, per_task):
             f"局数不对的 {len(wrong)} 道，清单外有局的 {len(extra)} 道：\n" + "\n".join(lines)
             + "\n多半是评测中途断了、没续跑，续跑完再数。清单外有局，是结果和清单对不上。"
         )
+    bad = trial_problems(trials or {}, want)
+    if bad:
+        sys.exit(f"停下：{rpath} 试次编号不对的题 {len(bad)} 道：\n" + "\n".join(f"  {t}：{s}" for t, s in bad)
+                 + "\n同一局记了两次，或编号越界；先查清结果文件再数。")
 
 
 def keep_counted(rpath, listed, per_task):
@@ -133,8 +140,8 @@ def main():
     labels = ["A：参照", "B：这一次"] if len(args.runs) == 2 else ["这一次"]
     rates = []
     for label, path in zip(labels, args.runs):
-        rpath, want, listed, per_task = read_run(path)
-        check_complete(rpath, want, listed, per_task)
+        rpath, want, listed, per_task, trials = read_run(path)
+        check_complete(rpath, want, listed, per_task, trials)
         skipped, kept = keep_counted(rpath, listed, per_task)
         rates.append(report_one(label, rpath, want, len(listed), skipped, kept))
         print()
