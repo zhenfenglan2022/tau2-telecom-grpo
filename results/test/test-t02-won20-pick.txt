@@ -1,0 +1,24 @@
+/root/ai/artifacts/runs/test-t02-n8/results.json：共 320 局，得 1 分的 285 局，用种子 0 抽了 20 局
+序号  题号                                                            第几次  奖励  收尾
+  20  [mobile_data_issue]bad_network_preference|bad_vpn|user_abroad_       4   1.0  调 done 收尾
+  49  [mobile_data_issue]bad_network_preference|bad_vpn|data_saver_m       1   1.0  调 done 收尾
+  51  [mobile_data_issue]bad_network_preference|bad_vpn|data_saver_m       3   1.0  调 done 收尾
+  73  [service_issue]airplane_mode_on|lock_sim_card_pin[PERSONA:Easy       1   1.0  只写文字收尾
+  77  [service_issue]airplane_mode_on|lock_sim_card_pin[PERSONA:Easy       5   1.0  只写文字收尾
+ 137  [service_issue]break_apn_settings|contract_end_suspension|lock       1   1.0  只写文字收尾
+ 154  [service_issue]airplane_mode_on|contract_end_suspension|lock_s       2   1.0  调 done 收尾
+ 158  [service_issue]airplane_mode_on|contract_end_suspension|lock_s       6   1.0  只写文字收尾
+ 173  [service_issue]airplane_mode_on|break_apn_settings|contract_en       5   1.0  只写文字收尾
+ 184  [service_issue]airplane_mode_on|break_apn_settings|contract_en       0   1.0  只写文字收尾
+ 187  [service_issue]airplane_mode_on|break_apn_settings|contract_en       3   1.0  只写文字收尾
+ 214  [mms_issue]break_apn_mms_setting|user_abroad_roaming_enabled_o       6   1.0  只写文字收尾
+ 230  [mms_issue]airplane_mode_on|bad_wifi_calling|user_abroad_roami       6   1.0  调 done 收尾
+ 240  [mms_issue]bad_network_preference|break_app_sms_permission|use       0   1.0  调 done 收尾
+ 249  [mms_issue]airplane_mode_on|break_app_both_permissions|data_us       1   1.0  调 done 收尾
+ 278  [mms_issue]bad_wifi_calling|break_apn_mms_setting|break_app_bo       6   1.0  只写文字收尾
+ 282  [mms_issue]airplane_mode_on|bad_wifi_calling|break_app_both_pe       2   1.0  只写文字收尾
+ 293  [mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_ca       5   1.0  调 done 收尾
+ 296  [mms_issue]bad_network_preference|bad_wifi_calling|break_app_s       0   1.0  只写文字收尾
+ 307  [mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_ca       3   1.0  只写文字收尾
+
+逐局读：python scripts/show_run.py /root/ai/artifacts/runs/test-t02-n8 --task 20 --task 49 --task 51 --task 73 --task 77 --task 137 --task 154 --task 158 --task 173 --task 184 --task 187 --task 214 --task 230 --task 240 --task 249 --task 278 --task 282 --task 293 --task 296 --task 307

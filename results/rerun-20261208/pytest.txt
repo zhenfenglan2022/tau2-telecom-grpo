@@ -1,0 +1,27 @@
+........................................................................ [ 26%]
+........................................................................ [ 52%]
+........................................................................ [ 78%]
+............................................................             [100%]
+=============================== warnings summary ===============================
+../../upstream/tau2-bench-989d3285/src/tau2/voice/utils/audio_preprocessing.py:4
+  /root/ai/upstream/tau2-bench-989d3285/src/tau2/voice/utils/audio_preprocessing.py:4: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+    import audioop
+
+tests/test_train_path.py: 14 warnings
+  /root/ai/envs/tau2/lib/python3.12/site-packages/torch/jit/_script.py:365: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+tests/test_train_path.py::test_trim_matches_each_episode_alone
+  /root/ai/envs/tau2/lib/python3.12/site-packages/fla/utils/hardware.py:62: UserWarning: Triton is not supported on current platform, roll back to CPU.
+    _cpu_device_warning()
+
+tests/test_train_path.py::test_trim_matches_each_episode_alone
+  /root/ai/envs/tau2/lib/python3.12/site-packages/wandb/analytics/opentelemetry/opentelemetry_proxy.py:14: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import SeverityNumber
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+276 passed, 17 warnings in 282.74s (0:04:42)
+Exception ignored in: <function _patched_del at 0x7fbaffb89a80>
+Traceback (most recent call last):
+  File "/root/ai/upstream/tau2-bench-989d3285/src/tau2/runner/batch.py", line 86, in _patched_del
+TypeError: 'NoneType' object is not callable

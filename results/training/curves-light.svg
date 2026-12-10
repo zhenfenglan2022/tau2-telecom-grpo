@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="532" viewBox="0 0 960 532" role="img" aria-labelledby="t d">
+<title id="t">T02 训练曲线（Qwen3.5-2B，GRPO，20 步）</title>
+<desc id="d">横轴都是训练步 1～20；每步 4 道题、每题 8 局，共 32 局。数据：results/training/steps.jsonl，图上每个点的数在 curves.tsv。每步的题不一样，排题见 schedule.json。</desc>
+<style>
+text{font-family:system-ui, -apple-system, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;fill:#666666}
+.h1{font-size:15px;font-weight:600;fill:#191919}
+.h2{font-size:12px}
+.pt{font-size:13px;font-weight:600;fill:#191919}
+.ps{font-size:11.5px}
+.tk{font-size:11px;font-variant-numeric:tabular-nums}
+.ev{font-size:11px;font-variant-numeric:tabular-nums;fill:#191919}
+</style>
+<rect width="960" height="532" fill="#ffffff"/>
+<text x="20" y="35" class="h1">T02 训练曲线（Qwen3.5-2B，GRPO，20 步）</text>
+<text x="20" y="55" class="h2">横轴都是训练步 1～20；每步 4 道题、每题 8 局，共 32 局</text>
+<text x="20.0" y="92.0" class="pt">训练批平均奖励</text>
+<text x="20.0" y="110.0" class="ps">每步 32 局的平均，每局判分 0 或 1</text>
+<line x1="58.0" x2="263.3" y1="244.5" y2="244.5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="51.0" y="248.3" class="tk" text-anchor="end">0</text>
+<line x1="58.0" x2="263.3" y1="214.5" y2="214.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="51.0" y="218.3" class="tk" text-anchor="end">0.25</text>
+<line x1="58.0" x2="263.3" y1="184.5" y2="184.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="51.0" y="188.3" class="tk" text-anchor="end">0.5</text>
+<line x1="58.0" x2="263.3" y1="154.5" y2="154.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="51.0" y="158.3" class="tk" text-anchor="end">0.75</text>
+<line x1="58.0" x2="263.3" y1="124.5" y2="124.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="51.0" y="128.3" class="tk" text-anchor="end">1</text>
+<text x="63.1" y="259.0" class="tk" text-anchor="middle">1</text>
+<text x="104.2" y="259.0" class="tk" text-anchor="middle">5</text>
+<text x="155.5" y="259.0" class="tk" text-anchor="middle">10</text>
+<text x="206.9" y="259.0" class="tk" text-anchor="middle">15</text>
+<text x="258.2" y="259.0" class="tk" text-anchor="middle">20</text>
+<polyline points="63.13,131.50 73.40,154.00 83.67,142.75 93.93,131.50 104.20,161.50 114.47,142.75 124.73,154.00 135.00,142.75 145.27,131.50 155.53,131.50 165.80,131.50 176.07,127.75 186.33,139.00 196.60,146.50 206.87,131.50 217.13,139.00 227.40,146.50 237.67,135.25 247.93,124.00 258.20,124.00" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="258.20" cy="124.00" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="267.2" y="128.0" class="ev">1.00</text>
+<text x="337.3" y="92.0" class="pt">零方差的组</text>
+<text x="337.3" y="110.0" class="ps">每步 4 组里，8 局同分、优势全是 0 的组数</text>
+<line x1="375.3" x2="580.7" y1="244.5" y2="244.5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="368.3" y="248.3" class="tk" text-anchor="end">0</text>
+<line x1="375.3" x2="580.7" y1="214.5" y2="214.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="368.3" y="218.3" class="tk" text-anchor="end">1</text>
+<line x1="375.3" x2="580.7" y1="184.5" y2="184.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="368.3" y="188.3" class="tk" text-anchor="end">2</text>
+<line x1="375.3" x2="580.7" y1="154.5" y2="154.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="368.3" y="158.3" class="tk" text-anchor="end">3</text>
+<line x1="375.3" x2="580.7" y1="124.5" y2="124.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="368.3" y="128.3" class="tk" text-anchor="end">4</text>
+<text x="380.5" y="259.0" class="tk" text-anchor="middle">1</text>
+<text x="421.5" y="259.0" class="tk" text-anchor="middle">5</text>
+<text x="472.9" y="259.0" class="tk" text-anchor="middle">10</text>
+<text x="524.2" y="259.0" class="tk" text-anchor="middle">15</text>
+<text x="575.5" y="259.0" class="tk" text-anchor="middle">20</text>
+<path d="M376.97,244.00V187.50Q376.97,184.00 380.47,184.00H380.47Q383.97,184.00 383.97,187.50V244.00Z" fill="#257de0"/>
+<path d="M407.77,244.00V187.50Q407.77,184.00 411.27,184.00H411.27Q414.77,184.00 414.77,187.50V244.00Z" fill="#257de0"/>
+<path d="M418.03,244.00V217.50Q418.03,214.00 421.53,214.00H421.53Q425.03,214.00 425.03,217.50V244.00Z" fill="#257de0"/>
+<path d="M428.30,244.00V187.50Q428.30,184.00 431.80,184.00H431.80Q435.30,184.00 435.30,187.50V244.00Z" fill="#257de0"/>
+<path d="M448.83,244.00V187.50Q448.83,184.00 452.33,184.00H452.33Q455.83,184.00 455.83,187.50V244.00Z" fill="#257de0"/>
+<path d="M459.10,244.00V157.50Q459.10,154.00 462.60,154.00H462.60Q466.10,154.00 466.10,157.50V244.00Z" fill="#257de0"/>
+<path d="M469.37,244.00V157.50Q469.37,154.00 472.87,154.00H472.87Q476.37,154.00 476.37,157.50V244.00Z" fill="#257de0"/>
+<path d="M479.63,244.00V157.50Q479.63,154.00 483.13,154.00H483.13Q486.63,154.00 486.63,157.50V244.00Z" fill="#257de0"/>
+<path d="M489.90,244.00V157.50Q489.90,154.00 493.40,154.00H493.40Q496.90,154.00 496.90,157.50V244.00Z" fill="#257de0"/>
+<path d="M500.17,244.00V217.50Q500.17,214.00 503.67,214.00H503.67Q507.17,214.00 507.17,217.50V244.00Z" fill="#257de0"/>
+<path d="M510.43,244.00V217.50Q510.43,214.00 513.93,214.00H513.93Q517.43,214.00 517.43,217.50V244.00Z" fill="#257de0"/>
+<path d="M520.70,244.00V187.50Q520.70,184.00 524.20,184.00H524.20Q527.70,184.00 527.70,187.50V244.00Z" fill="#257de0"/>
+<path d="M530.97,244.00V157.50Q530.97,154.00 534.47,154.00H534.47Q537.97,154.00 537.97,157.50V244.00Z" fill="#257de0"/>
+<path d="M551.50,244.00V187.50Q551.50,184.00 555.00,184.00H555.00Q558.50,184.00 558.50,187.50V244.00Z" fill="#257de0"/>
+<path d="M561.77,244.00V127.50Q561.77,124.00 565.27,124.00H565.27Q568.77,124.00 568.77,127.50V244.00Z" fill="#257de0"/>
+<path d="M572.03,244.00V127.50Q572.03,124.00 575.53,124.00H575.53Q579.03,124.00 579.03,127.50V244.00Z" fill="#257de0"/>
+<text x="654.7" y="92.0" class="pt">收尾方式：占每步 32 局的比例</text>
+<line x1="692.7" x2="898.0" y1="244.5" y2="244.5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="685.7" y="248.3" class="tk" text-anchor="end">0%</text>
+<line x1="692.7" x2="898.0" y1="184.5" y2="184.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="685.7" y="188.3" class="tk" text-anchor="end">50%</text>
+<line x1="692.7" x2="898.0" y1="124.5" y2="124.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="685.7" y="128.3" class="tk" text-anchor="end">100%</text>
+<text x="697.8" y="259.0" class="tk" text-anchor="middle">1</text>
+<text x="738.9" y="259.0" class="tk" text-anchor="middle">5</text>
+<text x="790.2" y="259.0" class="tk" text-anchor="middle">10</text>
+<text x="841.5" y="259.0" class="tk" text-anchor="middle">15</text>
+<text x="892.9" y="259.0" class="tk" text-anchor="middle">20</text>
+<rect x="694.30" y="174.75" width="7.00" height="69.25" fill="#257de0"/>
+<path d="M694.30,172.75V127.50Q694.30,124.00 697.80,124.00H697.80Q701.30,124.00 701.30,127.50V172.75Z" fill="#f47230"/>
+<rect x="704.57" y="189.75" width="7.00" height="54.25" fill="#257de0"/>
+<path d="M704.57,187.75V127.50Q704.57,124.00 708.07,124.00H708.07Q711.57,124.00 711.57,127.50V187.75Z" fill="#f47230"/>
+<rect x="714.83" y="189.75" width="7.00" height="54.25" fill="#257de0"/>
+<rect x="714.83" y="137.25" width="7.00" height="50.50" fill="#f47230"/>
+<path d="M714.83,135.25V127.50Q714.83,124.00 718.33,124.00H718.33Q721.83,124.00 721.83,127.50V135.25Z" fill="#00b894"/>
+<rect x="725.10" y="167.25" width="7.00" height="76.75" fill="#257de0"/>
+<rect x="725.10" y="129.75" width="7.00" height="35.50" fill="#f47230"/>
+<path d="M725.10,127.75V125.88Q725.10,124.00 726.98,124.00H730.23Q732.10,124.00 732.10,125.88V127.75Z" fill="#00b894"/>
+<rect x="735.37" y="193.50" width="7.00" height="50.50" fill="#257de0"/>
+<rect x="735.37" y="137.25" width="7.00" height="54.25" fill="#f47230"/>
+<path d="M735.37,135.25V127.50Q735.37,124.00 738.87,124.00H738.87Q742.37,124.00 742.37,127.50V135.25Z" fill="#00b894"/>
+<rect x="745.63" y="156.00" width="7.00" height="88.00" fill="#257de0"/>
+<path d="M745.63,154.00V127.50Q745.63,124.00 749.13,124.00H749.13Q752.63,124.00 752.63,127.50V154.00Z" fill="#f47230"/>
+<rect x="755.90" y="201.00" width="7.00" height="43.00" fill="#257de0"/>
+<rect x="755.90" y="141.00" width="7.00" height="58.00" fill="#f47230"/>
+<path d="M755.90,139.00V127.50Q755.90,124.00 759.40,124.00H759.40Q762.90,124.00 762.90,127.50V139.00Z" fill="#00b894"/>
+<rect x="766.17" y="193.50" width="7.00" height="50.50" fill="#257de0"/>
+<rect x="766.17" y="129.75" width="7.00" height="61.75" fill="#f47230"/>
+<path d="M766.17,127.75V125.88Q766.17,124.00 768.04,124.00H771.29Q773.17,124.00 773.17,125.88V127.75Z" fill="#00b894"/>
+<rect x="776.43" y="186.00" width="7.00" height="58.00" fill="#257de0"/>
+<path d="M776.43,184.00V127.50Q776.43,124.00 779.93,124.00H779.93Q783.43,124.00 783.43,127.50V184.00Z" fill="#f47230"/>
+<rect x="786.70" y="208.50" width="7.00" height="35.50" fill="#257de0"/>
+<path d="M786.70,206.50V127.50Q786.70,124.00 790.20,124.00H790.20Q793.70,124.00 793.70,127.50V206.50Z" fill="#f47230"/>
+<rect x="796.97" y="197.25" width="7.00" height="46.75" fill="#257de0"/>
+<path d="M796.97,195.25V127.50Q796.97,124.00 800.47,124.00H800.47Q803.97,124.00 803.97,127.50V195.25Z" fill="#f47230"/>
+<rect x="807.23" y="231.00" width="7.00" height="13.00" fill="#257de0"/>
+<path d="M807.23,229.00V127.50Q807.23,124.00 810.73,124.00H810.73Q814.23,124.00 814.23,127.50V229.00Z" fill="#f47230"/>
+<rect x="817.50" y="204.75" width="7.00" height="39.25" fill="#257de0"/>
+<path d="M817.50,202.75V127.50Q817.50,124.00 821.00,124.00H821.00Q824.50,124.00 824.50,127.50V202.75Z" fill="#f47230"/>
+<rect x="827.77" y="201.00" width="7.00" height="43.00" fill="#257de0"/>
+<rect x="827.77" y="129.75" width="7.00" height="69.25" fill="#f47230"/>
+<path d="M827.77,127.75V125.88Q827.77,124.00 829.64,124.00H832.89Q834.77,124.00 834.77,125.88V127.75Z" fill="#00b894"/>
+<rect x="838.03" y="216.00" width="7.00" height="28.00" fill="#257de0"/>
+<path d="M838.03,214.00V127.50Q838.03,124.00 841.53,124.00H841.53Q845.03,124.00 845.03,127.50V214.00Z" fill="#f47230"/>
+<rect x="848.30" y="201.00" width="7.00" height="43.00" fill="#257de0"/>
+<path d="M848.30,199.00V127.50Q848.30,124.00 851.80,124.00H851.80Q855.30,124.00 855.30,127.50V199.00Z" fill="#f47230"/>
+<rect x="858.57" y="201.00" width="7.00" height="43.00" fill="#257de0"/>
+<rect x="858.57" y="133.50" width="7.00" height="65.50" fill="#f47230"/>
+<path d="M858.57,131.50V127.50Q858.57,124.00 862.07,124.00H862.07Q865.57,124.00 865.57,127.50V131.50Z" fill="#00b894"/>
+<rect x="868.83" y="204.75" width="7.00" height="39.25" fill="#257de0"/>
+<rect x="868.83" y="129.75" width="7.00" height="73.00" fill="#f47230"/>
+<path d="M868.83,127.75V125.88Q868.83,124.00 870.71,124.00H873.96Q875.83,124.00 875.83,125.88V127.75Z" fill="#00b894"/>
+<rect x="879.10" y="186.00" width="7.00" height="58.00" fill="#257de0"/>
+<path d="M879.10,184.00V127.50Q879.10,124.00 882.60,124.00H882.60Q886.10,124.00 886.10,127.50V184.00Z" fill="#f47230"/>
+<rect x="889.37" y="186.00" width="7.00" height="58.00" fill="#257de0"/>
+<path d="M889.37,184.00V127.50Q889.37,124.00 892.87,124.00H892.87Q896.37,124.00 896.37,127.50V184.00Z" fill="#f47230"/>
+<rect x="654.7" y="102.0" width="10" height="10" rx="2" fill="#257de0"/>
+<text x="668.7" y="111.0" class="ps">调 done</text>
+<rect x="726.4" y="102.0" width="10" height="10" rx="2" fill="#f47230"/>
+<text x="740.4" y="111.0" class="ps">只写文字</text>
+<rect x="800.4" y="102.0" width="10" height="10" rx="2" fill="#00b894"/>
+<text x="814.4" y="111.0" class="ps">其他</text>
+<text x="654.7" y="275.0" class="ps">其他＝写满长度、步数用完、超出整局预算</text>
+<text x="20.0" y="308.0" class="pt">KL（对训练前的模型）</text>
+<text x="20.0" y="326.0" class="ps">k3 估计，模型写的每个 token 的平均</text>
+<line x1="58.0" x2="263.3" y1="460.5" y2="460.5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="51.0" y="464.3" class="tk" text-anchor="end">0</text>
+<line x1="58.0" x2="263.3" y1="420.5" y2="420.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="51.0" y="424.3" class="tk" text-anchor="end">0.02</text>
+<line x1="58.0" x2="263.3" y1="380.5" y2="380.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="51.0" y="384.3" class="tk" text-anchor="end">0.04</text>
+<line x1="58.0" x2="263.3" y1="340.5" y2="340.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="51.0" y="344.3" class="tk" text-anchor="end">0.06</text>
+<text x="63.1" y="475.0" class="tk" text-anchor="middle">1</text>
+<text x="104.2" y="475.0" class="tk" text-anchor="middle">5</text>
+<text x="155.5" y="475.0" class="tk" text-anchor="middle">10</text>
+<text x="206.9" y="475.0" class="tk" text-anchor="middle">15</text>
+<text x="258.2" y="475.0" class="tk" text-anchor="middle">20</text>
+<polyline points="63.13,460.00 73.40,458.98 83.67,458.09 93.93,456.64 104.20,456.05 114.47,448.42 124.73,447.25 135.00,441.51 145.27,433.94 155.53,405.34 165.80,419.30 176.07,408.17 186.33,391.50 196.60,394.17 206.87,373.68 217.13,377.58 227.40,379.61 237.67,377.16 247.93,350.05 258.20,344.14" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="258.20" cy="344.14" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="267.2" y="348.1" class="ev">0.058</text>
+<text x="337.3" y="308.0" class="pt">熵</text>
+<text x="337.3" y="326.0" class="ps">模型写的每个 token 的平均，单位 nat</text>
+<line x1="375.3" x2="580.7" y1="460.5" y2="460.5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="368.3" y="464.3" class="tk" text-anchor="end">0</text>
+<line x1="375.3" x2="580.7" y1="420.5" y2="420.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="368.3" y="424.3" class="tk" text-anchor="end">0.1</text>
+<line x1="375.3" x2="580.7" y1="380.5" y2="380.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="368.3" y="384.3" class="tk" text-anchor="end">0.2</text>
+<line x1="375.3" x2="580.7" y1="340.5" y2="340.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="368.3" y="344.3" class="tk" text-anchor="end">0.3</text>
+<text x="380.5" y="475.0" class="tk" text-anchor="middle">1</text>
+<text x="421.5" y="475.0" class="tk" text-anchor="middle">5</text>
+<text x="472.9" y="475.0" class="tk" text-anchor="middle">10</text>
+<text x="524.2" y="475.0" class="tk" text-anchor="middle">15</text>
+<text x="575.5" y="475.0" class="tk" text-anchor="middle">20</text>
+<polyline points="380.47,355.19 390.73,369.40 401.00,354.63 411.27,362.46 421.53,355.62 431.80,356.32 442.07,353.60 452.33,359.93 462.60,358.01 472.87,358.74 483.13,365.03 493.40,371.69 503.67,363.32 513.93,377.22 524.20,374.72 534.47,377.91 544.73,368.90 555.00,367.46 565.27,367.42 575.53,371.02" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="575.53" cy="371.02" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="584.5" y="375.0" class="ev">0.222</text>
+<text x="654.7" y="308.0" class="pt">每局轮数</text>
+<text x="654.7" y="326.0" class="ps">每步 32 局的平均</text>
+<line x1="692.7" x2="898.0" y1="460.5" y2="460.5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="685.7" y="464.3" class="tk" text-anchor="end">0</text>
+<line x1="692.7" x2="898.0" y1="430.5" y2="430.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="685.7" y="434.3" class="tk" text-anchor="end">10</text>
+<line x1="692.7" x2="898.0" y1="400.5" y2="400.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="685.7" y="404.3" class="tk" text-anchor="end">20</text>
+<line x1="692.7" x2="898.0" y1="370.5" y2="370.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="685.7" y="374.3" class="tk" text-anchor="end">30</text>
+<line x1="692.7" x2="898.0" y1="340.5" y2="340.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="685.7" y="344.3" class="tk" text-anchor="end">40</text>
+<text x="697.8" y="475.0" class="tk" text-anchor="middle">1</text>
+<text x="738.9" y="475.0" class="tk" text-anchor="middle">5</text>
+<text x="790.2" y="475.0" class="tk" text-anchor="middle">10</text>
+<text x="841.5" y="475.0" class="tk" text-anchor="middle">15</text>
+<text x="892.9" y="475.0" class="tk" text-anchor="middle">20</text>
+<polyline points="697.80,394.00 708.07,389.78 718.33,403.66 728.60,385.94 738.87,395.78 749.13,403.00 759.40,410.78 769.67,402.25 779.93,399.44 790.20,415.47 800.47,369.81 810.73,387.91 821.00,373.28 831.27,358.75 841.53,378.53 851.80,376.19 862.07,372.44 872.33,374.41 882.60,386.50 892.87,374.12" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="892.87" cy="374.12" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="901.9" y="378.1" class="ev">28.6</text>
+<text x="20" y="506" class="h2">数据：results/training/steps.jsonl，图上每个点的数在 curves.tsv。每步的题不一样，排题见 schedule.json。</text>
+</svg>

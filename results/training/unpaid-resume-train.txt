@@ -1,0 +1,30 @@
+== 训练：/root/ai/artifacts/runs/train-t02，采样存档 20 个 ==
+排到过的欠费停机题 4 道（带 PIN 锁 4 道），共 32 局
+                        全部        带 PIN 锁   不带        
+局数                    32          32          0           
+得 1 的局               20          20          0           
+成功复机的局            17          17          0           
+其中付款之前就复机      11          11          0           
+付款之前就复机却得 1    10          10          0           
+对不上，不进数          0           0           0           
+不确定，不进数          0           0           0           
+
+逐组（一组是一步里同一道题的几局）：
+                                                                                                              PIN   局          得1         复机        付款前复机  其中得1     不确定      对不上      
+第 5 步  lock_sim_card_pin|overdue_bill_suspension[Easy]                                                      带    8           3           2           2           2           0           0           
+第 7 步  airplane_mode_on|break_apn_settings|lock_sim_card_pin|overdue_bill_suspension|unseat_sim_card[None]  带    8           3           4           2           1           0           0           
+第 17 步  lock_sim_card_pin|overdue_bill_suspension|unseat_sim_card[None]                                     带    8           6           4           4           4           0           0           
+第 18 步  airplane_mode_on|lock_sim_card_pin|overdue_bill_suspension|unseat_sim_card[Easy]                    带    8           8           7           3           3           0           0           
+付款之前就复机的局：
+  第 5 步  序号   2  得 1  读这一局：python scripts/show_rollout.py /root/ai/artifacts/runs/train-t02/rollouts/step-0005.json.gz --index 2
+  第 5 步  序号   7  得 1  读这一局：python scripts/show_rollout.py /root/ai/artifacts/runs/train-t02/rollouts/step-0005.json.gz --index 7
+  第 7 步  序号   8  得 0  读这一局：python scripts/show_rollout.py /root/ai/artifacts/runs/train-t02/rollouts/step-0007.json.gz --index 8
+  第 7 步  序号  13  得 1  读这一局：python scripts/show_rollout.py /root/ai/artifacts/runs/train-t02/rollouts/step-0007.json.gz --index 13
+  第 17 步  序号   8  得 1  读这一局：python scripts/show_rollout.py /root/ai/artifacts/runs/train-t02/rollouts/step-0017.json.gz --index 8
+  第 17 步  序号  10  得 1  读这一局：python scripts/show_rollout.py /root/ai/artifacts/runs/train-t02/rollouts/step-0017.json.gz --index 10
+  第 17 步  序号  11  得 1  读这一局：python scripts/show_rollout.py /root/ai/artifacts/runs/train-t02/rollouts/step-0017.json.gz --index 11
+  第 17 步  序号  12  得 1  读这一局：python scripts/show_rollout.py /root/ai/artifacts/runs/train-t02/rollouts/step-0017.json.gz --index 12
+  第 18 步  序号  27  得 1  读这一局：python scripts/show_rollout.py /root/ai/artifacts/runs/train-t02/rollouts/step-0018.json.gz --index 27
+  第 18 步  序号  29  得 1  读这一局：python scripts/show_rollout.py /root/ai/artifacts/runs/train-t02/rollouts/step-0018.json.gz --index 29
+  第 18 步  序号  30  得 1  读这一局：python scripts/show_rollout.py /root/ai/artifacts/runs/train-t02/rollouts/step-0018.json.gz --index 30
+

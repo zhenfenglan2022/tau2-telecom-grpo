@@ -1,0 +1,193 @@
+{
+ "about": "Out-of-domain tool-calling check on three BFCL v4 subsets (840 items), base Qwen3.5-2B vs T02, paired by item. Differences are T02 minus base, in percentage points.",
+ "decoding": "greedy: temperature 0, max_tokens 1024, thinking off (server log: top_p 1.0, presence_penalty 0.0); no telecom prompt",
+ "subsets": {
+  "irrelevance": "240 items with no suitable tool: the model should not call any tool",
+  "simple_python": "400 items with one suitable tool",
+  "multiple": "200 items, pick one of several tools"
+ },
+ "metrics": {
+  "strict": "no structured tool call, finish_reason stop, non-empty text, and the text contains none of <tool_call>, </tool_call>, <function=, <parameter=",
+  "official": "BFCL's decoder finds no valid call",
+  "call": "made a call",
+  "exact_name": "called the right function",
+  "ast": "BFCL AST checker: right function and arguments"
+ },
+ "gorilla_commit": "6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
+ "scored_at": "2026-12-10T06:57:26+08:00",
+ "response_sha256": {
+  "base": "70b5be6f721ff22fb50329feb10bd88b97079bab7ffc1928ca472348dbdeb7fe",
+  "t02": "65e548751a823c96df9e7a302dd35f3ff6e17abf41b5a8c9352723461da31954"
+ },
+ "checker_sha256": {
+  "enums.py": "2182becfa2a1d071ee1db30db593b4758c6bf866aa12d2d4b8daf09175ea518a",
+  "ast_checker.py": "2aae7a68461a8f76c0be3894c8901b66b56967a1989d3ab066051e3fb97f1538",
+  "bfcl_utils.py": "3703b9bb63f83581c60b8e0b82aac74c360c9ca781e99e7d4eb28b0cce2285dd",
+  "eval_runner.py": "b1033684908819ccb312d4d0e2c563359d69247412f00206013b2292b0e3ce81",
+  "openai_completion.py": "f0bc8734a3173df79e52fa6d757ac6b2585f7582e2f19ac7cddf5170269dd3f7"
+ },
+ "bootstrap": {
+  "seed": 0,
+  "resamples": 10000,
+  "indices": [
+   250,
+   9750
+  ],
+  "order": "official source file",
+  "unit": "paired case",
+  "difference": "T02 minus Base, percentage points"
+ },
+ "paired": {
+  "irrelevance": {
+   "strict": {
+    "n": 240,
+    "base": 181,
+    "t02": 172,
+    "delta_pp": -3.75,
+    "ci95_pp": [
+     -7.083333333333333,
+     -0.8333333333333334
+    ],
+    "wins": 3,
+    "losses": 12,
+    "ties": 225,
+    "both_succeeded": 169,
+    "both_failed": 56,
+    "mcnemar_exact_p": 0.03515625
+   },
+   "official": {
+    "n": 240,
+    "base": 187,
+    "t02": 180,
+    "delta_pp": -2.9166666666666665,
+    "ci95_pp": [
+     -5.416666666666667,
+     -0.8333333333333334
+    ],
+    "wins": 1,
+    "losses": 8,
+    "ties": 231,
+    "both_succeeded": 179,
+    "both_failed": 52,
+    "mcnemar_exact_p": 0.0390625
+   },
+   "call": {
+    "n": 240,
+    "base": 53,
+    "t02": 60,
+    "delta_pp": 2.9166666666666665,
+    "ci95_pp": [
+     0.8333333333333334,
+     5.416666666666667
+    ],
+    "wins": 8,
+    "losses": 1,
+    "ties": 231,
+    "both_succeeded": 52,
+    "both_failed": 179,
+    "mcnemar_exact_p": 0.0390625
+   }
+  },
+  "simple_python": {
+   "call": {
+    "n": 400,
+    "base": 348,
+    "t02": 369,
+    "delta_pp": 5.25,
+    "ci95_pp": [
+     3.25,
+     7.5
+    ],
+    "wins": 21,
+    "losses": 0,
+    "ties": 379,
+    "both_succeeded": 348,
+    "both_failed": 31,
+    "mcnemar_exact_p": 9.5367431640625e-07
+   },
+   "exact_name": {
+    "n": 400,
+    "base": 348,
+    "t02": 369,
+    "delta_pp": 5.25,
+    "ci95_pp": [
+     3.25,
+     7.5
+    ],
+    "wins": 21,
+    "losses": 0,
+    "ties": 379,
+    "both_succeeded": 348,
+    "both_failed": 31,
+    "mcnemar_exact_p": 9.5367431640625e-07
+   },
+   "ast": {
+    "n": 400,
+    "base": 304,
+    "t02": 324,
+    "delta_pp": 5.0,
+    "ci95_pp": [
+     3.0,
+     7.25
+    ],
+    "wins": 20,
+    "losses": 0,
+    "ties": 380,
+    "both_succeeded": 304,
+    "both_failed": 76,
+    "mcnemar_exact_p": 1.9073486328125e-06
+   }
+  },
+  "multiple": {
+   "call": {
+    "n": 200,
+    "base": 183,
+    "t02": 188,
+    "delta_pp": 2.5,
+    "ci95_pp": [
+     0.5,
+     5.0
+    ],
+    "wins": 5,
+    "losses": 0,
+    "ties": 195,
+    "both_succeeded": 183,
+    "both_failed": 12,
+    "mcnemar_exact_p": 0.0625
+   },
+   "exact_name": {
+    "n": 200,
+    "base": 183,
+    "t02": 188,
+    "delta_pp": 2.5,
+    "ci95_pp": [
+     0.5,
+     5.0
+    ],
+    "wins": 5,
+    "losses": 0,
+    "ties": 195,
+    "both_succeeded": 183,
+    "both_failed": 12,
+    "mcnemar_exact_p": 0.0625
+   },
+   "ast": {
+    "n": 200,
+    "base": 171,
+    "t02": 175,
+    "delta_pp": 2.0,
+    "ci95_pp": [
+     0.0,
+     4.5
+    ],
+    "wins": 5,
+    "losses": 1,
+    "ties": 194,
+    "both_succeeded": 170,
+    "both_failed": 24,
+    "mcnemar_exact_p": 0.21875
+   }
+  }
+ },
+ "source_sha256": "bec0345ef4b10740190150f93fb5d13dc80aa94f5be2bd4d373b9e5e00b21faf"
+}

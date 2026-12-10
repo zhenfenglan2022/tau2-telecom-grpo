@@ -1,0 +1,5 @@
+[service_issue]airplane_mode_on|overdue_bill_suspension|unseat_sim_card[PERSONA:Easy]
+[service_issue]break_apn_settings|overdue_bill_suspension|unseat_sim_card[PERSONA:Hard]
+[service_issue]airplane_mode_on|break_apn_settings|overdue_bill_suspension|unseat_sim_card[PERSONA:None]
+[service_issue]overdue_bill_suspension[PERSONA:Easy]
+[service_issue]break_apn_settings|overdue_bill_suspension[PERSONA:None]

@@ -1,0 +1,51 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  stats:
+    name: stats, splits and reports (pytest only)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install pytest
+        run: python -m pip install pytest==9.2.0
+      - name: Recompute the multi-caliber tables
+        run: python scripts/audit_tables.py
+      - name: Unit tests
+        run: >-
+          python -m pytest -q
+          tests/test_audit_tables.py
+          tests/test_compare_runs.py
+          tests/test_count_unpaid_resume.py
+          tests/test_evalstats.py
+          tests/test_evalstats_stratified.py
+          tests/test_per_task_table.py
+          tests/test_report_scripts.py
+          tests/test_split_core.py
+
+  loss:
+    name: GRPO loss and KL estimators (CPU torch)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install pytest and CPU torch
+        run: |
+          python -m pip install pytest==9.2.0
+          python -m pip install torch==2.13.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Unit tests
+        run: python -m pytest -q tests/test_grpo_loss.py

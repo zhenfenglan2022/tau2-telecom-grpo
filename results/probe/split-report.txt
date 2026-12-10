@@ -1,0 +1,29 @@
+tau2 数据：/root/ai/upstream/tau2-bench-989d3285/data/tau2/domains/telecom
+官方划分：full 2285、base 114、train 74、test 40
+
+双胞胎：故障集合相同的题 32 组，按所在位置  test + 其余 1 组，train + 其余 9 组，其余 + 其余 22 组
+隔离 1 道（测试题的双胞胎，不训也不评）：
+  [mobile_data_issue]bad_network_preference|data_mode_off|user_abroad_roaming_disabled_on[PERSONA:Easy]
+
+各清单按类别（种子 20261118；留出集用种子，补摸用种子 + 1）：
+                      mms   mobile  service      合计
+  官方 train             33       27       14       74
+  test                 16        9       15       40
+  quarantine            0        1        0        1
+  holdout              60       34        6      100
+  train_pool         1908      210       26     2144
+  probe                48       30       12       90
+
+近邻核对。距离＝两道题的故障集合里，只在一边出现的故障有几个
+  全集去掉测试的 2245 道里，离某道测试题同类、只差 1 个故障的 230 道，差 2 个的 662 道；服务类 32 道里差 1 个的 28 道
+  测试 40 道 → 训练池，同类，最近距离  1：40
+  留出 100 道 → 训练池，同类，最近距离  1：100
+  测试 40 道 → 训练池，不分类别，最近距离  1：40
+  留出 100 道 → 训练池，不分类别，最近距离  1：100
+  测试 40 道 → 官方 train 74 道，同类，最近距离  1：21，2：12，3：7
+  留出 100 道 → 官方 train 74 道，同类，最近距离  1：39，2：37，3：21，4：3
+  测试 40 道 → 官方 train 74 道，不分类别，最近距离  1：22，2：14，3：4
+  留出 100 道 → 官方 train 74 道，不分类别，最近距离  1：45，2：40，3：13，4：2
+
+写好了：data/splits/ 下 test.txt, quarantine.txt, holdout.txt, train_pool.txt, probe.txt 和 manifest.json
+下一步：读一遍报告；没问题就提交 data/splits/，提交以后清单不再改。

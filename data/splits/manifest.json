@@ -1,0 +1,92 @@
+{
+  "created": "2026-11-20T00:51:36+08:00",
+  "command": "scripts/make_splits.py split",
+  "seed": 20261118,
+  "holdout_counts": {
+    "mms_issue": 60,
+    "mobile_data_issue": 34,
+    "service_issue": 6
+  },
+  "probe_counts": {
+    "mms_issue": 48,
+    "mobile_data_issue": 30,
+    "service_issue": 12
+  },
+  "python": "3.12.16",
+  "tau2_data_dir": "/root/ai/upstream/tau2-bench-989d3285/data/tau2/domains/telecom",
+  "sources": {
+    "split_tasks.json": "605b488bb9a6acb3c7f4505240a855fdc8681d09aadb16a8f38b2efcfc5c3aec",
+    "tasks.json": "37e562e1ae3242577407e1303b1548bc64e7ea68e37d36173e6747990ceaf8a4"
+  },
+  "split_core_sha256": "0dac181d985801c326252d7e8806b8959bfa4d4a81f2a08efa2f1ec21587ebb8",
+  "lists": {
+    "test": {
+      "n": 40,
+      "sha256": "0812aff6155fe3d501d204353c14dc49a23b2653a0f41ff295331035bb2baf70",
+      "by_category": {
+        "mms_issue": 16,
+        "mobile_data_issue": 9,
+        "service_issue": 15
+      }
+    },
+    "quarantine": {
+      "n": 1,
+      "sha256": "b5acd1c41e646ed0e0ffee518a4a18350418ebe3d8f2ec6c7869d770f0c3560a",
+      "by_category": {
+        "mms_issue": 0,
+        "mobile_data_issue": 1,
+        "service_issue": 0
+      }
+    },
+    "holdout": {
+      "n": 100,
+      "sha256": "145c39bffdef649d71b7fc2b568f539a49c6cd159c721c487e37de218564bc40",
+      "by_category": {
+        "mms_issue": 60,
+        "mobile_data_issue": 34,
+        "service_issue": 6
+      }
+    },
+    "train_pool": {
+      "n": 2144,
+      "sha256": "0113abd390c1ae682c506848a4e95d8fcc2a003f1326be1f98425fd65b532193",
+      "by_category": {
+        "mms_issue": 1908,
+        "mobile_data_issue": 210,
+        "service_issue": 26
+      }
+    },
+    "probe": {
+      "n": 90,
+      "sha256": "25d286d665fe4a31c461bd5fb376f62e8f480f3f7763cd093108283dd1f5467f",
+      "by_category": {
+        "mms_issue": 48,
+        "mobile_data_issue": 30,
+        "service_issue": 12
+      }
+    },
+    "train_list": {
+      "n": 105,
+      "sha256": "d0fff5ff4b316f99464d665ffa2b8716cc1b4cf7f1ac56547dc059ef52f4da97",
+      "by_category": {
+        "mms_issue": 51,
+        "mobile_data_issue": 40,
+        "service_issue": 14
+      }
+    }
+  },
+  "train_sources": [
+    {
+      "path": "logs/probe-train74-groups.json",
+      "sha256": "1bb130be276d727a284835bd2e5bb0fead98c6ea2049631ca7026a4e2ebe48c8",
+      "run": "/root/ai/artifacts/runs/probe-train74-base-n8/results.json",
+      "n_mixed": 50
+    },
+    {
+      "path": "logs/probe-pool90-groups.json",
+      "sha256": "1f403d4be55eeb8c1ae36e7a1980e33ebe6f41a0bba6b37b996f39ef971bbc4f",
+      "run": "/root/ai/artifacts/runs/probe-pool90-base-n8/results.json",
+      "n_mixed": 55
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# logs/ 放运行时的原始输出，不进仓；要公开的评测结果整理进 results/ 再提交。
+# 训练输出和大文件放 ~/ai/artifacts/。
+logs/
+__pycache__/
+*.pyc
