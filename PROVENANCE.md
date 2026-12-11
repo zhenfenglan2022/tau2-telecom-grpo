@@ -6,6 +6,7 @@
 |---|---|---|---|
 | v1.0 | `4a7e20884b129668cb4b87bd25163acdc1765c0f` | 2026-12-08 | 开发仓前 24 个提交（2026-11-10 至 2026-12-08）的最后一个 |
 | v2.0 | `5f9e0f4583f54c9b99952f4d1da14ef541da3153` | 2026-12-11 03:26 | 4a7e2088 之后唯一的提交，只新加 99 个文件、不改旧文件：T03 闭环的代码、冻结输入与离线验收脚本，以及止损检验当时的代码（`vendor/stoploss/`） |
+| v2.0.1 | 同 v2.0 | 同 v2.0 | 发布仓自己的修正：文档与一个画图脚本，见下文「v2.0.1 改了什么」 |
 
 ## v1.0 导出改了什么
 
@@ -49,6 +50,21 @@
 | `stage1-freeze-manifest.json` | `22a97ac8f508e262e19fa33556bf975f1e741550a76fcaba2c3ee8a3aab83e2d` | `d751e377a92d70ed78a1da9568161ee21d66ab46e618d9c6eb174c0351b36548` |
 | `stage2-freeze-manifest.json` | `dea4bf10a7deb6de75f8ade47f688595a46e978fd03feb3f8ba2640c7e98bef0` | `d5ca835464355c488dde3f22aff96b5e00c2834f03f8de0a3fa187ba31087156` |
 
+## v2.0.1 改了什么
+
+导出来源仍是 `5f9e0f45`，开发仓没有对应的新提交。只改了文档和一个画图脚本，训练、评测与审计的数都没变。
+
+- `README.md`：
+  - 英文摘要里的反事实结果写明是按同一试次配对算的（45/120），拼写统一成美式；
+  - 三条规则统一叫 V1、V2、V3，R1、R₃ 只指口径，免得第三条规则和三规则奖励撞名；
+  - BFCL 一节写明原始响应没发布、表由 `scripts/t03_tables.py` 重算；
+  - 复现一节的路径统一写成 `/root/ai/…`，双终端命令两边都先设变量，安装命令加 `set -o pipefail`；
+  - T02 的固定版本改钉 `942fd36d`。它和原来钉的版本只差模型卡，权重是同一个文件。
+- `results/README.md`：两处措辞。
+- 本页：版本表、T02 的固定版本和这一节。
+- `vendor/stoploss/bfcl/bfcl_report.md`：复核命令后加一段，说明本仓没有两份原始响应，哪几条命令跑不了。
+- `scripts/plot_training.py`：也能读 T03 的训练配置，加 `--model` 参数。不带参数画出的 T02 三个文件和 v2.0 逐字节相同。这是 v1.0 发布过的文件，所以 v1.0 的 110 个文件里，逐字节不变的从 105 个变成 104 个。
+
 ## 结果文件对应开发仓的哪个提交
 
 评测报告和训练配置里记的提交号都是开发仓的。下表列出每个提交号出现在哪些结果文件里，路径相对 `results/`：
@@ -84,7 +100,7 @@ T03 的模型没在第二台机器上重训或复评。代替的做法是：每�
 | 模型 | 仓库与固定版本 | 权重文件的 SHA-256 |
 |---|---|---|
 | 底座 | `Qwen/Qwen3.5-2B`，revision `15852e8c16360a2fea060d615a32b45270f8a8fc` | `model.safetensors-00001-of-00001.safetensors`：`aa33250c4fc64891ddfaba3a314fd9542ea371843c387178b425fbcc5ed680b1` |
-| T02 | `HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b`，revision `c78060103978b4c5d7ff7c987dec02409940384a` | `model.safetensors`：`136c557466d8f2bfc50e8f758df4b9366f956e6f243ad576f93db60c8944e75e` |
+| T02 | `HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b`，revision `942fd36d3e341ac1ba1ddf9f99dfdf804e3193e5` | `model.safetensors`：`136c557466d8f2bfc50e8f758df4b9366f956e6f243ad576f93db60c8944e75e` |
 | T03-Strict | `HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b-t03-strict`，revision `8ff2382baade29cd569ad565a338d6d177292cc7` | `model.safetensors`：`03ae0c940d09b78a4aa8ac99a1981e099c1b9b8df3392cf9c6654cc289461491` |
 
 T02 和 T03-Strict 都是各自训练输出的第 20 步。T03-Data 与 RFT-Clean 的权重没有发布。

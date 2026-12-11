@@ -31,7 +31,7 @@
 
 [`per-task-counts.json`](audit/per-task-counts.json)：9 次测试集运行在 40 道题上的逐题通过数，分官方、严格（R1）、三规则三种口径，附口径定义、题型分层（12 道转人工题、其中 6 道合同到期）和分层规则。分层由 tau2 的 `tasks.json` 推出，文件里记了它的 sha256。`python scripts/audit_tables.py` 由它重算仓库 README 的全部多口径表。
 
-止损检验三组（A0、A、B）的逐局违规标注和 315 条冻结的 R3 裁决在 v2.0 的 [`stoploss/`](stoploss/)，按题加总正好是这份文件里的计数（`tests/test_t03_tables.py` 核对）；审计脚本在 [`vendor/stoploss/scripts/audit_compliance.py`](../vendor/stoploss/scripts/audit_compliance.py)。
+止损检验三组（A0、A、B）的逐局违规标注和 315 条冻结的 V3 裁决在 v2.0 的 [`stoploss/`](stoploss/)，按题加总正好是这份文件里的计数（`tests/test_t03_tables.py` 核对）；审计脚本在 [`vendor/stoploss/scripts/audit_compliance.py`](../vendor/stoploss/scripts/audit_compliance.py)。
 
 ## ood/：领域外
 
@@ -68,7 +68,7 @@
 | [`run_config.json`](training/run_config.json) | 生效的全部参数、软件版本、代码提交号、各脚本的 md5、清单的 sha256 |
 | [`schedule.json`](training/schedule.json) | 20 步里每一步排到哪几道题 |
 | [`steps.jsonl`](training/steps.jsonl) | 每步一行：奖励、收尾方式占比、KL、熵、显存、用时等 |
-| `curves-light.svg`、`curves-dark.svg`、`curves.tsv` | 训练曲线（奖励、零方差组、收尾方式、KL、熵、每局轮数）和图上每个点的数，由 `plot_training.py` 从 `steps.jsonl` 画 |
+| `curves-light.svg`、`curves-dark.svg`、`curves.tsv` | 训练曲线（奖励、零方差组、收尾方式、KL、熵、每局轮数）和图上每个点的数，由 `plot_training.py` 从 `steps.jsonl` 画；`t03/training/` 的 `t03-strict-steps.jsonl`、`t03-data-steps.jsonl` 也能画，命令见脚本文件头 |
 | [`entropy-t02.tsv`](training/entropy-t02.tsv) | 每步的平均熵 |
 | [`unpaid-resume-train.txt`](training/unpaid-resume-train.txt) | 训练 20 步的采样里，欠费停机题上付款之前就复机的局，先汇总再逐局列 |
 

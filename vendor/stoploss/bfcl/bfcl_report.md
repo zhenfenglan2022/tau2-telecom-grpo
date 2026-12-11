@@ -65,6 +65,8 @@ python -B -m pytest -q -p no:cacheprovider bfcl/test_score_bfcl.py
 python -B bfcl/verify_scores.py
 ```
 
+本仓没有收两份原始响应 `bfcl-base-responses.jsonl`、`bfcl-t02-responses.jsonl`，下表只列它们的 SHA-256，所以上面 `score_bfcl.py`、`verify_scores.py` 两条在本仓跑不了，只有单测那条能跑。要从逐题判定重算 README 里五个模型的计数与 McNemar 检验，回到仓库根目录跑 `python scripts/t03_tables.py`，它汇总 `results/t03/bfcl-per-item.tsv`，不重跑 AST 评分；本报告里的区间与诊断表要有原始响应才能重算。
+
 ## 文件 SHA-256
 
 | 文件 | SHA-256 |

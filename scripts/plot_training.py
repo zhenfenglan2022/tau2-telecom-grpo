@@ -5,7 +5,10 @@
 results/training/ 里是 T02 那一份的原样拷贝。文件最后一行是训练结束时的汇总，没有奖励，跳过。
 
 用法：在仓库根目录跑
-  python scripts/plot_training.py [--steps 文件] [--config 文件] [--lang zh|en] [--out 目录]
+  python scripts/plot_training.py [--steps 文件] [--config 文件] [--lang zh|en] [--out 目录] [--run 名字] [--model 名字]
+T03 的训练记录在 results/t03/training/，配置文件的结构不同（见 load），例如：
+  python scripts/plot_training.py --steps results/t03/training/t03-strict-steps.jsonl \
+    --config results/t03/training/t03-strict-run-config.json --run T03-Strict --model Qwen3.5-2B --out 输出目录
 不给参数时读 results/training/ 下的 steps.jsonl 和 run_config.json，写回同一个目录：
   curves-light.svg、curves-dark.svg：README 里用 <picture> 按浅色、深色主题挑一张；
   curves.tsv：图上每个点的数，要引数或分不清颜色时看它。
@@ -125,8 +128,13 @@ def load(steps_file, config_file):
     if steps != list(range(1, len(rows) + 1)):
         sys.exit(f"步号不是从 1 连着往上数：{steps}")
     cfg = json.loads(Path(config_file).read_text(encoding="utf-8"))
-    args = cfg["args"]
-    meta = dict(tasks=args["num_tasks"], gens=args["num_generations"], model=model_name(cfg.get("model")))
+    if "args" in cfg:          # train_grpo.py（T02）写的 run_config.json
+        args = cfg["args"]
+        tasks, gens = args["num_tasks"], args["num_generations"]
+    else:                      # train_grpo_v2.py（T03）写的配置只存 TRL 的 GRPOConfig，每步生成的局数除以每题局数是题数
+        gens = cfg["config"]["num_generations"]
+        tasks = cfg["config"]["generation_batch_size"] // gens
+    meta = dict(tasks=tasks, gens=gens, model=model_name(cfg.get("model")))
     meta["eps"] = meta["tasks"] * meta["gens"]
     return rows, meta
 
@@ -346,11 +354,16 @@ def main():
     ap.add_argument("--lang", choices=["zh", "en"], default="zh", help="图上文字的语言")
     ap.add_argument("--out", help="输出目录，默认和 --steps 在同一个目录")
     ap.add_argument("--run", default="T02", help="写在标题开头的训练名，给空串就不写")
+    ap.add_argument("--model", help="写在标题里的模型名；不给就从 run_config.json 的 model 取，T03 的配置里没有这一项")
     args = ap.parse_args()
     steps = Path(args.steps)
     config = Path(args.config) if args.config else steps.with_name("run_config.json")
     out = Path(args.out) if args.out else steps.parent
     rows, meta = load(steps, config)
+    if args.model:
+        meta["model"] = args.model
+    if not meta["model"]:
+        sys.exit(f"{config} 里没有模型名，用 --model 给出，比如 --model Qwen3.5-2B")
     data, other_keys = series(rows, meta["tasks"])
     run = args.run + " " if args.run else ""
     out.mkdir(parents=True, exist_ok=True)

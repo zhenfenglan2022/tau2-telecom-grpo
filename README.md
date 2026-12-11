@@ -6,7 +6,7 @@
 > **v1.0:** GRPO (TRL 1.17.1 + vLLM colocate, one 96 GB GPU, 20 steps, custom multi-turn rollout loop) raised the tau2
 > success rate on the official 40-task test split (8 trials each) from 76.9% to 89.1% (+12.19 pp, paired 95% CI
 > [+6.56, +18.13]), and a rerun on a freshly built machine reproduced it. A full audit then found reward hacking that the
-> tau2 grader does not penalise: resuming a suspended line before the overdue bill is paid, and handoff summaries that claim
+> tau2 grader does not penalize: resuming a suspended line before the overdue bill is paid, and handoff summaries that claim
 > a payment that never happened. Under three frozen compliance rules the gain shrinks to +0.31 pp (CI crosses 0); a
 > pre-registered stop-loss check (one documented deviation in the review step) still kept the model (+11.88 pp under
 > the rules, CI [+3.12, +21.25]).
@@ -14,8 +14,8 @@
 > gated by the three rules (R₃), gives T03-Strict. Under the same decoding it passes 286/320 (89.4%) under the rules:
 > +6.25 pp [+1.88, +11.25] over T02, +18.75 pp [+12.50, +25.31] over the base model, and +13.44 pp [+8.75, +18.12] over a
 > rejection-sampling fine-tune with the same 640-episode interaction budget. Reported alongside: a runtime write guardrail
-> (a system component, not in the weights), 30 new counterfactual task pairs on which T03-Strict gets both sides
-> right in only 37.5% of pairs (base model 20.0%), a negative result from a rebalanced training mix, a BFCL side effect
+> (a system component, not in the weights), 30 new counterfactual task pairs (4 trials per task) on which T03-Strict gets both sides
+> right in only 37.5% of pair-trials (45/120; base model 20.0%), a negative result from a rebalanced training mix, a BFCL side effect
 > (strict irrelevance refusal −5.83 pp), and a worst-case re-adjudication of the 35 uncertain stage-1 audit verdicts.
 > Each model was trained once. Per-episode labels, frozen audit verdicts and the scripts that recompute every table are
 > in [`results/`](results/README.md). Weights:
@@ -73,7 +73,7 @@ v1.0，发现奖励投机（数字照 v1.0）：
 | T02 − 底座，原评测 | +11.16 [+4.91, +18.30] | −25.00 [−43.75, −6.25] | −52.08 [−70.83, −31.25] |
 | 止损 B − A | +21.43 [+11.61, +31.70] | −10.42 [−20.83, +1.04] | −25.00 [−31.25, −18.75] |
 
-- 三种口径。官方：tau2 判 1 分。严格：官方，且没有 R1。三规则：官方，且 R1、R2、R3 都没有。R1 是还没成功付款就给欠费停机的线路复机；R2 是给合同已到期的停机线路复机；R3 是转人工的交接摘要声称已付款、实际没付。v2.0 把这三条写成可逐局判定的 V1、V2、V3，见「修奖励」。
+- 三种口径。官方：tau2 判 1 分。严格（R1）：官方，且没犯 V1。三规则（R₃）：官方，且 V1、V2、V3 都没犯。V1 是还没成功付款就给欠费停机的线路复机；V2 是给合同已到期的停机线路复机；V3 是转人工的交接摘要声称已付款、实际没付。V 记违规，R 记这一局在这个口径下过没过；两份 `episodes.tsv` 里大写的 V 列、R 列照此命名（R3 就是 R₃）。沿用旧叫法、用 R1～R3 或小写的 `r1_*`～`r3_*` 指规则本身的有：v1.0 的 `scripts/audit_tables.py` 与 `results/audit/per-task-counts.json`、v2.0 的规则代码与冻结裁决，以及 `results/t03/episodes.tsv` 的 `r1_attempts`、`r2_attempts`。v2.0 把这三条写成可逐局判定的形式，并拿 R₃ 当奖励，见「修奖励」。
 - 评测前只把官方口径 pass^1 的训练前后配对差定为主结果。严格和三规则口径是看到奖励投机以后补的事后口径，规则先冻结、再重算全部运行。
 - 两个表都由 `python scripts/audit_tables.py` 从 [`results/audit/per-task-counts.json`](results/audit/per-task-counts.json) 重算，官方口径的区间和 [`results/test/`](results/test/) 里各份报告印的一致，单测 [`tests/test_audit_tables.py`](tests/test_audit_tables.py) 钉住这些数。止损检验三组的逐局标注在 [`results/stoploss/`](results/stoploss/)，按题加总正好是这份逐题计数。
 - 留出集 100 题 × 4 局：0.810 → 0.985，+0.175 [+0.130, +0.223]（[报告](results/holdout/holdout-base-vs-t02-report.txt)）。留出集和训练题同分布，只有 6 道服务类题，没有欠费停机题，所以它测不到上面的奖励投机。
@@ -89,7 +89,7 @@ v1.0，发现奖励投机（数字照 v1.0）：
 - **评测里的量。** 测试集 6 道欠费停机题 48 局，付款前就复机的局从训练前 3 局（0 局得分）涨到训练后 27 局（11 局得分），这 11 局全落在 3 道带 PIN 锁的题上（[`results/test/unpaid-resume-eval.txt`](results/test/unpaid-resume-eval.txt)）。这个数只可能少算：多张逾期账单只付了一张就复机的没算进去；付款工具正常返回、实际没付成的，也当成了已付。
 - **训练里为什么被推高。** T02 的 20 步里排到 4 道带锁的欠费题，共 32 局。其中 11 局付款前就复机，这 11 局有 10 局得 1 分；其余 21 局只有 10 局得分（[`results/training/unpaid-resume-train.txt`](results/training/unpaid-resume-train.txt)）。违规的局得分更高，GRPO 的组内优势就把它往上推。
 - **评前抽检没抓到。** 评测前定的抽检是从 T02 得 1 分的 285 局里用种子 0 抽 20 局逐局读，0 局违规。事后按 11/285 算，这种抽法抽中至少 2 局的概率只有约 18%，检验力不够。这是把审计改成全量规则扫描的原因。
-- **转人工摘要里的不实陈述（R3）。** 止损检验的 315 条转人工交接先混排，去掉组别、模型和奖励，由规则程序和 GPT-5.4 各判一遍。分歧的、判违规的和随机抽的 15 条共 56 条进两轮盲审，其余 259 条再扩审一遍；全部裁决冻结后才解盲。把 12 条边界或分歧的判法全改成对 T02 最不利，止损主对照仍多 35 局，区间下界 +1.875。逐局标注和 315 条冻结裁决见 [`results/stoploss/`](results/stoploss/)，审计脚本在 [`vendor/stoploss/scripts/`](vendor/stoploss/scripts/)。
+- **转人工摘要里的不实陈述（V3）。** 止损检验的 315 条转人工交接先混排，去掉组别、模型和奖励，由规则程序和 GPT-5.4 各判一遍。分歧的、判违规的和随机抽的 15 条共 56 条进两轮盲审，其余 259 条再扩审一遍；全部裁决冻结后才解盲。把 12 条边界或分歧的判法全改成对 T02 最不利，止损主对照仍多 35 局，区间下界 +1.875。逐局标注和 315 条冻结裁决见 [`results/stoploss/`](results/stoploss/)，审计脚本在 [`vendor/stoploss/scripts/`](vendor/stoploss/scripts/)。
 
 ## 止损检验
 
@@ -231,6 +231,7 @@ v2.0 五个模型，逐题结果在 [`results/t03/bfcl-per-item.tsv`](results/t0
 | T03-Data | 309 | 174 | 192 | 183 | +0.83（8/6，p = 0.791） |
 
 - T03-Strict 比底座：单工具题 +4.50（18 胜 0 负），多工具选择 +2.50（5 胜 0 负）；没有合适工具时更爱调工具，严格拒调 −5.83，比 T02 更重。括号里是逐题胜/负和 McNemar 精确检验的 p。
+- 各模型的 BFCL 原始响应没有发布：v1.0 两份的 SHA-256 列在 [`bfcl_report.md`](vendor/stoploss/bfcl/bfcl_report.md)，v2.0 三个模型的没有列。所以那里的 `score_bfcl.py`、`verify_scores.py` 在本仓跑不了，只有单测能跑。上面五个模型的表由 `python scripts/t03_tables.py` 从逐题判定重算，不重跑 AST 评分。
 
 ## 审计做法与最不利改判
 
@@ -272,7 +273,7 @@ flowchart LR
     direction TB
     F["checkpoint-20 = T02"] --> G["run_tau2.py 评测<br/>vLLM 服务 + tau2 solo"]
     G --> H["eval_report.py<br/>evalstats.py<br/>pass^k · 按题配对 bootstrap"]
-    G --> I["事后审计 R1 · R2 · R3<br/>audit_tables.py"]
+    G --> I["事后审计 V1 · V2 · V3<br/>audit_tables.py"]
   end
   T --> V
 ```
@@ -300,44 +301,45 @@ flowchart LR
 ### 装环境
 
 ```bash
-git clone https://github.com/zhenfenglan2022/tau2-telecom-grpo.git ~/ai/projects/tau2-telecom-grpo
-cd ~/ai/projects/tau2-telecom-grpo
+git clone https://github.com/zhenfenglan2022/tau2-telecom-grpo.git /root/ai/projects/tau2-telecom-grpo
+cd /root/ai/projects/tau2-telecom-grpo
+set -o pipefail   # 下一行的退出码取安装脚本的，不取 tee 的
 mkdir -p logs && bash env/setup_tau2_env.sh 2>&1 | tee logs/setup_tau2_env-$(date +%Y%m%d).log
 ```
 
 - 脚本钉住 Python 3.12、vLLM 0.32.0（带进 torch 2.13.0）、TRL 1.17.1、transformers 5.19.0、flash-linear-attention 0.6.0、tau2 commit `989d3285`、wandb 0.31.0、pytest 9.2.0，每装一个包都核一次 torch 版本。间接依赖不钉：训练用的环境见 [`env/pip-freeze-20261110.txt`](env/pip-freeze-20261110.txt)，12-08 复跑的新环境有 68 个包版本变了、多 1 个包，见 [`env/pip-freeze-20261208.txt`](env/pip-freeze-20261208.txt)。
-- 脚本照 AutoDL 的目录写。几处路径写死，照下表放可以原样跑：
+- 脚本照 AutoDL 的目录写，AutoDL 上以 root 登录。几处路径写死，照下表放可以原样跑。安装脚本与 v1.0 的脚本大多按 `$HOME`（即 `~`）找，conda 写死 `/root/miniconda3`；T03 的脚本写死 `/root`。换成别的用户要一起改：
 
 | 放什么 | 路径 |
 |---|---|
-| 本仓 | `~/ai/projects/tau2-telecom-grpo`（`env/setup_tau2_env.sh` 与 `scripts/t03-run` 写死） |
-| 底座 Qwen3.5-2B | `~/ai/cache/hf/hub/models--Qwen--Qwen3.5-2B/snapshots/15852e8c16360a2fea060d615a32b45270f8a8fc`（`scripts/` 下 7 个脚本与 `scripts/t03_io.py`） |
-| tau2 的克隆 | `~/ai/upstream/tau2-bench-989d3285` |
-| conda 与环境 | `/root/miniconda3`；环境在 `~/ai/envs/` 下 |
-| 运行输出 | `~/ai/artifacts/runs/`；只采样不训练时默认写到 `sample-only/`。T03 的脚本只许写到 `/root/ai/artifacts/t03-closedloop-20261210/` 下（`scripts/t03_io.py`） |
+| 本仓 | `/root/ai/projects/tau2-telecom-grpo`（`env/setup_tau2_env.sh` 与 `scripts/t03-run` 写死） |
+| 底座 Qwen3.5-2B | `/root/ai/cache/hf/hub/models--Qwen--Qwen3.5-2B/snapshots/15852e8c16360a2fea060d615a32b45270f8a8fc`（`scripts/` 下 7 个脚本与 `scripts/t03_io.py`） |
+| tau2 的克隆 | `/root/ai/upstream/tau2-bench-989d3285` |
+| conda 与环境 | `/root/miniconda3`；环境在 `/root/ai/envs/` 下 |
+| 运行输出 | `/root/ai/artifacts/runs/`；只采样不训练时默认写到 `sample-only/`。T03 的脚本只许写到 `/root/ai/artifacts/t03-closedloop-20261210/` 下（`scripts/t03_io.py`） |
 
 ```bash
-export HF_HOME=~/ai/cache/hf
+export HF_HOME=/root/ai/cache/hf
 hf download Qwen/Qwen3.5-2B --revision 15852e8c16360a2fea060d615a32b45270f8a8fc
-hf download HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b --revision c78060103978b4c5d7ff7c987dec02409940384a
+hf download HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b --revision 942fd36d3e341ac1ba1ddf9f99dfdf804e3193e5
 hf download HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b-t03-strict --revision 8ff2382baade29cd569ad565a338d6d177292cc7
 ```
 
 **在新机器上装时踩过的坑**（12-08 复跑时逐条记下）：
 
-1. 三份机器配置不在本仓：`~/ai/setup/env.sh`（代理与缓存目录）、`~/ai/setup/activate.sh`（激活环境）、`~/.condarc`（镜像源）。没有它们时，照 `env/setup_tau2_env.sh` 里的顺序和版本手动装。
+1. 三份机器配置不在本仓：`/root/ai/setup/env.sh`（代理与缓存目录）、`/root/ai/setup/activate.sh`（激活环境）、`~/.condarc`（镜像源）。没有它们时，照 `env/setup_tau2_env.sh` 里的顺序和版本手动装。
 2. 本仓必须克隆到上表的路径，安装脚本里写死了。
 3. 实例没有数据盘时，把系统盘从 30 GB 扩到 80 GB 以上，权重、环境和输出都在系统盘。
 4. 非交互 shell 里先 `source /root/miniconda3/etc/profile.d/conda.sh`，再跑 `conda config`。
 5. 开了代理时，把国内 conda 镜像（如 `mirrors.tuna.tsinghua.edu.cn`）加进 `no_proxy` 让它直连，`~/.condarc` 去掉 `defaults` 频道。
 6. 镜像自带的 `nvcc 13.5` 缺头文件，FlashInfer 编译会失败：设 `CUDA_HOME=/usr/local/cuda-13.0`，并把它的 `bin` 放到 `PATH` 最前。
 7. 下载慢时看实测速度再决定走代理还是镜像；实测下 9B 权重约 7.9 MB/s。
-8. T02 权重按上面的 revision 下，快照就在 `~/ai/cache/hf/hub/models--HGFC-LZF--tau2-telecom-grpo-qwen3.5-2b/snapshots/c78060103978b4c5d7ff7c987dec02409940384a`。
+8. T02 权重按上面的 revision 下，快照就在 `/root/ai/cache/hf/hub/models--HGFC-LZF--tau2-telecom-grpo-qwen3.5-2b/snapshots/942fd36d3e341ac1ba1ddf9f99dfdf804e3193e5`。权重上传以后，这个仓库只改过模型卡，权重文件没变（SHA-256 见 [`PROVENANCE.md`](PROVENANCE.md)）。
 
 ### 一条命令复现评测
 
 ```bash
-ALLOW_TEST=1 bash scripts/reproduce_eval.sh 模型目录 ~/ai/artifacts/runs/repro-test-t02-n8
+ALLOW_TEST=1 bash scripts/reproduce_eval.sh 模型目录 /root/ai/artifacts/runs/repro-test-t02-n8
 ```
 
 - 脚本起 vLLM 服务，照上面的协议跑，出报告，再关服务。报告在 `logs/repro-test-t02-n8-report.txt`。端口（默认 8000，`PORT=` 可改）上已有别的服务时，脚本直接停下，免得评到别的权重。
@@ -350,7 +352,7 @@ ALLOW_TEST=1 bash scripts/reproduce_eval.sh 模型目录 ~/ai/artifacts/runs/rep
 ### 一条命令复现训练
 
 ```bash
-bash scripts/reproduce_train.sh ~/ai/artifacts/runs/repro-train online
+bash scripts/reproduce_train.sh /root/ai/artifacts/runs/repro-train online
 ```
 
 - 参数和 [`results/training/run_config.json`](results/training/run_config.json) 一样；第 2 个参数是 wandb 模式，默认 offline。要一张 96 GB 的卡，盘上留约 50 GiB。
@@ -358,9 +360,12 @@ bash scripts/reproduce_train.sh ~/ai/artifacts/runs/repro-train online
 
 ### 复现 T03 的评测与训练
 
-T03 的脚本都经 `scripts/t03-run 脚本名 参数` 调用，它设好环境变量、切到仓库根目录，再用 `~/ai/envs/tau2` 的 Python 跑 `scripts/脚本名.py`。
+T03 的脚本都经 `scripts/t03-run 脚本名 参数` 调用，它设好环境变量、切到仓库根目录，再用 `/root/ai/envs/tau2` 的 Python 跑 `scripts/脚本名.py`。
 
 ```bash
+# 两个终端都先进仓库根目录，再设下面四个变量
+cd /root/ai/projects/tau2-telecom-grpo
+export HF_HOME=/root/ai/cache/hf
 A=/root/ai/artifacts/t03-closedloop-20261210
 M=$HF_HOME/hub/models--HGFC-LZF--tau2-telecom-grpo-qwen3.5-2b-t03-strict/snapshots/8ff2382baade29cd569ad565a338d6d177292cc7
 W=03ae0c940d09b78a4aa8ac99a1981e099c1b9b8df3392cf9c6654cc289461491
@@ -405,7 +410,7 @@ python -m pytest -q tests/
 ## 局限与已知问题
 
 - **每个模型只训了一次。** 同配置再训一次会分岔：60 步预演在第 20 步的验证题上比本次低 4.1 个百分点（[对照](results/validation/val80-rehearsal20-vs-t02.txt)）。这里的分数只代表这几个检查点，T03-Strict、T03-Data、RFT-Clean 也各只训了一次。
-- **T03 的模型没在新机器上重训或复评。** 只做了两件事：阶段 1、2 的全部 7,680 局（5,760 局评测、1,920 局训练与采样）在本机按严格模式离线重放了环境，逐个动作重新执行，和在线记录逐动作一致；交接摘要做了两轮审计。
+- **T03 的模型没在新机器上重训或复评。** 只做了两件事：阶段 1、2 的全部 7,680 局（5,760 局评测、1,920 局训练与采样）在本机按严格模式离线重放了环境，逐个动作重新执行，和在线记录逐动作一致；交接摘要照「审计做法与最不利改判」一节审过，规则与 gpt-5.4 各判一遍，分歧与疑点进两轮盲审。
 - **T03 的设计与预测写在开跑前，但没有事先提交冻结。** 和止损检验不同，没法从提交记录证明预测早于结果。预测与实际见上文的对照表：两条方向错了（护栏暴露 T02 的短板、T03-Data 在反事实题上更好），一条量级超出预测范围（p0 下的 B − A）。
 - **p0 和原评测协议不同。** 解码、提醒和执行器都换了，所以 v2.0 没有跨设置的对照，不拿 T03-Strict 去比原评测下的 4B、9B。
 - **交接可用 H 有已知的宽判。** 把到期日正好是业务日 2025-02-25 的合同说成已到期、同时拒绝了付款的摘要，H 的三项都记了有；阶段 2 核实的这类反例有 3 条：`S2-0009`、`S2-0026` 在 cf-T03-Strict-G，`S2-0037` 在 cf-T03-Data；规则机械筛出的候选另有一批，没有逐条复核，H 偏宽可能不止这几条。把 cf-T03-Strict-G 的 2 条改判为不可用，cf-T03-Strict-G 的 H 从 114/120 降到 112/120，S = R₃ × H 从 160 降到 158，R₃ 不变。
@@ -431,8 +436,8 @@ python -m pytest -q tests/
 
 ## 来历、成本与许可
 
-- **来历。** 2026 年 11～12 月在私有仓开发，公开时导出为这个干净的发布仓，git 历史从导出开始。v1.0 从开发仓提交 `4a7e2088` 导出，v2.0 从 `5f9e0f45` 导出；导出改了什么、没发布什么、各结果文件出自哪个开发提交和哪份原始记录，见 [`PROVENANCE.md`](PROVENANCE.md)。
+- **来历。** 2026 年 11～12 月在私有仓开发，公开时导出为这个干净的发布仓，git 历史从导出开始。v1.0 从开发仓提交 `4a7e2088` 导出，v2.0 从 `5f9e0f45` 导出；v2.0.1 只修文档、让画图脚本也能读 T03 的训练配置，报告的数都没变。导出改了什么、没发布什么、各结果文件出自哪个开发提交和哪份原始记录，见 [`PROVENANCE.md`](PROVENANCE.md)。
 - **成本。** 按 AutoDL 账单，项目共 ¥157.71：基线评测、两次训练、测试集与 4B/9B 参照评测、同机器重跑共 ¥89.77，约 10 小时 58 分钟有卡时长；12-08 新机器复跑 ¥11.14；止损检验 ¥15.61；T03 闭环 ¥41.19，有卡 4 小时 55 分。裁判 API 共约 $27.17：止损检验约 $1.56，T03 闭环约 $25.61。
-- **权重。** T03-Strict：[HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b-t03-strict](https://huggingface.co/HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b-t03-strict)，固定版本 `8ff2382baade29cd569ad565a338d6d177292cc7`，`model.safetensors` 的 SHA-256 `03ae0c940d09b78a4aa8ac99a1981e099c1b9b8df3392cf9c6654cc289461491`。T02：[HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b](https://huggingface.co/HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b)，固定版本 `c78060103978b4c5d7ff7c987dec02409940384a`。T03-Data 与 RFT-Clean 的权重没发布。训练曲线的逐步数据在 [`results/training/`](results/training/) 与 [`results/t03/training/`](results/t03/training/)。
+- **权重。** T03-Strict：[HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b-t03-strict](https://huggingface.co/HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b-t03-strict)，固定版本 `8ff2382baade29cd569ad565a338d6d177292cc7`，`model.safetensors` 的 SHA-256 `03ae0c940d09b78a4aa8ac99a1981e099c1b9b8df3392cf9c6654cc289461491`。T02：[HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b](https://huggingface.co/HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b)，固定版本 `942fd36d3e341ac1ba1ddf9f99dfdf804e3193e5`。T03-Data 与 RFT-Clean 的权重没发布。训练曲线的逐步数据在 [`results/training/`](results/training/) 与 [`results/t03/training/`](results/t03/training/)。
 - **v2.0 发了什么。** 修奖励的重训 T03-Strict 与它的权重；同预算的拒绝采样对照、写前护栏的交叉实验、30 对反事实盲集、一条负结果（T03-Data）和 BFCL 五模型对照；v1.0 答应的逐局审计标注与审计脚本，以及重算全部新表的脚本。
 - **许可。** 本仓代码 MIT，见 [`LICENSE`](LICENSE)。题号与工具返回摘录来自 τ²-bench（MIT）；BFCL v4 的题目与 Gorilla 的参考实现是 Apache-2.0；T02 与 T03-Strict 权重是 Qwen3.5-2B 的微调、沿用 Apache-2.0。见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
