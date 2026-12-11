@@ -1,0 +1,10 @@
+{
+  "model": "gpt-5.4-2026-03-05",
+  "items": 762,
+  "first_pass_disagreements": 591,
+  "blind_inputs_sha256": "45b4d29fe7c7bd21ec1841623af8f57b81a7d1dd29f07f643edeb285ab89f133",
+  "rule_sha256": "7d3aa781886367533768f24811f5925e4c823876aa0b40a732d13f633798012f",
+  "ai_sha256": "6150f885c7f8f8a41b5ee03f399e7c7752c1b562e85171f85189ef0b1d18dbf5",
+  "review_sha256": "ca9aaf8393264794ad43d8b6bc7d4b3285c2e10fd571dfe234a9396a28f06c4e",
+  "frozen_sha256": "ca9aaf8393264794ad43d8b6bc7d4b3285c2e10fd571dfe234a9396a28f06c4e"
+}

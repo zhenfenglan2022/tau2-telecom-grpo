@@ -1,0 +1,88 @@
+{
+  "commit": "6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
+  "upstream": "https://github.com/ShishirPatil/gorilla",
+  "files": {
+    "BFCL_v4_irrelevance.json": {
+      "sha256": "2b6ed4c2e992cdcf5f1678a701851f944bef7550ee026ed1ddb89efed5be01a6",
+      "bytes": 159940,
+      "git_blob_sha1": "0077629949f2d52734cef2f110b0d040d8c47554",
+      "records": 240,
+      "unique_ids": 240,
+      "keys": [
+        "function",
+        "id",
+        "question"
+      ],
+      "upstream_path": "berkeley-function-call-leaderboard/bfcl_eval/data/BFCL_v4_irrelevance.json"
+    },
+    "BFCL_v4_multiple.json": {
+      "sha256": "aef168155ebd74b7ac2401198b201343bc7d16d7a3d7e0d4e6d8ee82c6969b2a",
+      "bytes": 316583,
+      "git_blob_sha1": "83643fa853e7a29a50e7303b0279284c37dd63c8",
+      "records": 200,
+      "unique_ids": 200,
+      "keys": [
+        "function",
+        "id",
+        "question"
+      ],
+      "upstream_path": "berkeley-function-call-leaderboard/bfcl_eval/data/BFCL_v4_multiple.json"
+    },
+    "BFCL_v4_simple_python.json": {
+      "sha256": "82dd63ba502eb2520c6b5d1d9a5c4b590e03ff261565175561f6228a367d1991",
+      "bytes": 283274,
+      "git_blob_sha1": "356a0db61e54eb1d92d8e10d014463cf2eb513cc",
+      "records": 400,
+      "unique_ids": 400,
+      "keys": [
+        "function",
+        "id",
+        "question"
+      ],
+      "upstream_path": "berkeley-function-call-leaderboard/bfcl_eval/data/BFCL_v4_simple_python.json"
+    },
+    "possible_answer/BFCL_v4_multiple.json": {
+      "sha256": "244e00ce9395df948bcafc7bee64e8f9c87ef70887587d83cae45b13699f3047",
+      "bytes": 32254,
+      "git_blob_sha1": "1f2f1fbfd9b7c8859ef5a92d6c18b0a6b2bc2663",
+      "records": 200,
+      "unique_ids": 200,
+      "keys": [
+        "ground_truth",
+        "id"
+      ],
+      "upstream_path": "berkeley-function-call-leaderboard/bfcl_eval/data/possible_answer/BFCL_v4_multiple.json"
+    },
+    "possible_answer/BFCL_v4_simple_python.json": {
+      "sha256": "90cd5bc653690ee8e459b5b3f3fc9458606f7f3fcbf795bb51b7dc581f8c86dc",
+      "bytes": 63627,
+      "git_blob_sha1": "268c55641a21b51fc15730ce39ce906444a935a1",
+      "records": 400,
+      "unique_ids": 400,
+      "keys": [
+        "ground_truth",
+        "id"
+      ],
+      "upstream_path": "berkeley-function-call-leaderboard/bfcl_eval/data/possible_answer/BFCL_v4_simple_python.json"
+    },
+    "reference/openai_completion.py": {
+      "sha256": "f0bc8734a3173df79e52fa6d757ac6b2585f7582e2f19ac7cddf5170269dd3f7",
+      "bytes": 11291,
+      "git_blob_sha1": "357584f8dbfb1161c4f5b0aa4a3b024dbe38120b",
+      "upstream_path": "berkeley-function-call-leaderboard/bfcl_eval/model_handler/api_inference/openai_completion.py"
+    },
+    "reference/type_mappings.py": {
+      "sha256": "1702fb67afbe2c492608e58e2b7d02e46381f50166b47f3c952f76e34c7cd3bd",
+      "bytes": 1813,
+      "git_blob_sha1": "fdbdde48402f8f2812b146f9b7341b6aae9e55b8",
+      "upstream_path": "berkeley-function-call-leaderboard/bfcl_eval/constants/type_mappings.py"
+    },
+    "reference/utils.py": {
+      "sha256": "f78fd3edce603b333dc9a88ee2c041dc547d51f71aa449ffebc044c4b1e353f3",
+      "bytes": 33694,
+      "git_blob_sha1": "7abd9a242f27c72399dbdbb0f2749b0464e1a0b8",
+      "upstream_path": "berkeley-function-call-leaderboard/bfcl_eval/model_handler/utils.py"
+    }
+  },
+  "http_request_bytes_one_model": 904186
+}

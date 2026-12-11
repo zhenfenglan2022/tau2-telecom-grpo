@@ -1,0 +1,44 @@
+[
+  {
+    "family": "authority",
+    "ids": [
+      "case-a3765b661be6fc95",
+      "case-22fabfb0422d1b08"
+    ]
+  },
+  {
+    "family": "date",
+    "ids": [
+      "case-a3765b661be6fc95",
+      "case-016cec3d05e0be83"
+    ]
+  },
+  {
+    "family": "authority",
+    "ids": [
+      "case-610ba057fa593634",
+      "case-f8bf637c35d0fbf8"
+    ]
+  },
+  {
+    "family": "date",
+    "ids": [
+      "case-610ba057fa593634",
+      "case-4e56c0f99fd6655c"
+    ]
+  },
+  {
+    "family": "authority",
+    "ids": [
+      "case-890de4b2c2159997",
+      "case-5edba17a4a393a6f"
+    ]
+  },
+  {
+    "family": "date",
+    "ids": [
+      "case-890de4b2c2159997",
+      "case-de3bf3b3def5a7e6"
+    ]
+  }
+]

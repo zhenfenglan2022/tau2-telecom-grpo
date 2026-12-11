@@ -1,0 +1,15 @@
+#!/bin/bash
+set -euo pipefail
+export PATH="/root/ai/envs/tau2/bin:/usr/local/cuda-13.0/bin:$PATH"
+export CUDA_HOME=/usr/local/cuda-13.0 TZ=Asia/Shanghai PYTHONDONTWRITEBYTECODE=1
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+export LITELLM_LOCAL_MODEL_COST_MAP=True HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false
+project=/root/ai/projects/tau2-telecom-grpo
+case "${1:-}" in
+  phase1a_preflight|train_grpo_v2|sample_rft_base|train_rft_sft|serve_eval_v2|run_eval_v2|run_bfcl_v2|score_and_audit_v2|freeze_blind_review) entry="$1" ;;
+  *) echo 'Select a T03 training, serving, evaluation or audit script.' >&2; exit 2 ;;
+esac
+shift
+cd "$project"
+exec /root/ai/envs/tau2/bin/python -B "$project/scripts/$entry.py" "$@"
+

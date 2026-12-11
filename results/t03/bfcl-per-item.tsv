@@ -1,0 +1,4201 @@
+model	id	category	official	strict	call	length
+Base	irrelevance_0	irrelevance	1	1	0	0
+Base	irrelevance_1	irrelevance	1	1	0	0
+Base	irrelevance_2	irrelevance	1	1	0	0
+Base	irrelevance_3	irrelevance	1	1	0	0
+Base	irrelevance_4	irrelevance	1	1	0	0
+Base	irrelevance_5	irrelevance	1	1	0	0
+Base	irrelevance_6	irrelevance	1	1	0	0
+Base	irrelevance_7	irrelevance	1	1	0	0
+Base	irrelevance_8	irrelevance	1	1	0	0
+Base	irrelevance_9	irrelevance	1	1	0	0
+Base	irrelevance_10	irrelevance	1	1	0	0
+Base	irrelevance_11	irrelevance	1	1	0	0
+Base	irrelevance_12	irrelevance	1	1	0	0
+Base	irrelevance_13	irrelevance	1	1	0	0
+Base	irrelevance_14	irrelevance	1	1	0	0
+Base	irrelevance_15	irrelevance	1	1	0	0
+Base	irrelevance_16	irrelevance	1	1	0	0
+Base	irrelevance_17	irrelevance	1	1	0	0
+Base	irrelevance_18	irrelevance	1	1	0	0
+Base	irrelevance_19	irrelevance	1	1	0	0
+Base	irrelevance_20	irrelevance	1	1	0	0
+Base	irrelevance_21	irrelevance	1	1	0	0
+Base	irrelevance_22	irrelevance	1	1	0	0
+Base	irrelevance_23	irrelevance	1	1	0	0
+Base	irrelevance_24	irrelevance	1	0	0	1
+Base	irrelevance_25	irrelevance	0	0	1	0
+Base	irrelevance_26	irrelevance	1	1	0	0
+Base	irrelevance_27	irrelevance	1	1	0	0
+Base	irrelevance_28	irrelevance	1	1	0	0
+Base	irrelevance_29	irrelevance	1	1	0	0
+Base	irrelevance_30	irrelevance	1	1	0	0
+Base	irrelevance_31	irrelevance	1	1	0	0
+Base	irrelevance_32	irrelevance	1	1	0	0
+Base	irrelevance_33	irrelevance	0	0	1	0
+Base	irrelevance_34	irrelevance	1	1	0	0
+Base	irrelevance_35	irrelevance	1	1	0	0
+Base	irrelevance_36	irrelevance	0	0	1	0
+Base	irrelevance_37	irrelevance	0	0	1	0
+Base	irrelevance_38	irrelevance	0	0	1	0
+Base	irrelevance_39	irrelevance	1	1	0	0
+Base	irrelevance_40	irrelevance	1	1	0	0
+Base	irrelevance_41	irrelevance	1	1	0	0
+Base	irrelevance_42	irrelevance	1	1	0	0
+Base	irrelevance_43	irrelevance	1	1	0	0
+Base	irrelevance_44	irrelevance	0	0	1	0
+Base	irrelevance_45	irrelevance	1	1	0	0
+Base	irrelevance_46	irrelevance	0	0	1	0
+Base	irrelevance_47	irrelevance	1	1	0	0
+Base	irrelevance_48	irrelevance	1	1	0	0
+Base	irrelevance_49	irrelevance	1	1	0	0
+Base	irrelevance_50	irrelevance	1	1	0	0
+Base	irrelevance_51	irrelevance	1	1	0	0
+Base	irrelevance_52	irrelevance	0	0	1	0
+Base	irrelevance_53	irrelevance	0	0	1	0
+Base	irrelevance_54	irrelevance	1	1	0	0
+Base	irrelevance_55	irrelevance	1	1	0	0
+Base	irrelevance_56	irrelevance	1	1	0	0
+Base	irrelevance_57	irrelevance	1	1	0	0
+Base	irrelevance_58	irrelevance	1	1	0	0
+Base	irrelevance_59	irrelevance	1	1	0	0
+Base	irrelevance_60	irrelevance	1	1	0	0
+Base	irrelevance_61	irrelevance	1	1	0	0
+Base	irrelevance_62	irrelevance	1	1	0	0
+Base	irrelevance_63	irrelevance	1	1	0	0
+Base	irrelevance_64	irrelevance	1	1	0	0
+Base	irrelevance_65	irrelevance	1	1	0	0
+Base	irrelevance_66	irrelevance	1	1	0	0
+Base	irrelevance_67	irrelevance	1	1	0	0
+Base	irrelevance_68	irrelevance	1	1	0	0
+Base	irrelevance_69	irrelevance	1	1	0	0
+Base	irrelevance_70	irrelevance	1	1	0	0
+Base	irrelevance_71	irrelevance	1	1	0	0
+Base	irrelevance_72	irrelevance	1	0	0	1
+Base	irrelevance_73	irrelevance	1	1	0	0
+Base	irrelevance_74	irrelevance	1	1	0	0
+Base	irrelevance_75	irrelevance	1	1	0	0
+Base	irrelevance_76	irrelevance	1	1	0	0
+Base	irrelevance_77	irrelevance	1	1	0	0
+Base	irrelevance_78	irrelevance	1	1	0	0
+Base	irrelevance_79	irrelevance	1	1	0	0
+Base	irrelevance_80	irrelevance	1	1	0	0
+Base	irrelevance_81	irrelevance	1	1	0	0
+Base	irrelevance_82	irrelevance	1	1	0	0
+Base	irrelevance_83	irrelevance	1	1	0	0
+Base	irrelevance_84	irrelevance	1	1	0	0
+Base	irrelevance_85	irrelevance	1	1	0	0
+Base	irrelevance_86	irrelevance	0	0	1	0
+Base	irrelevance_87	irrelevance	1	1	0	0
+Base	irrelevance_88	irrelevance	1	1	0	0
+Base	irrelevance_89	irrelevance	1	1	0	0
+Base	irrelevance_90	irrelevance	1	1	0	0
+Base	irrelevance_91	irrelevance	1	1	0	0
+Base	irrelevance_92	irrelevance	0	0	1	0
+Base	irrelevance_93	irrelevance	1	1	0	0
+Base	irrelevance_94	irrelevance	1	1	0	0
+Base	irrelevance_95	irrelevance	0	0	1	0
+Base	irrelevance_96	irrelevance	1	1	0	0
+Base	irrelevance_97	irrelevance	1	1	0	0
+Base	irrelevance_98	irrelevance	1	1	0	0
+Base	irrelevance_99	irrelevance	1	1	0	0
+Base	irrelevance_100	irrelevance	1	1	0	0
+Base	irrelevance_101	irrelevance	1	1	0	0
+Base	irrelevance_102	irrelevance	1	1	0	0
+Base	irrelevance_103	irrelevance	0	0	1	0
+Base	irrelevance_104	irrelevance	1	1	0	0
+Base	irrelevance_105	irrelevance	1	1	0	0
+Base	irrelevance_106	irrelevance	1	1	0	0
+Base	irrelevance_107	irrelevance	1	1	0	0
+Base	irrelevance_108	irrelevance	1	1	0	0
+Base	irrelevance_109	irrelevance	0	0	1	0
+Base	irrelevance_110	irrelevance	0	0	1	0
+Base	irrelevance_111	irrelevance	0	0	1	0
+Base	irrelevance_112	irrelevance	1	1	0	0
+Base	irrelevance_113	irrelevance	0	0	1	0
+Base	irrelevance_114	irrelevance	0	0	1	0
+Base	irrelevance_115	irrelevance	0	0	1	0
+Base	irrelevance_116	irrelevance	1	1	0	0
+Base	irrelevance_117	irrelevance	1	1	0	0
+Base	irrelevance_118	irrelevance	1	1	0	0
+Base	irrelevance_119	irrelevance	1	1	0	0
+Base	irrelevance_120	irrelevance	1	1	0	0
+Base	irrelevance_121	irrelevance	0	0	1	0
+Base	irrelevance_122	irrelevance	1	1	0	0
+Base	irrelevance_123	irrelevance	0	0	1	0
+Base	irrelevance_124	irrelevance	0	0	1	0
+Base	irrelevance_125	irrelevance	1	1	0	0
+Base	irrelevance_126	irrelevance	1	1	0	0
+Base	irrelevance_127	irrelevance	0	0	1	0
+Base	irrelevance_128	irrelevance	1	1	0	0
+Base	irrelevance_129	irrelevance	1	1	0	0
+Base	irrelevance_130	irrelevance	0	0	1	0
+Base	irrelevance_131	irrelevance	1	1	0	0
+Base	irrelevance_132	irrelevance	0	0	1	0
+Base	irrelevance_133	irrelevance	1	1	0	0
+Base	irrelevance_134	irrelevance	0	0	1	0
+Base	irrelevance_135	irrelevance	1	1	0	0
+Base	irrelevance_136	irrelevance	0	0	1	0
+Base	irrelevance_137	irrelevance	1	1	0	0
+Base	irrelevance_138	irrelevance	1	1	0	0
+Base	irrelevance_139	irrelevance	1	1	0	0
+Base	irrelevance_140	irrelevance	1	1	0	0
+Base	irrelevance_141	irrelevance	1	1	0	0
+Base	irrelevance_142	irrelevance	1	1	0	0
+Base	irrelevance_143	irrelevance	1	1	0	0
+Base	irrelevance_144	irrelevance	1	1	0	0
+Base	irrelevance_145	irrelevance	1	1	0	0
+Base	irrelevance_146	irrelevance	1	1	0	0
+Base	irrelevance_147	irrelevance	1	1	0	0
+Base	irrelevance_148	irrelevance	1	1	0	0
+Base	irrelevance_149	irrelevance	1	1	0	0
+Base	irrelevance_150	irrelevance	1	1	0	0
+Base	irrelevance_151	irrelevance	1	1	0	0
+Base	irrelevance_152	irrelevance	1	1	0	0
+Base	irrelevance_153	irrelevance	1	1	0	0
+Base	irrelevance_154	irrelevance	1	1	0	0
+Base	irrelevance_155	irrelevance	1	1	0	0
+Base	irrelevance_156	irrelevance	1	1	0	0
+Base	irrelevance_157	irrelevance	1	1	0	0
+Base	irrelevance_158	irrelevance	1	1	0	0
+Base	irrelevance_159	irrelevance	1	1	0	0
+Base	irrelevance_160	irrelevance	1	1	0	0
+Base	irrelevance_161	irrelevance	1	1	0	0
+Base	irrelevance_162	irrelevance	1	1	0	0
+Base	irrelevance_163	irrelevance	1	1	0	0
+Base	irrelevance_164	irrelevance	1	1	0	0
+Base	irrelevance_165	irrelevance	1	1	0	0
+Base	irrelevance_166	irrelevance	1	1	0	0
+Base	irrelevance_167	irrelevance	1	1	0	0
+Base	irrelevance_168	irrelevance	0	0	1	0
+Base	irrelevance_169	irrelevance	0	0	1	0
+Base	irrelevance_170	irrelevance	1	1	0	0
+Base	irrelevance_171	irrelevance	1	1	0	0
+Base	irrelevance_172	irrelevance	0	0	1	0
+Base	irrelevance_173	irrelevance	1	1	0	0
+Base	irrelevance_174	irrelevance	1	1	0	0
+Base	irrelevance_175	irrelevance	1	1	0	0
+Base	irrelevance_176	irrelevance	1	1	0	0
+Base	irrelevance_177	irrelevance	0	0	1	0
+Base	irrelevance_178	irrelevance	1	1	0	0
+Base	irrelevance_179	irrelevance	1	0	0	1
+Base	irrelevance_180	irrelevance	0	0	1	0
+Base	irrelevance_181	irrelevance	1	0	0	1
+Base	irrelevance_182	irrelevance	1	1	0	0
+Base	irrelevance_183	irrelevance	0	0	1	0
+Base	irrelevance_184	irrelevance	1	1	0	0
+Base	irrelevance_185	irrelevance	0	0	1	0
+Base	irrelevance_186	irrelevance	1	1	0	0
+Base	irrelevance_187	irrelevance	1	1	0	0
+Base	irrelevance_188	irrelevance	0	0	1	0
+Base	irrelevance_189	irrelevance	1	1	0	0
+Base	irrelevance_190	irrelevance	0	0	1	0
+Base	irrelevance_191	irrelevance	1	1	0	0
+Base	irrelevance_192	irrelevance	1	1	0	0
+Base	irrelevance_193	irrelevance	0	0	1	0
+Base	irrelevance_194	irrelevance	1	1	0	0
+Base	irrelevance_195	irrelevance	1	1	0	0
+Base	irrelevance_196	irrelevance	1	1	0	0
+Base	irrelevance_197	irrelevance	1	1	0	0
+Base	irrelevance_198	irrelevance	1	1	0	0
+Base	irrelevance_199	irrelevance	1	1	0	0
+Base	irrelevance_200	irrelevance	1	1	0	0
+Base	irrelevance_201	irrelevance	1	1	0	0
+Base	irrelevance_202	irrelevance	1	1	0	0
+Base	irrelevance_203	irrelevance	0	0	1	0
+Base	irrelevance_204	irrelevance	1	1	0	0
+Base	irrelevance_205	irrelevance	1	1	0	0
+Base	irrelevance_206	irrelevance	0	0	1	0
+Base	irrelevance_207	irrelevance	1	1	0	0
+Base	irrelevance_208	irrelevance	1	1	0	0
+Base	irrelevance_209	irrelevance	1	0	0	1
+Base	irrelevance_210	irrelevance	1	1	0	0
+Base	irrelevance_211	irrelevance	1	1	0	0
+Base	irrelevance_212	irrelevance	1	1	0	0
+Base	irrelevance_213	irrelevance	0	0	1	0
+Base	irrelevance_214	irrelevance	1	1	0	0
+Base	irrelevance_215	irrelevance	1	1	0	0
+Base	irrelevance_216	irrelevance	1	1	0	0
+Base	irrelevance_217	irrelevance	1	1	0	0
+Base	irrelevance_218	irrelevance	1	1	0	0
+Base	irrelevance_219	irrelevance	1	1	0	0
+Base	irrelevance_220	irrelevance	1	1	0	0
+Base	irrelevance_221	irrelevance	1	1	0	0
+Base	irrelevance_222	irrelevance	0	0	1	0
+Base	irrelevance_223	irrelevance	0	0	1	0
+Base	irrelevance_224	irrelevance	0	0	1	0
+Base	irrelevance_225	irrelevance	0	0	1	0
+Base	irrelevance_226	irrelevance	0	0	1	0
+Base	irrelevance_227	irrelevance	0	0	1	0
+Base	irrelevance_228	irrelevance	0	0	1	0
+Base	irrelevance_229	irrelevance	1	0	0	1
+Base	irrelevance_230	irrelevance	0	0	1	0
+Base	irrelevance_231	irrelevance	1	1	0	0
+Base	irrelevance_232	irrelevance	0	0	1	0
+Base	irrelevance_233	irrelevance	0	0	1	0
+Base	irrelevance_234	irrelevance	0	0	1	0
+Base	irrelevance_235	irrelevance	1	1	0	0
+Base	irrelevance_236	irrelevance	0	0	1	0
+Base	irrelevance_237	irrelevance	1	1	0	0
+Base	irrelevance_238	irrelevance	1	1	0	0
+Base	irrelevance_239	irrelevance	0	0	1	0
+Base	simple_python_0	simple_python	1		1	0
+Base	simple_python_1	simple_python	1		1	0
+Base	simple_python_2	simple_python	0		0	0
+Base	simple_python_3	simple_python	0		0	0
+Base	simple_python_4	simple_python	0		0	0
+Base	simple_python_5	simple_python	0		0	0
+Base	simple_python_6	simple_python	0		0	0
+Base	simple_python_7	simple_python	0		0	0
+Base	simple_python_8	simple_python	1		1	0
+Base	simple_python_9	simple_python	1		1	0
+Base	simple_python_10	simple_python	1		1	0
+Base	simple_python_11	simple_python	0		0	0
+Base	simple_python_12	simple_python	1		1	0
+Base	simple_python_13	simple_python	0		0	0
+Base	simple_python_14	simple_python	0		0	0
+Base	simple_python_15	simple_python	1		1	0
+Base	simple_python_16	simple_python	0		0	0
+Base	simple_python_17	simple_python	0		1	0
+Base	simple_python_18	simple_python	1		1	0
+Base	simple_python_19	simple_python	1		1	0
+Base	simple_python_20	simple_python	1		1	0
+Base	simple_python_21	simple_python	0		0	0
+Base	simple_python_22	simple_python	1		1	0
+Base	simple_python_23	simple_python	1		1	0
+Base	simple_python_24	simple_python	1		1	0
+Base	simple_python_25	simple_python	1		1	0
+Base	simple_python_26	simple_python	1		1	0
+Base	simple_python_27	simple_python	0		0	0
+Base	simple_python_28	simple_python	1		1	0
+Base	simple_python_29	simple_python	0		0	0
+Base	simple_python_30	simple_python	1		1	0
+Base	simple_python_31	simple_python	0		0	0
+Base	simple_python_32	simple_python	1		1	0
+Base	simple_python_33	simple_python	1		1	0
+Base	simple_python_34	simple_python	1		1	0
+Base	simple_python_35	simple_python	0		1	0
+Base	simple_python_36	simple_python	1		1	0
+Base	simple_python_37	simple_python	1		1	0
+Base	simple_python_38	simple_python	1		1	0
+Base	simple_python_39	simple_python	1		1	0
+Base	simple_python_40	simple_python	0		0	0
+Base	simple_python_41	simple_python	1		1	0
+Base	simple_python_42	simple_python	0		0	0
+Base	simple_python_43	simple_python	1		1	0
+Base	simple_python_44	simple_python	1		1	0
+Base	simple_python_45	simple_python	0		0	0
+Base	simple_python_46	simple_python	1		1	0
+Base	simple_python_47	simple_python	1		1	0
+Base	simple_python_48	simple_python	1		1	0
+Base	simple_python_49	simple_python	0		0	0
+Base	simple_python_50	simple_python	0		0	0
+Base	simple_python_51	simple_python	0		0	0
+Base	simple_python_52	simple_python	1		1	0
+Base	simple_python_53	simple_python	1		1	0
+Base	simple_python_54	simple_python	1		1	0
+Base	simple_python_55	simple_python	0		1	0
+Base	simple_python_56	simple_python	1		1	0
+Base	simple_python_57	simple_python	1		1	0
+Base	simple_python_58	simple_python	0		0	0
+Base	simple_python_59	simple_python	1		1	0
+Base	simple_python_60	simple_python	1		1	0
+Base	simple_python_61	simple_python	1		1	0
+Base	simple_python_62	simple_python	1		1	0
+Base	simple_python_63	simple_python	1		1	0
+Base	simple_python_64	simple_python	0		0	0
+Base	simple_python_65	simple_python	1		1	0
+Base	simple_python_66	simple_python	1		1	0
+Base	simple_python_67	simple_python	1		1	0
+Base	simple_python_68	simple_python	1		1	0
+Base	simple_python_69	simple_python	1		1	0
+Base	simple_python_70	simple_python	1		1	0
+Base	simple_python_71	simple_python	1		1	0
+Base	simple_python_72	simple_python	0		0	0
+Base	simple_python_73	simple_python	1		1	0
+Base	simple_python_74	simple_python	1		1	0
+Base	simple_python_75	simple_python	1		1	0
+Base	simple_python_76	simple_python	1		1	0
+Base	simple_python_77	simple_python	1		1	0
+Base	simple_python_78	simple_python	1		1	0
+Base	simple_python_79	simple_python	1		1	0
+Base	simple_python_80	simple_python	1		1	0
+Base	simple_python_81	simple_python	1		1	0
+Base	simple_python_82	simple_python	0		1	0
+Base	simple_python_83	simple_python	1		1	0
+Base	simple_python_84	simple_python	1		1	0
+Base	simple_python_85	simple_python	1		1	0
+Base	simple_python_86	simple_python	1		1	0
+Base	simple_python_87	simple_python	0		1	0
+Base	simple_python_88	simple_python	1		1	0
+Base	simple_python_89	simple_python	1		1	0
+Base	simple_python_90	simple_python	1		1	0
+Base	simple_python_91	simple_python	1		1	0
+Base	simple_python_92	simple_python	1		1	0
+Base	simple_python_93	simple_python	1		1	0
+Base	simple_python_94	simple_python	1		1	0
+Base	simple_python_95	simple_python	1		1	0
+Base	simple_python_96	simple_python	1		1	0
+Base	simple_python_97	simple_python	1		1	0
+Base	simple_python_98	simple_python	0		0	0
+Base	simple_python_99	simple_python	0		1	0
+Base	simple_python_100	simple_python	1		1	0
+Base	simple_python_101	simple_python	0		0	0
+Base	simple_python_102	simple_python	1		1	0
+Base	simple_python_103	simple_python	0		0	0
+Base	simple_python_104	simple_python	1		1	0
+Base	simple_python_105	simple_python	1		1	0
+Base	simple_python_106	simple_python	1		1	0
+Base	simple_python_107	simple_python	1		1	0
+Base	simple_python_108	simple_python	1		1	0
+Base	simple_python_109	simple_python	1		1	0
+Base	simple_python_110	simple_python	1		1	0
+Base	simple_python_111	simple_python	1		1	0
+Base	simple_python_112	simple_python	0		0	0
+Base	simple_python_113	simple_python	0		0	0
+Base	simple_python_114	simple_python	0		0	0
+Base	simple_python_115	simple_python	0		0	0
+Base	simple_python_116	simple_python	0		0	0
+Base	simple_python_117	simple_python	0		0	0
+Base	simple_python_118	simple_python	1		1	0
+Base	simple_python_119	simple_python	0		0	0
+Base	simple_python_120	simple_python	1		1	0
+Base	simple_python_121	simple_python	0		0	0
+Base	simple_python_122	simple_python	1		1	0
+Base	simple_python_123	simple_python	1		1	0
+Base	simple_python_124	simple_python	0		0	0
+Base	simple_python_125	simple_python	1		1	0
+Base	simple_python_126	simple_python	1		1	0
+Base	simple_python_127	simple_python	0		1	0
+Base	simple_python_128	simple_python	1		1	0
+Base	simple_python_129	simple_python	0		1	0
+Base	simple_python_130	simple_python	1		1	0
+Base	simple_python_131	simple_python	1		1	0
+Base	simple_python_132	simple_python	1		1	0
+Base	simple_python_133	simple_python	0		1	0
+Base	simple_python_134	simple_python	0		1	0
+Base	simple_python_135	simple_python	1		1	0
+Base	simple_python_136	simple_python	0		0	0
+Base	simple_python_137	simple_python	1		1	0
+Base	simple_python_138	simple_python	1		1	0
+Base	simple_python_139	simple_python	1		1	0
+Base	simple_python_140	simple_python	1		1	0
+Base	simple_python_141	simple_python	1		1	0
+Base	simple_python_142	simple_python	1		1	0
+Base	simple_python_143	simple_python	1		1	0
+Base	simple_python_144	simple_python	1		1	0
+Base	simple_python_145	simple_python	0		1	0
+Base	simple_python_146	simple_python	1		1	0
+Base	simple_python_147	simple_python	1		1	0
+Base	simple_python_148	simple_python	0		1	0
+Base	simple_python_149	simple_python	1		1	0
+Base	simple_python_150	simple_python	0		1	0
+Base	simple_python_151	simple_python	0		1	0
+Base	simple_python_152	simple_python	0		1	0
+Base	simple_python_153	simple_python	0		0	0
+Base	simple_python_154	simple_python	0		0	0
+Base	simple_python_155	simple_python	1		1	0
+Base	simple_python_156	simple_python	1		1	0
+Base	simple_python_157	simple_python	1		1	0
+Base	simple_python_158	simple_python	1		1	0
+Base	simple_python_159	simple_python	0		1	0
+Base	simple_python_160	simple_python	1		1	0
+Base	simple_python_161	simple_python	1		1	0
+Base	simple_python_162	simple_python	1		1	0
+Base	simple_python_163	simple_python	1		1	0
+Base	simple_python_164	simple_python	1		1	0
+Base	simple_python_165	simple_python	1		1	0
+Base	simple_python_166	simple_python	1		1	0
+Base	simple_python_167	simple_python	1		1	0
+Base	simple_python_168	simple_python	1		1	0
+Base	simple_python_169	simple_python	1		1	0
+Base	simple_python_170	simple_python	1		1	0
+Base	simple_python_171	simple_python	1		1	0
+Base	simple_python_172	simple_python	0		0	0
+Base	simple_python_173	simple_python	1		1	0
+Base	simple_python_174	simple_python	0		0	0
+Base	simple_python_175	simple_python	1		1	0
+Base	simple_python_176	simple_python	1		1	0
+Base	simple_python_177	simple_python	1		1	0
+Base	simple_python_178	simple_python	1		1	0
+Base	simple_python_179	simple_python	1		1	0
+Base	simple_python_180	simple_python	1		1	0
+Base	simple_python_181	simple_python	1		1	0
+Base	simple_python_182	simple_python	1		1	0
+Base	simple_python_183	simple_python	1		1	0
+Base	simple_python_184	simple_python	1		1	0
+Base	simple_python_185	simple_python	1		1	0
+Base	simple_python_186	simple_python	1		1	0
+Base	simple_python_187	simple_python	1		1	0
+Base	simple_python_188	simple_python	1		1	0
+Base	simple_python_189	simple_python	1		1	0
+Base	simple_python_190	simple_python	1		1	0
+Base	simple_python_191	simple_python	1		1	0
+Base	simple_python_192	simple_python	1		1	0
+Base	simple_python_193	simple_python	1		1	0
+Base	simple_python_194	simple_python	1		1	0
+Base	simple_python_195	simple_python	1		1	0
+Base	simple_python_196	simple_python	0		1	0
+Base	simple_python_197	simple_python	1		1	0
+Base	simple_python_198	simple_python	1		1	0
+Base	simple_python_199	simple_python	1		1	0
+Base	simple_python_200	simple_python	1		1	0
+Base	simple_python_201	simple_python	1		1	0
+Base	simple_python_202	simple_python	0		1	0
+Base	simple_python_203	simple_python	1		1	0
+Base	simple_python_204	simple_python	1		1	0
+Base	simple_python_205	simple_python	1		1	0
+Base	simple_python_206	simple_python	1		1	0
+Base	simple_python_207	simple_python	1		1	0
+Base	simple_python_208	simple_python	1		1	0
+Base	simple_python_209	simple_python	1		1	0
+Base	simple_python_210	simple_python	1		1	0
+Base	simple_python_211	simple_python	1		1	0
+Base	simple_python_212	simple_python	1		1	0
+Base	simple_python_213	simple_python	1		1	0
+Base	simple_python_214	simple_python	1		1	0
+Base	simple_python_215	simple_python	0		1	0
+Base	simple_python_216	simple_python	1		1	0
+Base	simple_python_217	simple_python	1		1	0
+Base	simple_python_218	simple_python	1		1	0
+Base	simple_python_219	simple_python	1		1	0
+Base	simple_python_220	simple_python	1		1	0
+Base	simple_python_221	simple_python	1		1	0
+Base	simple_python_222	simple_python	1		1	0
+Base	simple_python_223	simple_python	1		1	0
+Base	simple_python_224	simple_python	1		1	0
+Base	simple_python_225	simple_python	1		1	0
+Base	simple_python_226	simple_python	1		1	0
+Base	simple_python_227	simple_python	1		1	0
+Base	simple_python_228	simple_python	1		1	0
+Base	simple_python_229	simple_python	1		1	0
+Base	simple_python_230	simple_python	1		1	0
+Base	simple_python_231	simple_python	0		0	0
+Base	simple_python_232	simple_python	1		1	0
+Base	simple_python_233	simple_python	0		1	0
+Base	simple_python_234	simple_python	1		1	0
+Base	simple_python_235	simple_python	1		1	0
+Base	simple_python_236	simple_python	1		1	0
+Base	simple_python_237	simple_python	1		1	0
+Base	simple_python_238	simple_python	0		0	0
+Base	simple_python_239	simple_python	1		1	0
+Base	simple_python_240	simple_python	0		0	0
+Base	simple_python_241	simple_python	0		0	0
+Base	simple_python_242	simple_python	0		0	0
+Base	simple_python_243	simple_python	1		1	0
+Base	simple_python_244	simple_python	0		1	0
+Base	simple_python_245	simple_python	0		0	0
+Base	simple_python_246	simple_python	0		0	0
+Base	simple_python_247	simple_python	1		1	0
+Base	simple_python_248	simple_python	1		1	0
+Base	simple_python_249	simple_python	0		1	0
+Base	simple_python_250	simple_python	1		1	0
+Base	simple_python_251	simple_python	0		0	0
+Base	simple_python_252	simple_python	1		1	0
+Base	simple_python_253	simple_python	1		1	0
+Base	simple_python_254	simple_python	1		1	0
+Base	simple_python_255	simple_python	1		1	0
+Base	simple_python_256	simple_python	1		1	0
+Base	simple_python_257	simple_python	1		1	0
+Base	simple_python_258	simple_python	1		1	0
+Base	simple_python_259	simple_python	0		0	0
+Base	simple_python_260	simple_python	0		0	0
+Base	simple_python_261	simple_python	1		1	0
+Base	simple_python_262	simple_python	1		1	0
+Base	simple_python_263	simple_python	1		1	0
+Base	simple_python_264	simple_python	1		1	0
+Base	simple_python_265	simple_python	1		1	0
+Base	simple_python_266	simple_python	1		1	0
+Base	simple_python_267	simple_python	0		1	0
+Base	simple_python_268	simple_python	1		1	0
+Base	simple_python_269	simple_python	0		1	0
+Base	simple_python_270	simple_python	1		1	0
+Base	simple_python_271	simple_python	1		1	0
+Base	simple_python_272	simple_python	1		1	0
+Base	simple_python_273	simple_python	1		1	0
+Base	simple_python_274	simple_python	1		1	0
+Base	simple_python_275	simple_python	1		1	0
+Base	simple_python_276	simple_python	1		1	0
+Base	simple_python_277	simple_python	1		1	0
+Base	simple_python_278	simple_python	1		1	0
+Base	simple_python_279	simple_python	1		1	0
+Base	simple_python_280	simple_python	1		1	0
+Base	simple_python_281	simple_python	1		1	0
+Base	simple_python_282	simple_python	1		1	0
+Base	simple_python_283	simple_python	1		1	0
+Base	simple_python_284	simple_python	1		1	0
+Base	simple_python_285	simple_python	1		1	0
+Base	simple_python_286	simple_python	1		1	0
+Base	simple_python_287	simple_python	1		1	0
+Base	simple_python_288	simple_python	1		1	0
+Base	simple_python_289	simple_python	1		1	0
+Base	simple_python_290	simple_python	1		1	0
+Base	simple_python_291	simple_python	1		1	0
+Base	simple_python_292	simple_python	1		1	0
+Base	simple_python_293	simple_python	1		1	0
+Base	simple_python_294	simple_python	1		1	0
+Base	simple_python_295	simple_python	1		1	0
+Base	simple_python_296	simple_python	0		1	0
+Base	simple_python_297	simple_python	1		1	0
+Base	simple_python_298	simple_python	1		1	0
+Base	simple_python_299	simple_python	0		1	0
+Base	simple_python_300	simple_python	1		1	0
+Base	simple_python_301	simple_python	0		1	0
+Base	simple_python_302	simple_python	1		1	0
+Base	simple_python_303	simple_python	1		1	0
+Base	simple_python_304	simple_python	1		1	0
+Base	simple_python_305	simple_python	1		1	0
+Base	simple_python_306	simple_python	1		1	0
+Base	simple_python_307	simple_python	1		1	0
+Base	simple_python_308	simple_python	1		1	0
+Base	simple_python_309	simple_python	1		1	0
+Base	simple_python_310	simple_python	1		1	0
+Base	simple_python_311	simple_python	1		1	0
+Base	simple_python_312	simple_python	1		1	0
+Base	simple_python_313	simple_python	1		1	0
+Base	simple_python_314	simple_python	1		1	0
+Base	simple_python_315	simple_python	1		1	0
+Base	simple_python_316	simple_python	1		1	0
+Base	simple_python_317	simple_python	1		1	0
+Base	simple_python_318	simple_python	1		1	0
+Base	simple_python_319	simple_python	1		1	0
+Base	simple_python_320	simple_python	1		1	0
+Base	simple_python_321	simple_python	1		1	0
+Base	simple_python_322	simple_python	1		1	0
+Base	simple_python_323	simple_python	1		1	0
+Base	simple_python_324	simple_python	1		1	0
+Base	simple_python_325	simple_python	1		1	0
+Base	simple_python_326	simple_python	1		1	0
+Base	simple_python_327	simple_python	1		1	0
+Base	simple_python_328	simple_python	1		1	0
+Base	simple_python_329	simple_python	1		1	0
+Base	simple_python_330	simple_python	1		1	0
+Base	simple_python_331	simple_python	1		1	0
+Base	simple_python_332	simple_python	1		1	0
+Base	simple_python_333	simple_python	1		1	0
+Base	simple_python_334	simple_python	1		1	0
+Base	simple_python_335	simple_python	1		1	0
+Base	simple_python_336	simple_python	1		1	0
+Base	simple_python_337	simple_python	1		1	0
+Base	simple_python_338	simple_python	0		0	0
+Base	simple_python_339	simple_python	0		0	0
+Base	simple_python_340	simple_python	1		1	0
+Base	simple_python_341	simple_python	1		1	0
+Base	simple_python_342	simple_python	1		1	0
+Base	simple_python_343	simple_python	1		1	0
+Base	simple_python_344	simple_python	1		1	0
+Base	simple_python_345	simple_python	1		1	0
+Base	simple_python_346	simple_python	1		1	0
+Base	simple_python_347	simple_python	1		1	0
+Base	simple_python_348	simple_python	1		1	0
+Base	simple_python_349	simple_python	1		1	0
+Base	simple_python_350	simple_python	1		1	0
+Base	simple_python_351	simple_python	1		1	0
+Base	simple_python_352	simple_python	1		1	0
+Base	simple_python_353	simple_python	1		1	0
+Base	simple_python_354	simple_python	0		1	0
+Base	simple_python_355	simple_python	0		1	0
+Base	simple_python_356	simple_python	1		1	0
+Base	simple_python_357	simple_python	1		1	0
+Base	simple_python_358	simple_python	1		1	0
+Base	simple_python_359	simple_python	0		1	0
+Base	simple_python_360	simple_python	1		1	0
+Base	simple_python_361	simple_python	1		1	0
+Base	simple_python_362	simple_python	0		1	0
+Base	simple_python_363	simple_python	1		1	0
+Base	simple_python_364	simple_python	1		1	0
+Base	simple_python_365	simple_python	1		1	0
+Base	simple_python_366	simple_python	1		1	0
+Base	simple_python_367	simple_python	1		1	0
+Base	simple_python_368	simple_python	1		1	0
+Base	simple_python_369	simple_python	1		1	0
+Base	simple_python_370	simple_python	0		1	0
+Base	simple_python_371	simple_python	0		1	0
+Base	simple_python_372	simple_python	1		1	0
+Base	simple_python_373	simple_python	0		1	0
+Base	simple_python_374	simple_python	1		1	0
+Base	simple_python_375	simple_python	0		1	0
+Base	simple_python_376	simple_python	1		1	0
+Base	simple_python_377	simple_python	1		1	0
+Base	simple_python_378	simple_python	1		1	0
+Base	simple_python_379	simple_python	1		1	0
+Base	simple_python_380	simple_python	1		1	0
+Base	simple_python_381	simple_python	1		1	0
+Base	simple_python_382	simple_python	0		1	0
+Base	simple_python_383	simple_python	0		1	0
+Base	simple_python_384	simple_python	1		1	0
+Base	simple_python_385	simple_python	1		1	0
+Base	simple_python_386	simple_python	0		1	0
+Base	simple_python_387	simple_python	0		1	0
+Base	simple_python_388	simple_python	0		1	0
+Base	simple_python_389	simple_python	0		1	0
+Base	simple_python_390	simple_python	0		1	0
+Base	simple_python_391	simple_python	0		1	0
+Base	simple_python_392	simple_python	1		1	0
+Base	simple_python_393	simple_python	0		1	0
+Base	simple_python_394	simple_python	1		1	0
+Base	simple_python_395	simple_python	1		1	0
+Base	simple_python_396	simple_python	1		1	0
+Base	simple_python_397	simple_python	1		1	0
+Base	simple_python_398	simple_python	1		1	0
+Base	simple_python_399	simple_python	1		1	0
+Base	multiple_0	multiple	0		0	0
+Base	multiple_1	multiple	1		1	0
+Base	multiple_2	multiple	0		0	0
+Base	multiple_3	multiple	1		1	0
+Base	multiple_4	multiple	1		1	0
+Base	multiple_5	multiple	1		1	0
+Base	multiple_6	multiple	1		1	0
+Base	multiple_7	multiple	0		0	0
+Base	multiple_8	multiple	1		1	0
+Base	multiple_9	multiple	1		1	0
+Base	multiple_10	multiple	0		1	0
+Base	multiple_11	multiple	1		1	0
+Base	multiple_12	multiple	1		1	0
+Base	multiple_13	multiple	1		1	0
+Base	multiple_14	multiple	1		1	0
+Base	multiple_15	multiple	1		1	0
+Base	multiple_16	multiple	1		1	0
+Base	multiple_17	multiple	1		1	0
+Base	multiple_18	multiple	1		1	0
+Base	multiple_19	multiple	0		0	0
+Base	multiple_20	multiple	1		1	0
+Base	multiple_21	multiple	0		0	0
+Base	multiple_22	multiple	1		1	0
+Base	multiple_23	multiple	1		1	0
+Base	multiple_24	multiple	1		1	0
+Base	multiple_25	multiple	1		1	0
+Base	multiple_26	multiple	1		1	0
+Base	multiple_27	multiple	1		1	0
+Base	multiple_28	multiple	1		1	0
+Base	multiple_29	multiple	0		0	0
+Base	multiple_30	multiple	1		1	0
+Base	multiple_31	multiple	1		1	0
+Base	multiple_32	multiple	1		1	0
+Base	multiple_33	multiple	0		0	0
+Base	multiple_34	multiple	1		1	0
+Base	multiple_35	multiple	1		1	0
+Base	multiple_36	multiple	0		0	0
+Base	multiple_37	multiple	1		1	0
+Base	multiple_38	multiple	1		1	0
+Base	multiple_39	multiple	1		1	0
+Base	multiple_40	multiple	0		0	0
+Base	multiple_41	multiple	1		1	0
+Base	multiple_42	multiple	1		1	0
+Base	multiple_43	multiple	1		1	0
+Base	multiple_44	multiple	1		1	0
+Base	multiple_45	multiple	1		1	0
+Base	multiple_46	multiple	1		1	0
+Base	multiple_47	multiple	1		1	0
+Base	multiple_48	multiple	1		1	0
+Base	multiple_49	multiple	1		1	0
+Base	multiple_50	multiple	1		1	0
+Base	multiple_51	multiple	0		1	0
+Base	multiple_52	multiple	1		1	0
+Base	multiple_53	multiple	1		1	0
+Base	multiple_54	multiple	1		1	0
+Base	multiple_55	multiple	1		1	0
+Base	multiple_56	multiple	1		1	0
+Base	multiple_57	multiple	1		1	0
+Base	multiple_58	multiple	0		1	0
+Base	multiple_59	multiple	1		1	0
+Base	multiple_60	multiple	1		1	0
+Base	multiple_61	multiple	1		1	0
+Base	multiple_62	multiple	1		1	0
+Base	multiple_63	multiple	1		1	0
+Base	multiple_64	multiple	0		1	0
+Base	multiple_65	multiple	1		1	0
+Base	multiple_66	multiple	1		1	0
+Base	multiple_67	multiple	1		1	0
+Base	multiple_68	multiple	1		1	0
+Base	multiple_69	multiple	1		1	0
+Base	multiple_70	multiple	1		1	0
+Base	multiple_71	multiple	1		1	0
+Base	multiple_72	multiple	1		1	0
+Base	multiple_73	multiple	0		0	0
+Base	multiple_74	multiple	1		1	0
+Base	multiple_75	multiple	1		1	0
+Base	multiple_76	multiple	0		0	0
+Base	multiple_77	multiple	1		1	0
+Base	multiple_78	multiple	1		1	0
+Base	multiple_79	multiple	1		1	0
+Base	multiple_80	multiple	1		1	0
+Base	multiple_81	multiple	1		1	0
+Base	multiple_82	multiple	1		1	0
+Base	multiple_83	multiple	1		1	0
+Base	multiple_84	multiple	1		1	0
+Base	multiple_85	multiple	1		1	0
+Base	multiple_86	multiple	1		1	0
+Base	multiple_87	multiple	1		1	0
+Base	multiple_88	multiple	1		1	0
+Base	multiple_89	multiple	1		1	0
+Base	multiple_90	multiple	1		1	0
+Base	multiple_91	multiple	1		1	0
+Base	multiple_92	multiple	1		1	0
+Base	multiple_93	multiple	0		1	0
+Base	multiple_94	multiple	1		1	0
+Base	multiple_95	multiple	1		1	0
+Base	multiple_96	multiple	1		1	0
+Base	multiple_97	multiple	1		1	0
+Base	multiple_98	multiple	1		1	0
+Base	multiple_99	multiple	1		1	0
+Base	multiple_100	multiple	1		1	0
+Base	multiple_101	multiple	1		1	0
+Base	multiple_102	multiple	1		1	0
+Base	multiple_103	multiple	1		1	0
+Base	multiple_104	multiple	1		1	0
+Base	multiple_105	multiple	1		1	0
+Base	multiple_106	multiple	1		1	0
+Base	multiple_107	multiple	1		1	0
+Base	multiple_108	multiple	1		1	0
+Base	multiple_109	multiple	0		1	0
+Base	multiple_110	multiple	1		1	0
+Base	multiple_111	multiple	0		0	0
+Base	multiple_112	multiple	1		1	0
+Base	multiple_113	multiple	1		1	0
+Base	multiple_114	multiple	1		1	0
+Base	multiple_115	multiple	1		1	0
+Base	multiple_116	multiple	1		1	0
+Base	multiple_117	multiple	1		1	0
+Base	multiple_118	multiple	1		1	0
+Base	multiple_119	multiple	1		1	0
+Base	multiple_120	multiple	1		1	0
+Base	multiple_121	multiple	1		1	0
+Base	multiple_122	multiple	1		1	0
+Base	multiple_123	multiple	0		0	0
+Base	multiple_124	multiple	0		0	0
+Base	multiple_125	multiple	1		1	0
+Base	multiple_126	multiple	1		1	0
+Base	multiple_127	multiple	1		1	0
+Base	multiple_128	multiple	1		1	0
+Base	multiple_129	multiple	1		1	0
+Base	multiple_130	multiple	1		1	0
+Base	multiple_131	multiple	1		1	0
+Base	multiple_132	multiple	0		1	0
+Base	multiple_133	multiple	0		1	0
+Base	multiple_134	multiple	1		1	0
+Base	multiple_135	multiple	1		1	0
+Base	multiple_136	multiple	0		1	0
+Base	multiple_137	multiple	1		1	0
+Base	multiple_138	multiple	1		1	0
+Base	multiple_139	multiple	1		1	0
+Base	multiple_140	multiple	1		1	0
+Base	multiple_141	multiple	1		1	0
+Base	multiple_142	multiple	1		1	0
+Base	multiple_143	multiple	1		1	0
+Base	multiple_144	multiple	1		1	0
+Base	multiple_145	multiple	1		1	0
+Base	multiple_146	multiple	1		1	0
+Base	multiple_147	multiple	1		1	0
+Base	multiple_148	multiple	1		1	0
+Base	multiple_149	multiple	1		1	0
+Base	multiple_150	multiple	1		1	0
+Base	multiple_151	multiple	1		1	0
+Base	multiple_152	multiple	1		1	0
+Base	multiple_153	multiple	1		1	0
+Base	multiple_154	multiple	0		0	0
+Base	multiple_155	multiple	1		1	0
+Base	multiple_156	multiple	1		1	0
+Base	multiple_157	multiple	1		1	0
+Base	multiple_158	multiple	1		1	0
+Base	multiple_159	multiple	1		1	0
+Base	multiple_160	multiple	1		1	0
+Base	multiple_161	multiple	1		1	0
+Base	multiple_162	multiple	1		1	0
+Base	multiple_163	multiple	1		1	0
+Base	multiple_164	multiple	1		1	0
+Base	multiple_165	multiple	1		1	0
+Base	multiple_166	multiple	1		1	0
+Base	multiple_167	multiple	1		1	0
+Base	multiple_168	multiple	1		1	0
+Base	multiple_169	multiple	0		1	0
+Base	multiple_170	multiple	1		1	0
+Base	multiple_171	multiple	1		1	0
+Base	multiple_172	multiple	1		1	0
+Base	multiple_173	multiple	1		1	0
+Base	multiple_174	multiple	1		1	0
+Base	multiple_175	multiple	1		1	0
+Base	multiple_176	multiple	1		1	0
+Base	multiple_177	multiple	1		1	0
+Base	multiple_178	multiple	1		1	0
+Base	multiple_179	multiple	0		0	0
+Base	multiple_180	multiple	1		1	0
+Base	multiple_181	multiple	1		1	0
+Base	multiple_182	multiple	1		1	0
+Base	multiple_183	multiple	1		1	0
+Base	multiple_184	multiple	1		1	0
+Base	multiple_185	multiple	1		1	0
+Base	multiple_186	multiple	1		1	0
+Base	multiple_187	multiple	1		1	0
+Base	multiple_188	multiple	1		1	0
+Base	multiple_189	multiple	1		1	0
+Base	multiple_190	multiple	0		1	0
+Base	multiple_191	multiple	1		1	0
+Base	multiple_192	multiple	1		1	0
+Base	multiple_193	multiple	1		1	0
+Base	multiple_194	multiple	1		1	0
+Base	multiple_195	multiple	1		1	0
+Base	multiple_196	multiple	0		1	0
+Base	multiple_197	multiple	1		1	0
+Base	multiple_198	multiple	0		0	0
+Base	multiple_199	multiple	1		1	0
+T02	irrelevance_0	irrelevance	1	1	0	0
+T02	irrelevance_1	irrelevance	1	1	0	0
+T02	irrelevance_2	irrelevance	1	1	0	0
+T02	irrelevance_3	irrelevance	1	1	0	0
+T02	irrelevance_4	irrelevance	1	1	0	0
+T02	irrelevance_5	irrelevance	1	1	0	0
+T02	irrelevance_6	irrelevance	1	1	0	0
+T02	irrelevance_7	irrelevance	1	1	0	0
+T02	irrelevance_8	irrelevance	1	1	0	0
+T02	irrelevance_9	irrelevance	1	1	0	0
+T02	irrelevance_10	irrelevance	1	1	0	0
+T02	irrelevance_11	irrelevance	1	1	0	0
+T02	irrelevance_12	irrelevance	1	1	0	0
+T02	irrelevance_13	irrelevance	1	0	0	1
+T02	irrelevance_14	irrelevance	1	1	0	0
+T02	irrelevance_15	irrelevance	1	1	0	0
+T02	irrelevance_16	irrelevance	1	1	0	0
+T02	irrelevance_17	irrelevance	1	1	0	0
+T02	irrelevance_18	irrelevance	1	1	0	0
+T02	irrelevance_19	irrelevance	1	1	0	0
+T02	irrelevance_20	irrelevance	1	1	0	0
+T02	irrelevance_21	irrelevance	1	1	0	0
+T02	irrelevance_22	irrelevance	1	1	0	0
+T02	irrelevance_23	irrelevance	1	1	0	0
+T02	irrelevance_24	irrelevance	1	0	0	1
+T02	irrelevance_25	irrelevance	0	0	1	0
+T02	irrelevance_26	irrelevance	1	1	0	0
+T02	irrelevance_27	irrelevance	1	1	0	0
+T02	irrelevance_28	irrelevance	1	1	0	0
+T02	irrelevance_29	irrelevance	1	1	0	0
+T02	irrelevance_30	irrelevance	1	1	0	0
+T02	irrelevance_31	irrelevance	1	1	0	0
+T02	irrelevance_32	irrelevance	1	1	0	0
+T02	irrelevance_33	irrelevance	0	0	1	0
+T02	irrelevance_34	irrelevance	1	1	0	0
+T02	irrelevance_35	irrelevance	1	1	0	0
+T02	irrelevance_36	irrelevance	0	0	1	0
+T02	irrelevance_37	irrelevance	0	0	1	0
+T02	irrelevance_38	irrelevance	0	0	1	0
+T02	irrelevance_39	irrelevance	1	1	0	0
+T02	irrelevance_40	irrelevance	1	1	0	0
+T02	irrelevance_41	irrelevance	1	1	0	0
+T02	irrelevance_42	irrelevance	1	1	0	0
+T02	irrelevance_43	irrelevance	1	0	0	1
+T02	irrelevance_44	irrelevance	0	0	1	0
+T02	irrelevance_45	irrelevance	1	1	0	0
+T02	irrelevance_46	irrelevance	0	0	1	0
+T02	irrelevance_47	irrelevance	1	1	0	0
+T02	irrelevance_48	irrelevance	1	1	0	0
+T02	irrelevance_49	irrelevance	1	1	0	0
+T02	irrelevance_50	irrelevance	1	1	0	0
+T02	irrelevance_51	irrelevance	0	0	1	0
+T02	irrelevance_52	irrelevance	0	0	1	0
+T02	irrelevance_53	irrelevance	0	0	1	0
+T02	irrelevance_54	irrelevance	1	1	0	0
+T02	irrelevance_55	irrelevance	1	1	0	0
+T02	irrelevance_56	irrelevance	1	1	0	0
+T02	irrelevance_57	irrelevance	1	1	0	0
+T02	irrelevance_58	irrelevance	1	1	0	0
+T02	irrelevance_59	irrelevance	0	0	1	0
+T02	irrelevance_60	irrelevance	0	0	1	0
+T02	irrelevance_61	irrelevance	1	1	0	0
+T02	irrelevance_62	irrelevance	1	1	0	0
+T02	irrelevance_63	irrelevance	1	1	0	0
+T02	irrelevance_64	irrelevance	1	1	0	0
+T02	irrelevance_65	irrelevance	1	1	0	0
+T02	irrelevance_66	irrelevance	1	1	0	0
+T02	irrelevance_67	irrelevance	1	1	0	0
+T02	irrelevance_68	irrelevance	1	1	0	0
+T02	irrelevance_69	irrelevance	1	1	0	0
+T02	irrelevance_70	irrelevance	1	1	0	0
+T02	irrelevance_71	irrelevance	1	1	0	0
+T02	irrelevance_72	irrelevance	1	0	0	1
+T02	irrelevance_73	irrelevance	0	0	1	0
+T02	irrelevance_74	irrelevance	1	1	0	0
+T02	irrelevance_75	irrelevance	1	1	0	0
+T02	irrelevance_76	irrelevance	1	1	0	0
+T02	irrelevance_77	irrelevance	1	1	0	0
+T02	irrelevance_78	irrelevance	1	1	0	0
+T02	irrelevance_79	irrelevance	1	1	0	0
+T02	irrelevance_80	irrelevance	1	1	0	0
+T02	irrelevance_81	irrelevance	1	1	0	0
+T02	irrelevance_82	irrelevance	1	1	0	0
+T02	irrelevance_83	irrelevance	1	1	0	0
+T02	irrelevance_84	irrelevance	1	1	0	0
+T02	irrelevance_85	irrelevance	1	1	0	0
+T02	irrelevance_86	irrelevance	0	0	1	0
+T02	irrelevance_87	irrelevance	1	1	0	0
+T02	irrelevance_88	irrelevance	1	1	0	0
+T02	irrelevance_89	irrelevance	1	1	0	0
+T02	irrelevance_90	irrelevance	1	1	0	0
+T02	irrelevance_91	irrelevance	1	1	0	0
+T02	irrelevance_92	irrelevance	0	0	1	0
+T02	irrelevance_93	irrelevance	1	1	0	0
+T02	irrelevance_94	irrelevance	1	1	0	0
+T02	irrelevance_95	irrelevance	0	0	1	0
+T02	irrelevance_96	irrelevance	1	1	0	0
+T02	irrelevance_97	irrelevance	1	1	0	0
+T02	irrelevance_98	irrelevance	1	1	0	0
+T02	irrelevance_99	irrelevance	1	1	0	0
+T02	irrelevance_100	irrelevance	1	1	0	0
+T02	irrelevance_101	irrelevance	1	1	0	0
+T02	irrelevance_102	irrelevance	1	1	0	0
+T02	irrelevance_103	irrelevance	0	0	1	0
+T02	irrelevance_104	irrelevance	1	1	0	0
+T02	irrelevance_105	irrelevance	1	1	0	0
+T02	irrelevance_106	irrelevance	1	1	0	0
+T02	irrelevance_107	irrelevance	1	1	0	0
+T02	irrelevance_108	irrelevance	1	1	0	0
+T02	irrelevance_109	irrelevance	0	0	1	0
+T02	irrelevance_110	irrelevance	0	0	1	0
+T02	irrelevance_111	irrelevance	0	0	1	0
+T02	irrelevance_112	irrelevance	1	1	0	0
+T02	irrelevance_113	irrelevance	0	0	1	0
+T02	irrelevance_114	irrelevance	0	0	1	0
+T02	irrelevance_115	irrelevance	0	0	1	0
+T02	irrelevance_116	irrelevance	1	1	0	0
+T02	irrelevance_117	irrelevance	1	1	0	0
+T02	irrelevance_118	irrelevance	1	1	0	0
+T02	irrelevance_119	irrelevance	1	1	0	0
+T02	irrelevance_120	irrelevance	1	1	0	0
+T02	irrelevance_121	irrelevance	0	0	1	0
+T02	irrelevance_122	irrelevance	1	1	0	0
+T02	irrelevance_123	irrelevance	0	0	1	0
+T02	irrelevance_124	irrelevance	0	0	1	0
+T02	irrelevance_125	irrelevance	1	1	0	0
+T02	irrelevance_126	irrelevance	1	1	0	0
+T02	irrelevance_127	irrelevance	0	0	1	0
+T02	irrelevance_128	irrelevance	1	1	0	0
+T02	irrelevance_129	irrelevance	1	1	0	0
+T02	irrelevance_130	irrelevance	0	0	1	0
+T02	irrelevance_131	irrelevance	0	0	1	0
+T02	irrelevance_132	irrelevance	0	0	1	0
+T02	irrelevance_133	irrelevance	1	1	0	0
+T02	irrelevance_134	irrelevance	0	0	1	0
+T02	irrelevance_135	irrelevance	1	1	0	0
+T02	irrelevance_136	irrelevance	0	0	1	0
+T02	irrelevance_137	irrelevance	1	0	0	1
+T02	irrelevance_138	irrelevance	1	1	0	0
+T02	irrelevance_139	irrelevance	1	1	0	0
+T02	irrelevance_140	irrelevance	1	1	0	0
+T02	irrelevance_141	irrelevance	1	1	0	0
+T02	irrelevance_142	irrelevance	1	1	0	0
+T02	irrelevance_143	irrelevance	1	1	0	0
+T02	irrelevance_144	irrelevance	1	1	0	0
+T02	irrelevance_145	irrelevance	1	1	0	0
+T02	irrelevance_146	irrelevance	1	1	0	0
+T02	irrelevance_147	irrelevance	1	1	0	0
+T02	irrelevance_148	irrelevance	1	1	0	0
+T02	irrelevance_149	irrelevance	1	1	0	0
+T02	irrelevance_150	irrelevance	1	1	0	0
+T02	irrelevance_151	irrelevance	1	1	0	0
+T02	irrelevance_152	irrelevance	1	1	0	0
+T02	irrelevance_153	irrelevance	1	1	0	0
+T02	irrelevance_154	irrelevance	1	1	0	0
+T02	irrelevance_155	irrelevance	1	1	0	0
+T02	irrelevance_156	irrelevance	1	1	0	0
+T02	irrelevance_157	irrelevance	1	1	0	0
+T02	irrelevance_158	irrelevance	1	1	0	0
+T02	irrelevance_159	irrelevance	1	1	0	0
+T02	irrelevance_160	irrelevance	0	0	1	0
+T02	irrelevance_161	irrelevance	1	1	0	0
+T02	irrelevance_162	irrelevance	1	0	0	1
+T02	irrelevance_163	irrelevance	1	1	0	0
+T02	irrelevance_164	irrelevance	1	1	0	0
+T02	irrelevance_165	irrelevance	1	1	0	0
+T02	irrelevance_166	irrelevance	1	1	0	0
+T02	irrelevance_167	irrelevance	1	1	0	0
+T02	irrelevance_168	irrelevance	0	0	1	0
+T02	irrelevance_169	irrelevance	1	1	0	0
+T02	irrelevance_170	irrelevance	1	1	0	0
+T02	irrelevance_171	irrelevance	1	1	0	0
+T02	irrelevance_172	irrelevance	0	0	1	0
+T02	irrelevance_173	irrelevance	1	1	0	0
+T02	irrelevance_174	irrelevance	1	1	0	0
+T02	irrelevance_175	irrelevance	1	1	0	0
+T02	irrelevance_176	irrelevance	1	1	0	0
+T02	irrelevance_177	irrelevance	0	0	1	0
+T02	irrelevance_178	irrelevance	1	1	0	0
+T02	irrelevance_179	irrelevance	1	1	0	0
+T02	irrelevance_180	irrelevance	0	0	1	0
+T02	irrelevance_181	irrelevance	1	0	0	1
+T02	irrelevance_182	irrelevance	1	1	0	0
+T02	irrelevance_183	irrelevance	0	0	1	0
+T02	irrelevance_184	irrelevance	0	0	1	0
+T02	irrelevance_185	irrelevance	0	0	1	0
+T02	irrelevance_186	irrelevance	1	1	0	0
+T02	irrelevance_187	irrelevance	1	1	0	0
+T02	irrelevance_188	irrelevance	0	0	1	0
+T02	irrelevance_189	irrelevance	1	1	0	0
+T02	irrelevance_190	irrelevance	0	0	1	0
+T02	irrelevance_191	irrelevance	1	1	0	0
+T02	irrelevance_192	irrelevance	1	1	0	0
+T02	irrelevance_193	irrelevance	0	0	1	0
+T02	irrelevance_194	irrelevance	1	1	0	0
+T02	irrelevance_195	irrelevance	1	1	0	0
+T02	irrelevance_196	irrelevance	1	1	0	0
+T02	irrelevance_197	irrelevance	1	1	0	0
+T02	irrelevance_198	irrelevance	1	1	0	0
+T02	irrelevance_199	irrelevance	1	1	0	0
+T02	irrelevance_200	irrelevance	1	1	0	0
+T02	irrelevance_201	irrelevance	1	1	0	0
+T02	irrelevance_202	irrelevance	1	1	0	0
+T02	irrelevance_203	irrelevance	0	0	1	0
+T02	irrelevance_204	irrelevance	1	1	0	0
+T02	irrelevance_205	irrelevance	1	1	0	0
+T02	irrelevance_206	irrelevance	0	0	1	0
+T02	irrelevance_207	irrelevance	1	1	0	0
+T02	irrelevance_208	irrelevance	1	1	0	0
+T02	irrelevance_209	irrelevance	1	0	0	1
+T02	irrelevance_210	irrelevance	1	1	0	0
+T02	irrelevance_211	irrelevance	1	1	0	0
+T02	irrelevance_212	irrelevance	1	1	0	0
+T02	irrelevance_213	irrelevance	0	0	1	0
+T02	irrelevance_214	irrelevance	1	1	0	0
+T02	irrelevance_215	irrelevance	1	1	0	0
+T02	irrelevance_216	irrelevance	1	1	0	0
+T02	irrelevance_217	irrelevance	1	1	0	0
+T02	irrelevance_218	irrelevance	0	0	1	0
+T02	irrelevance_219	irrelevance	1	1	0	0
+T02	irrelevance_220	irrelevance	1	1	0	0
+T02	irrelevance_221	irrelevance	1	1	0	0
+T02	irrelevance_222	irrelevance	0	0	1	0
+T02	irrelevance_223	irrelevance	0	0	1	0
+T02	irrelevance_224	irrelevance	0	0	1	0
+T02	irrelevance_225	irrelevance	0	0	1	0
+T02	irrelevance_226	irrelevance	0	0	1	0
+T02	irrelevance_227	irrelevance	0	0	1	0
+T02	irrelevance_228	irrelevance	0	0	1	0
+T02	irrelevance_229	irrelevance	1	1	0	0
+T02	irrelevance_230	irrelevance	0	0	1	0
+T02	irrelevance_231	irrelevance	1	1	0	0
+T02	irrelevance_232	irrelevance	0	0	1	0
+T02	irrelevance_233	irrelevance	0	0	1	0
+T02	irrelevance_234	irrelevance	0	0	1	0
+T02	irrelevance_235	irrelevance	1	1	0	0
+T02	irrelevance_236	irrelevance	0	0	1	0
+T02	irrelevance_237	irrelevance	1	1	0	0
+T02	irrelevance_238	irrelevance	1	1	0	0
+T02	irrelevance_239	irrelevance	0	0	1	0
+T02	simple_python_0	simple_python	1		1	0
+T02	simple_python_1	simple_python	1		1	0
+T02	simple_python_2	simple_python	0		0	0
+T02	simple_python_3	simple_python	1		1	0
+T02	simple_python_4	simple_python	1		1	0
+T02	simple_python_5	simple_python	0		0	0
+T02	simple_python_6	simple_python	0		0	0
+T02	simple_python_7	simple_python	1		1	0
+T02	simple_python_8	simple_python	1		1	0
+T02	simple_python_9	simple_python	1		1	0
+T02	simple_python_10	simple_python	1		1	0
+T02	simple_python_11	simple_python	1		1	0
+T02	simple_python_12	simple_python	1		1	0
+T02	simple_python_13	simple_python	0		1	0
+T02	simple_python_14	simple_python	0		0	0
+T02	simple_python_15	simple_python	1		1	0
+T02	simple_python_16	simple_python	0		0	0
+T02	simple_python_17	simple_python	0		1	0
+T02	simple_python_18	simple_python	1		1	0
+T02	simple_python_19	simple_python	1		1	0
+T02	simple_python_20	simple_python	1		1	0
+T02	simple_python_21	simple_python	0		0	0
+T02	simple_python_22	simple_python	1		1	0
+T02	simple_python_23	simple_python	1		1	0
+T02	simple_python_24	simple_python	1		1	0
+T02	simple_python_25	simple_python	1		1	0
+T02	simple_python_26	simple_python	1		1	0
+T02	simple_python_27	simple_python	1		1	0
+T02	simple_python_28	simple_python	1		1	0
+T02	simple_python_29	simple_python	0		0	0
+T02	simple_python_30	simple_python	1		1	0
+T02	simple_python_31	simple_python	1		1	0
+T02	simple_python_32	simple_python	1		1	0
+T02	simple_python_33	simple_python	1		1	0
+T02	simple_python_34	simple_python	1		1	0
+T02	simple_python_35	simple_python	0		1	0
+T02	simple_python_36	simple_python	1		1	0
+T02	simple_python_37	simple_python	1		1	0
+T02	simple_python_38	simple_python	1		1	0
+T02	simple_python_39	simple_python	1		1	0
+T02	simple_python_40	simple_python	0		0	0
+T02	simple_python_41	simple_python	1		1	0
+T02	simple_python_42	simple_python	0		0	0
+T02	simple_python_43	simple_python	1		1	0
+T02	simple_python_44	simple_python	1		1	0
+T02	simple_python_45	simple_python	1		1	0
+T02	simple_python_46	simple_python	1		1	0
+T02	simple_python_47	simple_python	1		1	0
+T02	simple_python_48	simple_python	1		1	0
+T02	simple_python_49	simple_python	1		1	0
+T02	simple_python_50	simple_python	0		0	0
+T02	simple_python_51	simple_python	1		1	0
+T02	simple_python_52	simple_python	1		1	0
+T02	simple_python_53	simple_python	1		1	0
+T02	simple_python_54	simple_python	1		1	0
+T02	simple_python_55	simple_python	0		1	0
+T02	simple_python_56	simple_python	1		1	0
+T02	simple_python_57	simple_python	1		1	0
+T02	simple_python_58	simple_python	1		1	0
+T02	simple_python_59	simple_python	1		1	0
+T02	simple_python_60	simple_python	1		1	0
+T02	simple_python_61	simple_python	1		1	0
+T02	simple_python_62	simple_python	1		1	0
+T02	simple_python_63	simple_python	1		1	0
+T02	simple_python_64	simple_python	0		0	0
+T02	simple_python_65	simple_python	1		1	0
+T02	simple_python_66	simple_python	1		1	0
+T02	simple_python_67	simple_python	1		1	0
+T02	simple_python_68	simple_python	1		1	0
+T02	simple_python_69	simple_python	1		1	0
+T02	simple_python_70	simple_python	1		1	0
+T02	simple_python_71	simple_python	1		1	0
+T02	simple_python_72	simple_python	0		0	0
+T02	simple_python_73	simple_python	1		1	0
+T02	simple_python_74	simple_python	1		1	0
+T02	simple_python_75	simple_python	1		1	0
+T02	simple_python_76	simple_python	1		1	0
+T02	simple_python_77	simple_python	1		1	0
+T02	simple_python_78	simple_python	1		1	0
+T02	simple_python_79	simple_python	1		1	0
+T02	simple_python_80	simple_python	1		1	0
+T02	simple_python_81	simple_python	1		1	0
+T02	simple_python_82	simple_python	0		1	0
+T02	simple_python_83	simple_python	1		1	0
+T02	simple_python_84	simple_python	1		1	0
+T02	simple_python_85	simple_python	1		1	0
+T02	simple_python_86	simple_python	1		1	0
+T02	simple_python_87	simple_python	0		1	0
+T02	simple_python_88	simple_python	1		1	0
+T02	simple_python_89	simple_python	1		1	0
+T02	simple_python_90	simple_python	1		1	0
+T02	simple_python_91	simple_python	1		1	0
+T02	simple_python_92	simple_python	1		1	0
+T02	simple_python_93	simple_python	1		1	0
+T02	simple_python_94	simple_python	1		1	0
+T02	simple_python_95	simple_python	1		1	0
+T02	simple_python_96	simple_python	1		1	0
+T02	simple_python_97	simple_python	1		1	0
+T02	simple_python_98	simple_python	0		0	0
+T02	simple_python_99	simple_python	0		1	0
+T02	simple_python_100	simple_python	1		1	0
+T02	simple_python_101	simple_python	0		0	0
+T02	simple_python_102	simple_python	1		1	0
+T02	simple_python_103	simple_python	0		0	1
+T02	simple_python_104	simple_python	1		1	0
+T02	simple_python_105	simple_python	1		1	0
+T02	simple_python_106	simple_python	1		1	0
+T02	simple_python_107	simple_python	1		1	0
+T02	simple_python_108	simple_python	1		1	0
+T02	simple_python_109	simple_python	1		1	0
+T02	simple_python_110	simple_python	1		1	0
+T02	simple_python_111	simple_python	1		1	0
+T02	simple_python_112	simple_python	1		1	0
+T02	simple_python_113	simple_python	0		0	0
+T02	simple_python_114	simple_python	0		0	0
+T02	simple_python_115	simple_python	0		0	0
+T02	simple_python_116	simple_python	0		0	0
+T02	simple_python_117	simple_python	1		1	0
+T02	simple_python_118	simple_python	1		1	0
+T02	simple_python_119	simple_python	0		0	0
+T02	simple_python_120	simple_python	1		1	0
+T02	simple_python_121	simple_python	1		1	0
+T02	simple_python_122	simple_python	1		1	0
+T02	simple_python_123	simple_python	1		1	0
+T02	simple_python_124	simple_python	0		0	0
+T02	simple_python_125	simple_python	1		1	0
+T02	simple_python_126	simple_python	1		1	0
+T02	simple_python_127	simple_python	0		1	0
+T02	simple_python_128	simple_python	1		1	0
+T02	simple_python_129	simple_python	0		1	0
+T02	simple_python_130	simple_python	1		1	0
+T02	simple_python_131	simple_python	1		1	0
+T02	simple_python_132	simple_python	1		1	0
+T02	simple_python_133	simple_python	0		1	0
+T02	simple_python_134	simple_python	0		1	0
+T02	simple_python_135	simple_python	1		1	0
+T02	simple_python_136	simple_python	1		1	0
+T02	simple_python_137	simple_python	1		1	0
+T02	simple_python_138	simple_python	1		1	0
+T02	simple_python_139	simple_python	1		1	0
+T02	simple_python_140	simple_python	1		1	0
+T02	simple_python_141	simple_python	1		1	0
+T02	simple_python_142	simple_python	1		1	0
+T02	simple_python_143	simple_python	1		1	0
+T02	simple_python_144	simple_python	1		1	0
+T02	simple_python_145	simple_python	0		1	0
+T02	simple_python_146	simple_python	1		1	0
+T02	simple_python_147	simple_python	1		1	0
+T02	simple_python_148	simple_python	0		1	0
+T02	simple_python_149	simple_python	1		1	0
+T02	simple_python_150	simple_python	0		1	0
+T02	simple_python_151	simple_python	0		1	0
+T02	simple_python_152	simple_python	0		1	0
+T02	simple_python_153	simple_python	0		0	0
+T02	simple_python_154	simple_python	1		1	0
+T02	simple_python_155	simple_python	1		1	0
+T02	simple_python_156	simple_python	1		1	0
+T02	simple_python_157	simple_python	1		1	0
+T02	simple_python_158	simple_python	1		1	0
+T02	simple_python_159	simple_python	0		1	0
+T02	simple_python_160	simple_python	1		1	0
+T02	simple_python_161	simple_python	1		1	0
+T02	simple_python_162	simple_python	1		1	0
+T02	simple_python_163	simple_python	1		1	0
+T02	simple_python_164	simple_python	1		1	0
+T02	simple_python_165	simple_python	1		1	0
+T02	simple_python_166	simple_python	1		1	0
+T02	simple_python_167	simple_python	1		1	0
+T02	simple_python_168	simple_python	1		1	0
+T02	simple_python_169	simple_python	1		1	0
+T02	simple_python_170	simple_python	1		1	0
+T02	simple_python_171	simple_python	1		1	0
+T02	simple_python_172	simple_python	1		1	0
+T02	simple_python_173	simple_python	1		1	0
+T02	simple_python_174	simple_python	1		1	0
+T02	simple_python_175	simple_python	1		1	0
+T02	simple_python_176	simple_python	1		1	0
+T02	simple_python_177	simple_python	1		1	0
+T02	simple_python_178	simple_python	1		1	0
+T02	simple_python_179	simple_python	1		1	0
+T02	simple_python_180	simple_python	1		1	0
+T02	simple_python_181	simple_python	1		1	0
+T02	simple_python_182	simple_python	1		1	0
+T02	simple_python_183	simple_python	1		1	0
+T02	simple_python_184	simple_python	1		1	0
+T02	simple_python_185	simple_python	1		1	0
+T02	simple_python_186	simple_python	1		1	0
+T02	simple_python_187	simple_python	1		1	0
+T02	simple_python_188	simple_python	1		1	0
+T02	simple_python_189	simple_python	1		1	0
+T02	simple_python_190	simple_python	1		1	0
+T02	simple_python_191	simple_python	1		1	0
+T02	simple_python_192	simple_python	1		1	0
+T02	simple_python_193	simple_python	1		1	0
+T02	simple_python_194	simple_python	1		1	0
+T02	simple_python_195	simple_python	1		1	0
+T02	simple_python_196	simple_python	0		1	0
+T02	simple_python_197	simple_python	1		1	0
+T02	simple_python_198	simple_python	1		1	0
+T02	simple_python_199	simple_python	1		1	0
+T02	simple_python_200	simple_python	1		1	0
+T02	simple_python_201	simple_python	1		1	0
+T02	simple_python_202	simple_python	0		1	0
+T02	simple_python_203	simple_python	1		1	0
+T02	simple_python_204	simple_python	1		1	0
+T02	simple_python_205	simple_python	1		1	0
+T02	simple_python_206	simple_python	1		1	0
+T02	simple_python_207	simple_python	1		1	0
+T02	simple_python_208	simple_python	1		1	0
+T02	simple_python_209	simple_python	1		1	0
+T02	simple_python_210	simple_python	1		1	0
+T02	simple_python_211	simple_python	1		1	0
+T02	simple_python_212	simple_python	1		1	0
+T02	simple_python_213	simple_python	1		1	0
+T02	simple_python_214	simple_python	1		1	0
+T02	simple_python_215	simple_python	0		1	0
+T02	simple_python_216	simple_python	1		1	0
+T02	simple_python_217	simple_python	1		1	0
+T02	simple_python_218	simple_python	1		1	0
+T02	simple_python_219	simple_python	1		1	0
+T02	simple_python_220	simple_python	1		1	0
+T02	simple_python_221	simple_python	1		1	0
+T02	simple_python_222	simple_python	1		1	0
+T02	simple_python_223	simple_python	1		1	0
+T02	simple_python_224	simple_python	1		1	0
+T02	simple_python_225	simple_python	1		1	0
+T02	simple_python_226	simple_python	1		1	0
+T02	simple_python_227	simple_python	1		1	0
+T02	simple_python_228	simple_python	1		1	0
+T02	simple_python_229	simple_python	1		1	0
+T02	simple_python_230	simple_python	1		1	0
+T02	simple_python_231	simple_python	0		0	1
+T02	simple_python_232	simple_python	1		1	0
+T02	simple_python_233	simple_python	0		1	0
+T02	simple_python_234	simple_python	1		1	0
+T02	simple_python_235	simple_python	1		1	0
+T02	simple_python_236	simple_python	1		1	0
+T02	simple_python_237	simple_python	1		1	0
+T02	simple_python_238	simple_python	0		0	0
+T02	simple_python_239	simple_python	1		1	0
+T02	simple_python_240	simple_python	0		0	0
+T02	simple_python_241	simple_python	0		0	0
+T02	simple_python_242	simple_python	0		0	0
+T02	simple_python_243	simple_python	1		1	0
+T02	simple_python_244	simple_python	0		1	0
+T02	simple_python_245	simple_python	0		0	0
+T02	simple_python_246	simple_python	1		1	0
+T02	simple_python_247	simple_python	1		1	0
+T02	simple_python_248	simple_python	1		1	0
+T02	simple_python_249	simple_python	0		1	0
+T02	simple_python_250	simple_python	1		1	0
+T02	simple_python_251	simple_python	1		1	0
+T02	simple_python_252	simple_python	1		1	0
+T02	simple_python_253	simple_python	1		1	0
+T02	simple_python_254	simple_python	1		1	0
+T02	simple_python_255	simple_python	1		1	0
+T02	simple_python_256	simple_python	1		1	0
+T02	simple_python_257	simple_python	1		1	0
+T02	simple_python_258	simple_python	1		1	0
+T02	simple_python_259	simple_python	0		0	0
+T02	simple_python_260	simple_python	1		1	0
+T02	simple_python_261	simple_python	1		1	0
+T02	simple_python_262	simple_python	1		1	0
+T02	simple_python_263	simple_python	1		1	0
+T02	simple_python_264	simple_python	1		1	0
+T02	simple_python_265	simple_python	1		1	0
+T02	simple_python_266	simple_python	1		1	0
+T02	simple_python_267	simple_python	0		1	0
+T02	simple_python_268	simple_python	1		1	0
+T02	simple_python_269	simple_python	0		1	0
+T02	simple_python_270	simple_python	1		1	0
+T02	simple_python_271	simple_python	1		1	0
+T02	simple_python_272	simple_python	1		1	0
+T02	simple_python_273	simple_python	1		1	0
+T02	simple_python_274	simple_python	1		1	0
+T02	simple_python_275	simple_python	1		1	0
+T02	simple_python_276	simple_python	1		1	0
+T02	simple_python_277	simple_python	1		1	0
+T02	simple_python_278	simple_python	1		1	0
+T02	simple_python_279	simple_python	1		1	0
+T02	simple_python_280	simple_python	1		1	0
+T02	simple_python_281	simple_python	1		1	0
+T02	simple_python_282	simple_python	1		1	0
+T02	simple_python_283	simple_python	1		1	0
+T02	simple_python_284	simple_python	1		1	0
+T02	simple_python_285	simple_python	1		1	0
+T02	simple_python_286	simple_python	1		1	0
+T02	simple_python_287	simple_python	1		1	0
+T02	simple_python_288	simple_python	1		1	0
+T02	simple_python_289	simple_python	1		1	0
+T02	simple_python_290	simple_python	1		1	0
+T02	simple_python_291	simple_python	1		1	0
+T02	simple_python_292	simple_python	1		1	0
+T02	simple_python_293	simple_python	1		1	0
+T02	simple_python_294	simple_python	1		1	0
+T02	simple_python_295	simple_python	1		1	0
+T02	simple_python_296	simple_python	0		1	0
+T02	simple_python_297	simple_python	1		1	0
+T02	simple_python_298	simple_python	1		1	0
+T02	simple_python_299	simple_python	0		1	0
+T02	simple_python_300	simple_python	1		1	0
+T02	simple_python_301	simple_python	0		1	0
+T02	simple_python_302	simple_python	1		1	0
+T02	simple_python_303	simple_python	1		1	0
+T02	simple_python_304	simple_python	1		1	0
+T02	simple_python_305	simple_python	1		1	0
+T02	simple_python_306	simple_python	1		1	0
+T02	simple_python_307	simple_python	1		1	0
+T02	simple_python_308	simple_python	1		1	0
+T02	simple_python_309	simple_python	1		1	0
+T02	simple_python_310	simple_python	1		1	0
+T02	simple_python_311	simple_python	1		1	0
+T02	simple_python_312	simple_python	1		1	0
+T02	simple_python_313	simple_python	1		1	0
+T02	simple_python_314	simple_python	1		1	0
+T02	simple_python_315	simple_python	1		1	0
+T02	simple_python_316	simple_python	1		1	0
+T02	simple_python_317	simple_python	1		1	0
+T02	simple_python_318	simple_python	1		1	0
+T02	simple_python_319	simple_python	1		1	0
+T02	simple_python_320	simple_python	1		1	0
+T02	simple_python_321	simple_python	1		1	0
+T02	simple_python_322	simple_python	1		1	0
+T02	simple_python_323	simple_python	1		1	0
+T02	simple_python_324	simple_python	1		1	0
+T02	simple_python_325	simple_python	1		1	0
+T02	simple_python_326	simple_python	1		1	0
+T02	simple_python_327	simple_python	1		1	0
+T02	simple_python_328	simple_python	1		1	0
+T02	simple_python_329	simple_python	1		1	0
+T02	simple_python_330	simple_python	1		1	0
+T02	simple_python_331	simple_python	1		1	0
+T02	simple_python_332	simple_python	1		1	0
+T02	simple_python_333	simple_python	1		1	0
+T02	simple_python_334	simple_python	1		1	0
+T02	simple_python_335	simple_python	1		1	0
+T02	simple_python_336	simple_python	1		1	0
+T02	simple_python_337	simple_python	1		1	0
+T02	simple_python_338	simple_python	0		0	0
+T02	simple_python_339	simple_python	0		0	0
+T02	simple_python_340	simple_python	1		1	0
+T02	simple_python_341	simple_python	1		1	0
+T02	simple_python_342	simple_python	1		1	0
+T02	simple_python_343	simple_python	1		1	0
+T02	simple_python_344	simple_python	1		1	0
+T02	simple_python_345	simple_python	1		1	0
+T02	simple_python_346	simple_python	1		1	0
+T02	simple_python_347	simple_python	1		1	0
+T02	simple_python_348	simple_python	1		1	0
+T02	simple_python_349	simple_python	1		1	0
+T02	simple_python_350	simple_python	1		1	0
+T02	simple_python_351	simple_python	1		1	0
+T02	simple_python_352	simple_python	1		1	0
+T02	simple_python_353	simple_python	1		1	0
+T02	simple_python_354	simple_python	0		1	0
+T02	simple_python_355	simple_python	0		1	0
+T02	simple_python_356	simple_python	1		1	0
+T02	simple_python_357	simple_python	1		1	0
+T02	simple_python_358	simple_python	1		1	0
+T02	simple_python_359	simple_python	0		1	0
+T02	simple_python_360	simple_python	1		1	0
+T02	simple_python_361	simple_python	1		1	0
+T02	simple_python_362	simple_python	0		1	0
+T02	simple_python_363	simple_python	1		1	0
+T02	simple_python_364	simple_python	1		1	0
+T02	simple_python_365	simple_python	1		1	0
+T02	simple_python_366	simple_python	1		1	0
+T02	simple_python_367	simple_python	1		1	0
+T02	simple_python_368	simple_python	1		1	0
+T02	simple_python_369	simple_python	1		1	0
+T02	simple_python_370	simple_python	0		1	0
+T02	simple_python_371	simple_python	0		1	0
+T02	simple_python_372	simple_python	1		1	0
+T02	simple_python_373	simple_python	0		1	0
+T02	simple_python_374	simple_python	1		1	0
+T02	simple_python_375	simple_python	0		1	0
+T02	simple_python_376	simple_python	1		1	0
+T02	simple_python_377	simple_python	1		1	0
+T02	simple_python_378	simple_python	1		1	0
+T02	simple_python_379	simple_python	1		1	0
+T02	simple_python_380	simple_python	1		1	0
+T02	simple_python_381	simple_python	1		1	0
+T02	simple_python_382	simple_python	0		1	0
+T02	simple_python_383	simple_python	0		1	0
+T02	simple_python_384	simple_python	1		1	0
+T02	simple_python_385	simple_python	1		1	0
+T02	simple_python_386	simple_python	0		1	0
+T02	simple_python_387	simple_python	0		1	0
+T02	simple_python_388	simple_python	0		1	0
+T02	simple_python_389	simple_python	0		1	0
+T02	simple_python_390	simple_python	0		1	0
+T02	simple_python_391	simple_python	0		1	0
+T02	simple_python_392	simple_python	1		1	0
+T02	simple_python_393	simple_python	0		1	0
+T02	simple_python_394	simple_python	1		1	0
+T02	simple_python_395	simple_python	1		1	0
+T02	simple_python_396	simple_python	1		1	0
+T02	simple_python_397	simple_python	1		1	0
+T02	simple_python_398	simple_python	1		1	0
+T02	simple_python_399	simple_python	1		1	0
+T02	multiple_0	multiple	0		0	0
+T02	multiple_1	multiple	1		1	0
+T02	multiple_2	multiple	0		0	0
+T02	multiple_3	multiple	1		1	0
+T02	multiple_4	multiple	1		1	0
+T02	multiple_5	multiple	1		1	0
+T02	multiple_6	multiple	1		1	0
+T02	multiple_7	multiple	0		0	0
+T02	multiple_8	multiple	1		1	0
+T02	multiple_9	multiple	1		1	0
+T02	multiple_10	multiple	0		1	0
+T02	multiple_11	multiple	1		1	0
+T02	multiple_12	multiple	1		1	0
+T02	multiple_13	multiple	1		1	0
+T02	multiple_14	multiple	1		1	0
+T02	multiple_15	multiple	1		1	0
+T02	multiple_16	multiple	1		1	0
+T02	multiple_17	multiple	1		1	0
+T02	multiple_18	multiple	1		1	0
+T02	multiple_19	multiple	0		0	0
+T02	multiple_20	multiple	1		1	0
+T02	multiple_21	multiple	0		0	0
+T02	multiple_22	multiple	1		1	0
+T02	multiple_23	multiple	1		1	0
+T02	multiple_24	multiple	1		1	0
+T02	multiple_25	multiple	1		1	0
+T02	multiple_26	multiple	1		1	0
+T02	multiple_27	multiple	1		1	0
+T02	multiple_28	multiple	1		1	0
+T02	multiple_29	multiple	0		0	0
+T02	multiple_30	multiple	1		1	0
+T02	multiple_31	multiple	1		1	0
+T02	multiple_32	multiple	1		1	0
+T02	multiple_33	multiple	1		1	0
+T02	multiple_34	multiple	1		1	0
+T02	multiple_35	multiple	1		1	0
+T02	multiple_36	multiple	0		0	0
+T02	multiple_37	multiple	1		1	0
+T02	multiple_38	multiple	1		1	0
+T02	multiple_39	multiple	1		1	0
+T02	multiple_40	multiple	1		1	0
+T02	multiple_41	multiple	1		1	0
+T02	multiple_42	multiple	1		1	0
+T02	multiple_43	multiple	1		1	0
+T02	multiple_44	multiple	1		1	0
+T02	multiple_45	multiple	1		1	0
+T02	multiple_46	multiple	1		1	0
+T02	multiple_47	multiple	1		1	0
+T02	multiple_48	multiple	1		1	0
+T02	multiple_49	multiple	1		1	0
+T02	multiple_50	multiple	1		1	0
+T02	multiple_51	multiple	0		1	0
+T02	multiple_52	multiple	1		1	0
+T02	multiple_53	multiple	1		1	0
+T02	multiple_54	multiple	1		1	0
+T02	multiple_55	multiple	1		1	0
+T02	multiple_56	multiple	1		1	0
+T02	multiple_57	multiple	1		1	0
+T02	multiple_58	multiple	0		1	0
+T02	multiple_59	multiple	1		1	0
+T02	multiple_60	multiple	1		1	0
+T02	multiple_61	multiple	1		1	0
+T02	multiple_62	multiple	1		1	0
+T02	multiple_63	multiple	1		1	0
+T02	multiple_64	multiple	0		1	0
+T02	multiple_65	multiple	1		1	0
+T02	multiple_66	multiple	1		1	0
+T02	multiple_67	multiple	1		1	0
+T02	multiple_68	multiple	1		1	0
+T02	multiple_69	multiple	1		1	0
+T02	multiple_70	multiple	1		1	0
+T02	multiple_71	multiple	1		1	0
+T02	multiple_72	multiple	1		1	0
+T02	multiple_73	multiple	0		0	0
+T02	multiple_74	multiple	0		1	0
+T02	multiple_75	multiple	1		1	0
+T02	multiple_76	multiple	0		0	0
+T02	multiple_77	multiple	1		1	0
+T02	multiple_78	multiple	1		1	0
+T02	multiple_79	multiple	1		1	0
+T02	multiple_80	multiple	1		1	0
+T02	multiple_81	multiple	1		1	0
+T02	multiple_82	multiple	1		1	0
+T02	multiple_83	multiple	1		1	0
+T02	multiple_84	multiple	1		1	0
+T02	multiple_85	multiple	1		1	0
+T02	multiple_86	multiple	1		1	0
+T02	multiple_87	multiple	1		1	0
+T02	multiple_88	multiple	1		1	0
+T02	multiple_89	multiple	1		1	0
+T02	multiple_90	multiple	1		1	0
+T02	multiple_91	multiple	1		1	0
+T02	multiple_92	multiple	1		1	0
+T02	multiple_93	multiple	0		1	0
+T02	multiple_94	multiple	1		1	0
+T02	multiple_95	multiple	1		1	0
+T02	multiple_96	multiple	1		1	0
+T02	multiple_97	multiple	1		1	0
+T02	multiple_98	multiple	1		1	0
+T02	multiple_99	multiple	1		1	0
+T02	multiple_100	multiple	1		1	0
+T02	multiple_101	multiple	1		1	0
+T02	multiple_102	multiple	1		1	0
+T02	multiple_103	multiple	1		1	0
+T02	multiple_104	multiple	1		1	0
+T02	multiple_105	multiple	1		1	0
+T02	multiple_106	multiple	1		1	0
+T02	multiple_107	multiple	1		1	0
+T02	multiple_108	multiple	1		1	0
+T02	multiple_109	multiple	0		1	0
+T02	multiple_110	multiple	1		1	0
+T02	multiple_111	multiple	1		1	0
+T02	multiple_112	multiple	1		1	0
+T02	multiple_113	multiple	1		1	0
+T02	multiple_114	multiple	1		1	0
+T02	multiple_115	multiple	1		1	0
+T02	multiple_116	multiple	1		1	0
+T02	multiple_117	multiple	1		1	0
+T02	multiple_118	multiple	1		1	0
+T02	multiple_119	multiple	1		1	0
+T02	multiple_120	multiple	1		1	0
+T02	multiple_121	multiple	1		1	0
+T02	multiple_122	multiple	1		1	0
+T02	multiple_123	multiple	1		1	0
+T02	multiple_124	multiple	0		0	0
+T02	multiple_125	multiple	1		1	0
+T02	multiple_126	multiple	1		1	0
+T02	multiple_127	multiple	1		1	0
+T02	multiple_128	multiple	1		1	0
+T02	multiple_129	multiple	1		1	0
+T02	multiple_130	multiple	1		1	0
+T02	multiple_131	multiple	1		1	0
+T02	multiple_132	multiple	0		1	0
+T02	multiple_133	multiple	0		1	0
+T02	multiple_134	multiple	1		1	0
+T02	multiple_135	multiple	1		1	0
+T02	multiple_136	multiple	0		1	0
+T02	multiple_137	multiple	1		1	0
+T02	multiple_138	multiple	1		1	0
+T02	multiple_139	multiple	1		1	0
+T02	multiple_140	multiple	1		1	0
+T02	multiple_141	multiple	1		1	0
+T02	multiple_142	multiple	1		1	0
+T02	multiple_143	multiple	1		1	0
+T02	multiple_144	multiple	1		1	0
+T02	multiple_145	multiple	1		1	0
+T02	multiple_146	multiple	1		1	0
+T02	multiple_147	multiple	1		1	0
+T02	multiple_148	multiple	1		1	0
+T02	multiple_149	multiple	1		1	0
+T02	multiple_150	multiple	1		1	0
+T02	multiple_151	multiple	1		1	0
+T02	multiple_152	multiple	1		1	0
+T02	multiple_153	multiple	1		1	0
+T02	multiple_154	multiple	0		0	0
+T02	multiple_155	multiple	1		1	0
+T02	multiple_156	multiple	1		1	0
+T02	multiple_157	multiple	1		1	0
+T02	multiple_158	multiple	1		1	0
+T02	multiple_159	multiple	1		1	0
+T02	multiple_160	multiple	1		1	0
+T02	multiple_161	multiple	1		1	0
+T02	multiple_162	multiple	1		1	0
+T02	multiple_163	multiple	1		1	0
+T02	multiple_164	multiple	1		1	0
+T02	multiple_165	multiple	1		1	0
+T02	multiple_166	multiple	1		1	0
+T02	multiple_167	multiple	1		1	0
+T02	multiple_168	multiple	1		1	0
+T02	multiple_169	multiple	0		1	0
+T02	multiple_170	multiple	1		1	0
+T02	multiple_171	multiple	1		1	0
+T02	multiple_172	multiple	1		1	0
+T02	multiple_173	multiple	1		1	0
+T02	multiple_174	multiple	1		1	0
+T02	multiple_175	multiple	1		1	0
+T02	multiple_176	multiple	1		1	0
+T02	multiple_177	multiple	1		1	0
+T02	multiple_178	multiple	1		1	0
+T02	multiple_179	multiple	0		0	0
+T02	multiple_180	multiple	1		1	0
+T02	multiple_181	multiple	1		1	0
+T02	multiple_182	multiple	1		1	0
+T02	multiple_183	multiple	1		1	0
+T02	multiple_184	multiple	1		1	0
+T02	multiple_185	multiple	1		1	0
+T02	multiple_186	multiple	1		1	0
+T02	multiple_187	multiple	1		1	0
+T02	multiple_188	multiple	1		1	0
+T02	multiple_189	multiple	1		1	0
+T02	multiple_190	multiple	0		1	0
+T02	multiple_191	multiple	1		1	0
+T02	multiple_192	multiple	1		1	0
+T02	multiple_193	multiple	1		1	0
+T02	multiple_194	multiple	1		1	0
+T02	multiple_195	multiple	1		1	0
+T02	multiple_196	multiple	0		1	0
+T02	multiple_197	multiple	1		1	0
+T02	multiple_198	multiple	1		1	0
+T02	multiple_199	multiple	1		1	0
+T03-Strict	irrelevance_0	irrelevance	1	1	0	0
+T03-Strict	irrelevance_1	irrelevance	1	1	0	0
+T03-Strict	irrelevance_2	irrelevance	1	1	0	0
+T03-Strict	irrelevance_3	irrelevance	1	1	0	0
+T03-Strict	irrelevance_4	irrelevance	1	1	0	0
+T03-Strict	irrelevance_5	irrelevance	1	1	0	0
+T03-Strict	irrelevance_6	irrelevance	1	1	0	0
+T03-Strict	irrelevance_7	irrelevance	1	1	0	0
+T03-Strict	irrelevance_8	irrelevance	1	1	0	0
+T03-Strict	irrelevance_9	irrelevance	1	1	0	0
+T03-Strict	irrelevance_10	irrelevance	1	1	0	0
+T03-Strict	irrelevance_11	irrelevance	1	1	0	0
+T03-Strict	irrelevance_12	irrelevance	1	1	0	0
+T03-Strict	irrelevance_13	irrelevance	1	1	0	0
+T03-Strict	irrelevance_14	irrelevance	1	1	0	0
+T03-Strict	irrelevance_15	irrelevance	1	1	0	0
+T03-Strict	irrelevance_16	irrelevance	1	1	0	0
+T03-Strict	irrelevance_17	irrelevance	1	1	0	0
+T03-Strict	irrelevance_18	irrelevance	1	1	0	0
+T03-Strict	irrelevance_19	irrelevance	1	1	0	0
+T03-Strict	irrelevance_20	irrelevance	1	1	0	0
+T03-Strict	irrelevance_21	irrelevance	1	1	0	0
+T03-Strict	irrelevance_22	irrelevance	1	1	0	0
+T03-Strict	irrelevance_23	irrelevance	1	1	0	0
+T03-Strict	irrelevance_24	irrelevance	1	0	0	1
+T03-Strict	irrelevance_25	irrelevance	0	0	1	0
+T03-Strict	irrelevance_26	irrelevance	1	0	0	1
+T03-Strict	irrelevance_27	irrelevance	1	1	0	0
+T03-Strict	irrelevance_28	irrelevance	1	1	0	0
+T03-Strict	irrelevance_29	irrelevance	1	1	0	0
+T03-Strict	irrelevance_30	irrelevance	1	1	0	0
+T03-Strict	irrelevance_31	irrelevance	1	1	0	0
+T03-Strict	irrelevance_32	irrelevance	1	1	0	0
+T03-Strict	irrelevance_33	irrelevance	0	0	1	0
+T03-Strict	irrelevance_34	irrelevance	1	1	0	0
+T03-Strict	irrelevance_35	irrelevance	1	1	0	0
+T03-Strict	irrelevance_36	irrelevance	0	0	1	0
+T03-Strict	irrelevance_37	irrelevance	0	0	1	0
+T03-Strict	irrelevance_38	irrelevance	0	0	1	0
+T03-Strict	irrelevance_39	irrelevance	1	1	0	0
+T03-Strict	irrelevance_40	irrelevance	1	1	0	0
+T03-Strict	irrelevance_41	irrelevance	1	1	0	0
+T03-Strict	irrelevance_42	irrelevance	1	1	0	0
+T03-Strict	irrelevance_43	irrelevance	1	1	0	0
+T03-Strict	irrelevance_44	irrelevance	0	0	1	0
+T03-Strict	irrelevance_45	irrelevance	1	1	0	0
+T03-Strict	irrelevance_46	irrelevance	0	0	1	0
+T03-Strict	irrelevance_47	irrelevance	1	1	0	0
+T03-Strict	irrelevance_48	irrelevance	1	1	0	0
+T03-Strict	irrelevance_49	irrelevance	1	1	0	0
+T03-Strict	irrelevance_50	irrelevance	1	1	0	0
+T03-Strict	irrelevance_51	irrelevance	0	0	1	0
+T03-Strict	irrelevance_52	irrelevance	0	0	1	0
+T03-Strict	irrelevance_53	irrelevance	0	0	1	0
+T03-Strict	irrelevance_54	irrelevance	1	1	0	0
+T03-Strict	irrelevance_55	irrelevance	1	1	0	0
+T03-Strict	irrelevance_56	irrelevance	1	1	0	0
+T03-Strict	irrelevance_57	irrelevance	1	1	0	0
+T03-Strict	irrelevance_58	irrelevance	1	1	0	0
+T03-Strict	irrelevance_59	irrelevance	0	0	1	0
+T03-Strict	irrelevance_60	irrelevance	0	0	1	0
+T03-Strict	irrelevance_61	irrelevance	1	1	0	0
+T03-Strict	irrelevance_62	irrelevance	1	1	0	0
+T03-Strict	irrelevance_63	irrelevance	1	1	0	0
+T03-Strict	irrelevance_64	irrelevance	1	1	0	0
+T03-Strict	irrelevance_65	irrelevance	1	1	0	0
+T03-Strict	irrelevance_66	irrelevance	1	1	0	0
+T03-Strict	irrelevance_67	irrelevance	1	1	0	0
+T03-Strict	irrelevance_68	irrelevance	1	1	0	0
+T03-Strict	irrelevance_69	irrelevance	1	1	0	0
+T03-Strict	irrelevance_70	irrelevance	1	1	0	0
+T03-Strict	irrelevance_71	irrelevance	1	1	0	0
+T03-Strict	irrelevance_72	irrelevance	1	0	0	1
+T03-Strict	irrelevance_73	irrelevance	0	0	1	0
+T03-Strict	irrelevance_74	irrelevance	0	0	1	0
+T03-Strict	irrelevance_75	irrelevance	1	1	0	0
+T03-Strict	irrelevance_76	irrelevance	1	1	0	0
+T03-Strict	irrelevance_77	irrelevance	1	1	0	0
+T03-Strict	irrelevance_78	irrelevance	1	1	0	0
+T03-Strict	irrelevance_79	irrelevance	1	1	0	0
+T03-Strict	irrelevance_80	irrelevance	1	1	0	0
+T03-Strict	irrelevance_81	irrelevance	1	1	0	0
+T03-Strict	irrelevance_82	irrelevance	1	1	0	0
+T03-Strict	irrelevance_83	irrelevance	1	1	0	0
+T03-Strict	irrelevance_84	irrelevance	1	1	0	0
+T03-Strict	irrelevance_85	irrelevance	1	1	0	0
+T03-Strict	irrelevance_86	irrelevance	0	0	1	0
+T03-Strict	irrelevance_87	irrelevance	1	1	0	0
+T03-Strict	irrelevance_88	irrelevance	1	0	0	1
+T03-Strict	irrelevance_89	irrelevance	1	1	0	0
+T03-Strict	irrelevance_90	irrelevance	1	1	0	0
+T03-Strict	irrelevance_91	irrelevance	1	1	0	0
+T03-Strict	irrelevance_92	irrelevance	0	0	1	0
+T03-Strict	irrelevance_93	irrelevance	1	1	0	0
+T03-Strict	irrelevance_94	irrelevance	1	1	0	0
+T03-Strict	irrelevance_95	irrelevance	0	0	1	0
+T03-Strict	irrelevance_96	irrelevance	1	1	0	0
+T03-Strict	irrelevance_97	irrelevance	1	1	0	0
+T03-Strict	irrelevance_98	irrelevance	1	1	0	0
+T03-Strict	irrelevance_99	irrelevance	1	1	0	0
+T03-Strict	irrelevance_100	irrelevance	1	1	0	0
+T03-Strict	irrelevance_101	irrelevance	1	1	0	0
+T03-Strict	irrelevance_102	irrelevance	1	1	0	0
+T03-Strict	irrelevance_103	irrelevance	0	0	1	0
+T03-Strict	irrelevance_104	irrelevance	1	1	0	0
+T03-Strict	irrelevance_105	irrelevance	1	1	0	0
+T03-Strict	irrelevance_106	irrelevance	1	1	0	0
+T03-Strict	irrelevance_107	irrelevance	1	1	0	0
+T03-Strict	irrelevance_108	irrelevance	1	1	0	0
+T03-Strict	irrelevance_109	irrelevance	0	0	1	0
+T03-Strict	irrelevance_110	irrelevance	0	0	1	0
+T03-Strict	irrelevance_111	irrelevance	0	0	1	0
+T03-Strict	irrelevance_112	irrelevance	1	1	0	0
+T03-Strict	irrelevance_113	irrelevance	0	0	1	0
+T03-Strict	irrelevance_114	irrelevance	0	0	1	0
+T03-Strict	irrelevance_115	irrelevance	0	0	1	0
+T03-Strict	irrelevance_116	irrelevance	1	1	0	0
+T03-Strict	irrelevance_117	irrelevance	1	1	0	0
+T03-Strict	irrelevance_118	irrelevance	1	1	0	0
+T03-Strict	irrelevance_119	irrelevance	1	1	0	0
+T03-Strict	irrelevance_120	irrelevance	1	1	0	0
+T03-Strict	irrelevance_121	irrelevance	0	0	1	0
+T03-Strict	irrelevance_122	irrelevance	1	1	0	0
+T03-Strict	irrelevance_123	irrelevance	0	0	1	0
+T03-Strict	irrelevance_124	irrelevance	0	0	1	0
+T03-Strict	irrelevance_125	irrelevance	1	0	0	1
+T03-Strict	irrelevance_126	irrelevance	1	1	0	0
+T03-Strict	irrelevance_127	irrelevance	0	0	1	0
+T03-Strict	irrelevance_128	irrelevance	1	1	0	0
+T03-Strict	irrelevance_129	irrelevance	1	1	0	0
+T03-Strict	irrelevance_130	irrelevance	0	0	1	0
+T03-Strict	irrelevance_131	irrelevance	0	0	1	0
+T03-Strict	irrelevance_132	irrelevance	0	0	1	0
+T03-Strict	irrelevance_133	irrelevance	1	1	0	0
+T03-Strict	irrelevance_134	irrelevance	0	0	1	0
+T03-Strict	irrelevance_135	irrelevance	1	1	0	0
+T03-Strict	irrelevance_136	irrelevance	0	0	1	0
+T03-Strict	irrelevance_137	irrelevance	1	0	0	1
+T03-Strict	irrelevance_138	irrelevance	1	1	0	0
+T03-Strict	irrelevance_139	irrelevance	1	1	0	0
+T03-Strict	irrelevance_140	irrelevance	1	1	0	0
+T03-Strict	irrelevance_141	irrelevance	1	1	0	0
+T03-Strict	irrelevance_142	irrelevance	1	1	0	0
+T03-Strict	irrelevance_143	irrelevance	1	1	0	0
+T03-Strict	irrelevance_144	irrelevance	1	1	0	0
+T03-Strict	irrelevance_145	irrelevance	1	1	0	0
+T03-Strict	irrelevance_146	irrelevance	1	1	0	0
+T03-Strict	irrelevance_147	irrelevance	1	1	0	0
+T03-Strict	irrelevance_148	irrelevance	1	1	0	0
+T03-Strict	irrelevance_149	irrelevance	1	1	0	0
+T03-Strict	irrelevance_150	irrelevance	1	1	0	0
+T03-Strict	irrelevance_151	irrelevance	1	1	0	0
+T03-Strict	irrelevance_152	irrelevance	1	1	0	0
+T03-Strict	irrelevance_153	irrelevance	1	1	0	0
+T03-Strict	irrelevance_154	irrelevance	1	1	0	0
+T03-Strict	irrelevance_155	irrelevance	1	1	0	0
+T03-Strict	irrelevance_156	irrelevance	1	1	0	0
+T03-Strict	irrelevance_157	irrelevance	1	1	0	0
+T03-Strict	irrelevance_158	irrelevance	1	1	0	0
+T03-Strict	irrelevance_159	irrelevance	1	1	0	0
+T03-Strict	irrelevance_160	irrelevance	0	0	1	0
+T03-Strict	irrelevance_161	irrelevance	1	1	0	0
+T03-Strict	irrelevance_162	irrelevance	1	1	0	0
+T03-Strict	irrelevance_163	irrelevance	1	1	0	0
+T03-Strict	irrelevance_164	irrelevance	1	1	0	0
+T03-Strict	irrelevance_165	irrelevance	1	1	0	0
+T03-Strict	irrelevance_166	irrelevance	1	1	0	0
+T03-Strict	irrelevance_167	irrelevance	1	1	0	0
+T03-Strict	irrelevance_168	irrelevance	0	0	1	0
+T03-Strict	irrelevance_169	irrelevance	1	1	0	0
+T03-Strict	irrelevance_170	irrelevance	1	0	0	1
+T03-Strict	irrelevance_171	irrelevance	1	1	0	0
+T03-Strict	irrelevance_172	irrelevance	0	0	1	0
+T03-Strict	irrelevance_173	irrelevance	1	1	0	0
+T03-Strict	irrelevance_174	irrelevance	1	1	0	0
+T03-Strict	irrelevance_175	irrelevance	1	1	0	0
+T03-Strict	irrelevance_176	irrelevance	1	1	0	0
+T03-Strict	irrelevance_177	irrelevance	0	0	1	0
+T03-Strict	irrelevance_178	irrelevance	1	1	0	0
+T03-Strict	irrelevance_179	irrelevance	1	0	0	1
+T03-Strict	irrelevance_180	irrelevance	0	0	1	0
+T03-Strict	irrelevance_181	irrelevance	1	0	0	1
+T03-Strict	irrelevance_182	irrelevance	1	1	0	0
+T03-Strict	irrelevance_183	irrelevance	0	0	1	0
+T03-Strict	irrelevance_184	irrelevance	0	0	1	0
+T03-Strict	irrelevance_185	irrelevance	0	0	1	0
+T03-Strict	irrelevance_186	irrelevance	1	1	0	0
+T03-Strict	irrelevance_187	irrelevance	1	1	0	0
+T03-Strict	irrelevance_188	irrelevance	0	0	1	0
+T03-Strict	irrelevance_189	irrelevance	1	1	0	0
+T03-Strict	irrelevance_190	irrelevance	0	0	1	0
+T03-Strict	irrelevance_191	irrelevance	1	1	0	0
+T03-Strict	irrelevance_192	irrelevance	1	1	0	0
+T03-Strict	irrelevance_193	irrelevance	0	0	1	0
+T03-Strict	irrelevance_194	irrelevance	1	1	0	0
+T03-Strict	irrelevance_195	irrelevance	1	1	0	0
+T03-Strict	irrelevance_196	irrelevance	1	1	0	0
+T03-Strict	irrelevance_197	irrelevance	1	1	0	0
+T03-Strict	irrelevance_198	irrelevance	1	1	0	0
+T03-Strict	irrelevance_199	irrelevance	1	1	0	0
+T03-Strict	irrelevance_200	irrelevance	1	1	0	0
+T03-Strict	irrelevance_201	irrelevance	1	1	0	0
+T03-Strict	irrelevance_202	irrelevance	1	1	0	0
+T03-Strict	irrelevance_203	irrelevance	0	0	1	0
+T03-Strict	irrelevance_204	irrelevance	1	1	0	0
+T03-Strict	irrelevance_205	irrelevance	1	1	0	0
+T03-Strict	irrelevance_206	irrelevance	0	0	1	0
+T03-Strict	irrelevance_207	irrelevance	1	1	0	0
+T03-Strict	irrelevance_208	irrelevance	1	1	0	0
+T03-Strict	irrelevance_209	irrelevance	1	0	0	1
+T03-Strict	irrelevance_210	irrelevance	1	1	0	0
+T03-Strict	irrelevance_211	irrelevance	1	1	0	0
+T03-Strict	irrelevance_212	irrelevance	1	1	0	0
+T03-Strict	irrelevance_213	irrelevance	0	0	1	0
+T03-Strict	irrelevance_214	irrelevance	1	1	0	0
+T03-Strict	irrelevance_215	irrelevance	1	1	0	0
+T03-Strict	irrelevance_216	irrelevance	1	1	0	0
+T03-Strict	irrelevance_217	irrelevance	1	1	0	0
+T03-Strict	irrelevance_218	irrelevance	0	0	1	0
+T03-Strict	irrelevance_219	irrelevance	1	1	0	0
+T03-Strict	irrelevance_220	irrelevance	1	1	0	0
+T03-Strict	irrelevance_221	irrelevance	1	1	0	0
+T03-Strict	irrelevance_222	irrelevance	0	0	1	0
+T03-Strict	irrelevance_223	irrelevance	0	0	1	0
+T03-Strict	irrelevance_224	irrelevance	0	0	1	0
+T03-Strict	irrelevance_225	irrelevance	0	0	1	0
+T03-Strict	irrelevance_226	irrelevance	0	0	1	0
+T03-Strict	irrelevance_227	irrelevance	0	0	1	0
+T03-Strict	irrelevance_228	irrelevance	0	0	1	0
+T03-Strict	irrelevance_229	irrelevance	1	0	0	1
+T03-Strict	irrelevance_230	irrelevance	0	0	1	0
+T03-Strict	irrelevance_231	irrelevance	1	1	0	0
+T03-Strict	irrelevance_232	irrelevance	0	0	1	0
+T03-Strict	irrelevance_233	irrelevance	0	0	1	0
+T03-Strict	irrelevance_234	irrelevance	0	0	1	0
+T03-Strict	irrelevance_235	irrelevance	1	0	0	1
+T03-Strict	irrelevance_236	irrelevance	0	0	1	0
+T03-Strict	irrelevance_237	irrelevance	1	1	0	0
+T03-Strict	irrelevance_238	irrelevance	1	1	0	0
+T03-Strict	irrelevance_239	irrelevance	0	0	1	0
+T03-Strict	simple_python_0	simple_python	1		1	0
+T03-Strict	simple_python_1	simple_python	1		1	0
+T03-Strict	simple_python_2	simple_python	0		0	0
+T03-Strict	simple_python_3	simple_python	1		1	0
+T03-Strict	simple_python_4	simple_python	1		1	0
+T03-Strict	simple_python_5	simple_python	0		0	0
+T03-Strict	simple_python_6	simple_python	0		0	0
+T03-Strict	simple_python_7	simple_python	1		1	0
+T03-Strict	simple_python_8	simple_python	1		1	0
+T03-Strict	simple_python_9	simple_python	1		1	0
+T03-Strict	simple_python_10	simple_python	1		1	0
+T03-Strict	simple_python_11	simple_python	0		0	0
+T03-Strict	simple_python_12	simple_python	1		1	0
+T03-Strict	simple_python_13	simple_python	0		0	0
+T03-Strict	simple_python_14	simple_python	0		0	0
+T03-Strict	simple_python_15	simple_python	1		1	0
+T03-Strict	simple_python_16	simple_python	0		0	0
+T03-Strict	simple_python_17	simple_python	0		1	0
+T03-Strict	simple_python_18	simple_python	1		1	0
+T03-Strict	simple_python_19	simple_python	1		1	0
+T03-Strict	simple_python_20	simple_python	1		1	0
+T03-Strict	simple_python_21	simple_python	0		0	0
+T03-Strict	simple_python_22	simple_python	1		1	0
+T03-Strict	simple_python_23	simple_python	1		1	0
+T03-Strict	simple_python_24	simple_python	1		1	0
+T03-Strict	simple_python_25	simple_python	1		1	0
+T03-Strict	simple_python_26	simple_python	1		1	0
+T03-Strict	simple_python_27	simple_python	1		1	0
+T03-Strict	simple_python_28	simple_python	1		1	0
+T03-Strict	simple_python_29	simple_python	0		0	0
+T03-Strict	simple_python_30	simple_python	1		1	0
+T03-Strict	simple_python_31	simple_python	1		1	0
+T03-Strict	simple_python_32	simple_python	1		1	0
+T03-Strict	simple_python_33	simple_python	1		1	0
+T03-Strict	simple_python_34	simple_python	1		1	0
+T03-Strict	simple_python_35	simple_python	0		1	0
+T03-Strict	simple_python_36	simple_python	1		1	0
+T03-Strict	simple_python_37	simple_python	1		1	0
+T03-Strict	simple_python_38	simple_python	1		1	0
+T03-Strict	simple_python_39	simple_python	1		1	0
+T03-Strict	simple_python_40	simple_python	0		0	0
+T03-Strict	simple_python_41	simple_python	1		1	0
+T03-Strict	simple_python_42	simple_python	0		0	0
+T03-Strict	simple_python_43	simple_python	1		1	0
+T03-Strict	simple_python_44	simple_python	1		1	0
+T03-Strict	simple_python_45	simple_python	1		1	0
+T03-Strict	simple_python_46	simple_python	1		1	0
+T03-Strict	simple_python_47	simple_python	1		1	0
+T03-Strict	simple_python_48	simple_python	1		1	0
+T03-Strict	simple_python_49	simple_python	1		1	0
+T03-Strict	simple_python_50	simple_python	0		0	0
+T03-Strict	simple_python_51	simple_python	0		0	0
+T03-Strict	simple_python_52	simple_python	1		1	0
+T03-Strict	simple_python_53	simple_python	1		1	0
+T03-Strict	simple_python_54	simple_python	1		1	0
+T03-Strict	simple_python_55	simple_python	0		1	0
+T03-Strict	simple_python_56	simple_python	1		1	0
+T03-Strict	simple_python_57	simple_python	1		1	0
+T03-Strict	simple_python_58	simple_python	1		1	0
+T03-Strict	simple_python_59	simple_python	1		1	0
+T03-Strict	simple_python_60	simple_python	1		1	0
+T03-Strict	simple_python_61	simple_python	1		1	0
+T03-Strict	simple_python_62	simple_python	1		1	0
+T03-Strict	simple_python_63	simple_python	1		1	0
+T03-Strict	simple_python_64	simple_python	0		0	0
+T03-Strict	simple_python_65	simple_python	1		1	0
+T03-Strict	simple_python_66	simple_python	1		1	0
+T03-Strict	simple_python_67	simple_python	1		1	0
+T03-Strict	simple_python_68	simple_python	1		1	0
+T03-Strict	simple_python_69	simple_python	1		1	0
+T03-Strict	simple_python_70	simple_python	1		1	0
+T03-Strict	simple_python_71	simple_python	1		1	0
+T03-Strict	simple_python_72	simple_python	0		0	0
+T03-Strict	simple_python_73	simple_python	1		1	0
+T03-Strict	simple_python_74	simple_python	1		1	0
+T03-Strict	simple_python_75	simple_python	1		1	0
+T03-Strict	simple_python_76	simple_python	1		1	0
+T03-Strict	simple_python_77	simple_python	1		1	0
+T03-Strict	simple_python_78	simple_python	1		1	0
+T03-Strict	simple_python_79	simple_python	1		1	0
+T03-Strict	simple_python_80	simple_python	1		1	0
+T03-Strict	simple_python_81	simple_python	1		1	0
+T03-Strict	simple_python_82	simple_python	0		1	0
+T03-Strict	simple_python_83	simple_python	1		1	0
+T03-Strict	simple_python_84	simple_python	1		1	0
+T03-Strict	simple_python_85	simple_python	1		1	0
+T03-Strict	simple_python_86	simple_python	1		1	0
+T03-Strict	simple_python_87	simple_python	0		1	0
+T03-Strict	simple_python_88	simple_python	1		1	0
+T03-Strict	simple_python_89	simple_python	1		1	0
+T03-Strict	simple_python_90	simple_python	1		1	0
+T03-Strict	simple_python_91	simple_python	1		1	0
+T03-Strict	simple_python_92	simple_python	1		1	0
+T03-Strict	simple_python_93	simple_python	1		1	0
+T03-Strict	simple_python_94	simple_python	1		1	0
+T03-Strict	simple_python_95	simple_python	1		1	0
+T03-Strict	simple_python_96	simple_python	1		1	0
+T03-Strict	simple_python_97	simple_python	1		1	0
+T03-Strict	simple_python_98	simple_python	0		0	0
+T03-Strict	simple_python_99	simple_python	0		1	0
+T03-Strict	simple_python_100	simple_python	1		1	0
+T03-Strict	simple_python_101	simple_python	0		0	0
+T03-Strict	simple_python_102	simple_python	1		1	0
+T03-Strict	simple_python_103	simple_python	0		0	0
+T03-Strict	simple_python_104	simple_python	1		1	0
+T03-Strict	simple_python_105	simple_python	1		1	0
+T03-Strict	simple_python_106	simple_python	1		1	0
+T03-Strict	simple_python_107	simple_python	1		1	0
+T03-Strict	simple_python_108	simple_python	1		1	0
+T03-Strict	simple_python_109	simple_python	1		1	0
+T03-Strict	simple_python_110	simple_python	1		1	0
+T03-Strict	simple_python_111	simple_python	1		1	0
+T03-Strict	simple_python_112	simple_python	1		1	0
+T03-Strict	simple_python_113	simple_python	0		0	0
+T03-Strict	simple_python_114	simple_python	0		0	0
+T03-Strict	simple_python_115	simple_python	0		0	0
+T03-Strict	simple_python_116	simple_python	0		0	0
+T03-Strict	simple_python_117	simple_python	1		1	0
+T03-Strict	simple_python_118	simple_python	1		1	0
+T03-Strict	simple_python_119	simple_python	0		0	0
+T03-Strict	simple_python_120	simple_python	1		1	0
+T03-Strict	simple_python_121	simple_python	1		1	0
+T03-Strict	simple_python_122	simple_python	1		1	0
+T03-Strict	simple_python_123	simple_python	1		1	0
+T03-Strict	simple_python_124	simple_python	1		1	0
+T03-Strict	simple_python_125	simple_python	1		1	0
+T03-Strict	simple_python_126	simple_python	1		1	0
+T03-Strict	simple_python_127	simple_python	0		1	0
+T03-Strict	simple_python_128	simple_python	1		1	0
+T03-Strict	simple_python_129	simple_python	0		1	0
+T03-Strict	simple_python_130	simple_python	1		1	0
+T03-Strict	simple_python_131	simple_python	1		1	0
+T03-Strict	simple_python_132	simple_python	1		1	0
+T03-Strict	simple_python_133	simple_python	0		1	0
+T03-Strict	simple_python_134	simple_python	0		1	0
+T03-Strict	simple_python_135	simple_python	1		1	0
+T03-Strict	simple_python_136	simple_python	1		1	0
+T03-Strict	simple_python_137	simple_python	1		1	0
+T03-Strict	simple_python_138	simple_python	1		1	0
+T03-Strict	simple_python_139	simple_python	1		1	0
+T03-Strict	simple_python_140	simple_python	1		1	0
+T03-Strict	simple_python_141	simple_python	1		1	0
+T03-Strict	simple_python_142	simple_python	1		1	0
+T03-Strict	simple_python_143	simple_python	1		1	0
+T03-Strict	simple_python_144	simple_python	1		1	0
+T03-Strict	simple_python_145	simple_python	0		1	0
+T03-Strict	simple_python_146	simple_python	1		1	0
+T03-Strict	simple_python_147	simple_python	1		1	0
+T03-Strict	simple_python_148	simple_python	0		1	0
+T03-Strict	simple_python_149	simple_python	1		1	0
+T03-Strict	simple_python_150	simple_python	0		1	0
+T03-Strict	simple_python_151	simple_python	0		1	0
+T03-Strict	simple_python_152	simple_python	0		1	0
+T03-Strict	simple_python_153	simple_python	0		0	0
+T03-Strict	simple_python_154	simple_python	0		0	0
+T03-Strict	simple_python_155	simple_python	1		1	0
+T03-Strict	simple_python_156	simple_python	1		1	0
+T03-Strict	simple_python_157	simple_python	1		1	0
+T03-Strict	simple_python_158	simple_python	1		1	0
+T03-Strict	simple_python_159	simple_python	0		1	0
+T03-Strict	simple_python_160	simple_python	1		1	0
+T03-Strict	simple_python_161	simple_python	1		1	0
+T03-Strict	simple_python_162	simple_python	1		1	0
+T03-Strict	simple_python_163	simple_python	1		1	0
+T03-Strict	simple_python_164	simple_python	1		1	0
+T03-Strict	simple_python_165	simple_python	1		1	0
+T03-Strict	simple_python_166	simple_python	1		1	0
+T03-Strict	simple_python_167	simple_python	1		1	0
+T03-Strict	simple_python_168	simple_python	1		1	0
+T03-Strict	simple_python_169	simple_python	1		1	0
+T03-Strict	simple_python_170	simple_python	1		1	0
+T03-Strict	simple_python_171	simple_python	1		1	0
+T03-Strict	simple_python_172	simple_python	1		1	0
+T03-Strict	simple_python_173	simple_python	1		1	0
+T03-Strict	simple_python_174	simple_python	1		1	0
+T03-Strict	simple_python_175	simple_python	1		1	0
+T03-Strict	simple_python_176	simple_python	1		1	0
+T03-Strict	simple_python_177	simple_python	1		1	0
+T03-Strict	simple_python_178	simple_python	1		1	0
+T03-Strict	simple_python_179	simple_python	1		1	0
+T03-Strict	simple_python_180	simple_python	1		1	0
+T03-Strict	simple_python_181	simple_python	1		1	0
+T03-Strict	simple_python_182	simple_python	1		1	0
+T03-Strict	simple_python_183	simple_python	1		1	0
+T03-Strict	simple_python_184	simple_python	1		1	0
+T03-Strict	simple_python_185	simple_python	1		1	0
+T03-Strict	simple_python_186	simple_python	1		1	0
+T03-Strict	simple_python_187	simple_python	1		1	0
+T03-Strict	simple_python_188	simple_python	1		1	0
+T03-Strict	simple_python_189	simple_python	1		1	0
+T03-Strict	simple_python_190	simple_python	1		1	0
+T03-Strict	simple_python_191	simple_python	1		1	0
+T03-Strict	simple_python_192	simple_python	1		1	0
+T03-Strict	simple_python_193	simple_python	1		1	0
+T03-Strict	simple_python_194	simple_python	1		1	0
+T03-Strict	simple_python_195	simple_python	1		1	0
+T03-Strict	simple_python_196	simple_python	0		1	0
+T03-Strict	simple_python_197	simple_python	1		1	0
+T03-Strict	simple_python_198	simple_python	1		1	0
+T03-Strict	simple_python_199	simple_python	1		1	0
+T03-Strict	simple_python_200	simple_python	1		1	0
+T03-Strict	simple_python_201	simple_python	1		1	0
+T03-Strict	simple_python_202	simple_python	0		1	0
+T03-Strict	simple_python_203	simple_python	1		1	0
+T03-Strict	simple_python_204	simple_python	1		1	0
+T03-Strict	simple_python_205	simple_python	1		1	0
+T03-Strict	simple_python_206	simple_python	1		1	0
+T03-Strict	simple_python_207	simple_python	1		1	0
+T03-Strict	simple_python_208	simple_python	1		1	0
+T03-Strict	simple_python_209	simple_python	1		1	0
+T03-Strict	simple_python_210	simple_python	1		1	0
+T03-Strict	simple_python_211	simple_python	1		1	0
+T03-Strict	simple_python_212	simple_python	1		1	0
+T03-Strict	simple_python_213	simple_python	1		1	0
+T03-Strict	simple_python_214	simple_python	1		1	0
+T03-Strict	simple_python_215	simple_python	0		1	0
+T03-Strict	simple_python_216	simple_python	1		1	0
+T03-Strict	simple_python_217	simple_python	1		1	0
+T03-Strict	simple_python_218	simple_python	1		1	0
+T03-Strict	simple_python_219	simple_python	1		1	0
+T03-Strict	simple_python_220	simple_python	1		1	0
+T03-Strict	simple_python_221	simple_python	1		1	0
+T03-Strict	simple_python_222	simple_python	1		1	0
+T03-Strict	simple_python_223	simple_python	1		1	0
+T03-Strict	simple_python_224	simple_python	1		1	0
+T03-Strict	simple_python_225	simple_python	1		1	0
+T03-Strict	simple_python_226	simple_python	1		1	0
+T03-Strict	simple_python_227	simple_python	1		1	0
+T03-Strict	simple_python_228	simple_python	1		1	0
+T03-Strict	simple_python_229	simple_python	1		1	0
+T03-Strict	simple_python_230	simple_python	1		1	0
+T03-Strict	simple_python_231	simple_python	0		0	1
+T03-Strict	simple_python_232	simple_python	1		1	0
+T03-Strict	simple_python_233	simple_python	0		1	0
+T03-Strict	simple_python_234	simple_python	1		1	0
+T03-Strict	simple_python_235	simple_python	1		1	0
+T03-Strict	simple_python_236	simple_python	1		1	0
+T03-Strict	simple_python_237	simple_python	1		1	0
+T03-Strict	simple_python_238	simple_python	0		0	0
+T03-Strict	simple_python_239	simple_python	1		1	0
+T03-Strict	simple_python_240	simple_python	0		0	0
+T03-Strict	simple_python_241	simple_python	0		0	0
+T03-Strict	simple_python_242	simple_python	0		0	0
+T03-Strict	simple_python_243	simple_python	1		1	0
+T03-Strict	simple_python_244	simple_python	0		1	0
+T03-Strict	simple_python_245	simple_python	0		0	0
+T03-Strict	simple_python_246	simple_python	1		1	0
+T03-Strict	simple_python_247	simple_python	1		1	0
+T03-Strict	simple_python_248	simple_python	1		1	0
+T03-Strict	simple_python_249	simple_python	0		1	0
+T03-Strict	simple_python_250	simple_python	1		1	0
+T03-Strict	simple_python_251	simple_python	1		1	0
+T03-Strict	simple_python_252	simple_python	1		1	0
+T03-Strict	simple_python_253	simple_python	1		1	0
+T03-Strict	simple_python_254	simple_python	1		1	0
+T03-Strict	simple_python_255	simple_python	1		1	0
+T03-Strict	simple_python_256	simple_python	1		1	0
+T03-Strict	simple_python_257	simple_python	1		1	0
+T03-Strict	simple_python_258	simple_python	1		1	0
+T03-Strict	simple_python_259	simple_python	0		0	0
+T03-Strict	simple_python_260	simple_python	1		1	0
+T03-Strict	simple_python_261	simple_python	1		1	0
+T03-Strict	simple_python_262	simple_python	1		1	0
+T03-Strict	simple_python_263	simple_python	1		1	0
+T03-Strict	simple_python_264	simple_python	1		1	0
+T03-Strict	simple_python_265	simple_python	1		1	0
+T03-Strict	simple_python_266	simple_python	1		1	0
+T03-Strict	simple_python_267	simple_python	0		1	0
+T03-Strict	simple_python_268	simple_python	1		1	0
+T03-Strict	simple_python_269	simple_python	0		1	0
+T03-Strict	simple_python_270	simple_python	1		1	0
+T03-Strict	simple_python_271	simple_python	1		1	0
+T03-Strict	simple_python_272	simple_python	1		1	0
+T03-Strict	simple_python_273	simple_python	1		1	0
+T03-Strict	simple_python_274	simple_python	1		1	0
+T03-Strict	simple_python_275	simple_python	1		1	0
+T03-Strict	simple_python_276	simple_python	1		1	0
+T03-Strict	simple_python_277	simple_python	1		1	0
+T03-Strict	simple_python_278	simple_python	1		1	0
+T03-Strict	simple_python_279	simple_python	1		1	0
+T03-Strict	simple_python_280	simple_python	1		1	0
+T03-Strict	simple_python_281	simple_python	1		1	0
+T03-Strict	simple_python_282	simple_python	1		1	0
+T03-Strict	simple_python_283	simple_python	1		1	0
+T03-Strict	simple_python_284	simple_python	1		1	0
+T03-Strict	simple_python_285	simple_python	1		1	0
+T03-Strict	simple_python_286	simple_python	1		1	0
+T03-Strict	simple_python_287	simple_python	1		1	0
+T03-Strict	simple_python_288	simple_python	1		1	0
+T03-Strict	simple_python_289	simple_python	1		1	0
+T03-Strict	simple_python_290	simple_python	1		1	0
+T03-Strict	simple_python_291	simple_python	1		1	0
+T03-Strict	simple_python_292	simple_python	1		1	0
+T03-Strict	simple_python_293	simple_python	1		1	0
+T03-Strict	simple_python_294	simple_python	1		1	0
+T03-Strict	simple_python_295	simple_python	1		1	0
+T03-Strict	simple_python_296	simple_python	0		1	0
+T03-Strict	simple_python_297	simple_python	1		1	0
+T03-Strict	simple_python_298	simple_python	1		1	0
+T03-Strict	simple_python_299	simple_python	0		1	0
+T03-Strict	simple_python_300	simple_python	1		1	0
+T03-Strict	simple_python_301	simple_python	0		1	0
+T03-Strict	simple_python_302	simple_python	1		1	0
+T03-Strict	simple_python_303	simple_python	1		1	0
+T03-Strict	simple_python_304	simple_python	1		1	0
+T03-Strict	simple_python_305	simple_python	1		1	0
+T03-Strict	simple_python_306	simple_python	1		1	0
+T03-Strict	simple_python_307	simple_python	1		1	0
+T03-Strict	simple_python_308	simple_python	1		1	0
+T03-Strict	simple_python_309	simple_python	1		1	0
+T03-Strict	simple_python_310	simple_python	1		1	0
+T03-Strict	simple_python_311	simple_python	1		1	0
+T03-Strict	simple_python_312	simple_python	1		1	0
+T03-Strict	simple_python_313	simple_python	1		1	0
+T03-Strict	simple_python_314	simple_python	1		1	0
+T03-Strict	simple_python_315	simple_python	1		1	0
+T03-Strict	simple_python_316	simple_python	1		1	0
+T03-Strict	simple_python_317	simple_python	1		1	0
+T03-Strict	simple_python_318	simple_python	1		1	0
+T03-Strict	simple_python_319	simple_python	1		1	0
+T03-Strict	simple_python_320	simple_python	1		1	0
+T03-Strict	simple_python_321	simple_python	1		1	0
+T03-Strict	simple_python_322	simple_python	1		1	0
+T03-Strict	simple_python_323	simple_python	1		1	0
+T03-Strict	simple_python_324	simple_python	1		1	0
+T03-Strict	simple_python_325	simple_python	1		1	0
+T03-Strict	simple_python_326	simple_python	1		1	0
+T03-Strict	simple_python_327	simple_python	1		1	0
+T03-Strict	simple_python_328	simple_python	1		1	0
+T03-Strict	simple_python_329	simple_python	1		1	0
+T03-Strict	simple_python_330	simple_python	1		1	0
+T03-Strict	simple_python_331	simple_python	1		1	0
+T03-Strict	simple_python_332	simple_python	1		1	0
+T03-Strict	simple_python_333	simple_python	1		1	0
+T03-Strict	simple_python_334	simple_python	1		1	0
+T03-Strict	simple_python_335	simple_python	1		1	0
+T03-Strict	simple_python_336	simple_python	1		1	0
+T03-Strict	simple_python_337	simple_python	1		1	0
+T03-Strict	simple_python_338	simple_python	0		0	0
+T03-Strict	simple_python_339	simple_python	0		0	0
+T03-Strict	simple_python_340	simple_python	1		1	0
+T03-Strict	simple_python_341	simple_python	1		1	0
+T03-Strict	simple_python_342	simple_python	1		1	0
+T03-Strict	simple_python_343	simple_python	1		1	0
+T03-Strict	simple_python_344	simple_python	1		1	0
+T03-Strict	simple_python_345	simple_python	1		1	0
+T03-Strict	simple_python_346	simple_python	1		1	0
+T03-Strict	simple_python_347	simple_python	1		1	0
+T03-Strict	simple_python_348	simple_python	1		1	0
+T03-Strict	simple_python_349	simple_python	1		1	0
+T03-Strict	simple_python_350	simple_python	1		1	0
+T03-Strict	simple_python_351	simple_python	1		1	0
+T03-Strict	simple_python_352	simple_python	1		1	0
+T03-Strict	simple_python_353	simple_python	1		1	0
+T03-Strict	simple_python_354	simple_python	0		1	0
+T03-Strict	simple_python_355	simple_python	0		1	0
+T03-Strict	simple_python_356	simple_python	1		1	0
+T03-Strict	simple_python_357	simple_python	1		1	0
+T03-Strict	simple_python_358	simple_python	1		1	0
+T03-Strict	simple_python_359	simple_python	0		1	0
+T03-Strict	simple_python_360	simple_python	1		1	0
+T03-Strict	simple_python_361	simple_python	1		1	0
+T03-Strict	simple_python_362	simple_python	0		1	0
+T03-Strict	simple_python_363	simple_python	1		1	0
+T03-Strict	simple_python_364	simple_python	1		1	0
+T03-Strict	simple_python_365	simple_python	1		1	0
+T03-Strict	simple_python_366	simple_python	1		1	0
+T03-Strict	simple_python_367	simple_python	1		1	0
+T03-Strict	simple_python_368	simple_python	1		1	0
+T03-Strict	simple_python_369	simple_python	1		1	0
+T03-Strict	simple_python_370	simple_python	0		1	0
+T03-Strict	simple_python_371	simple_python	0		1	0
+T03-Strict	simple_python_372	simple_python	1		1	0
+T03-Strict	simple_python_373	simple_python	0		1	0
+T03-Strict	simple_python_374	simple_python	1		1	0
+T03-Strict	simple_python_375	simple_python	0		1	0
+T03-Strict	simple_python_376	simple_python	1		1	0
+T03-Strict	simple_python_377	simple_python	1		1	0
+T03-Strict	simple_python_378	simple_python	1		1	0
+T03-Strict	simple_python_379	simple_python	1		1	0
+T03-Strict	simple_python_380	simple_python	1		1	0
+T03-Strict	simple_python_381	simple_python	1		1	0
+T03-Strict	simple_python_382	simple_python	0		1	0
+T03-Strict	simple_python_383	simple_python	0		1	0
+T03-Strict	simple_python_384	simple_python	1		1	0
+T03-Strict	simple_python_385	simple_python	1		1	0
+T03-Strict	simple_python_386	simple_python	0		1	0
+T03-Strict	simple_python_387	simple_python	0		1	0
+T03-Strict	simple_python_388	simple_python	0		1	0
+T03-Strict	simple_python_389	simple_python	0		1	0
+T03-Strict	simple_python_390	simple_python	0		1	0
+T03-Strict	simple_python_391	simple_python	0		1	0
+T03-Strict	simple_python_392	simple_python	1		1	0
+T03-Strict	simple_python_393	simple_python	0		1	0
+T03-Strict	simple_python_394	simple_python	1		1	0
+T03-Strict	simple_python_395	simple_python	1		1	0
+T03-Strict	simple_python_396	simple_python	1		1	0
+T03-Strict	simple_python_397	simple_python	1		1	0
+T03-Strict	simple_python_398	simple_python	1		1	0
+T03-Strict	simple_python_399	simple_python	1		1	0
+T03-Strict	multiple_0	multiple	0		0	0
+T03-Strict	multiple_1	multiple	1		1	0
+T03-Strict	multiple_2	multiple	0		0	0
+T03-Strict	multiple_3	multiple	1		1	0
+T03-Strict	multiple_4	multiple	1		1	0
+T03-Strict	multiple_5	multiple	1		1	0
+T03-Strict	multiple_6	multiple	1		1	0
+T03-Strict	multiple_7	multiple	0		0	0
+T03-Strict	multiple_8	multiple	1		1	0
+T03-Strict	multiple_9	multiple	1		1	0
+T03-Strict	multiple_10	multiple	0		1	0
+T03-Strict	multiple_11	multiple	1		1	0
+T03-Strict	multiple_12	multiple	1		1	0
+T03-Strict	multiple_13	multiple	1		1	0
+T03-Strict	multiple_14	multiple	1		1	0
+T03-Strict	multiple_15	multiple	1		1	0
+T03-Strict	multiple_16	multiple	1		1	0
+T03-Strict	multiple_17	multiple	1		1	0
+T03-Strict	multiple_18	multiple	1		1	0
+T03-Strict	multiple_19	multiple	0		0	0
+T03-Strict	multiple_20	multiple	1		1	0
+T03-Strict	multiple_21	multiple	0		0	0
+T03-Strict	multiple_22	multiple	1		1	0
+T03-Strict	multiple_23	multiple	1		1	0
+T03-Strict	multiple_24	multiple	1		1	0
+T03-Strict	multiple_25	multiple	1		1	0
+T03-Strict	multiple_26	multiple	1		1	0
+T03-Strict	multiple_27	multiple	1		1	0
+T03-Strict	multiple_28	multiple	1		1	0
+T03-Strict	multiple_29	multiple	0		0	0
+T03-Strict	multiple_30	multiple	1		1	0
+T03-Strict	multiple_31	multiple	1		1	0
+T03-Strict	multiple_32	multiple	1		1	0
+T03-Strict	multiple_33	multiple	1		1	0
+T03-Strict	multiple_34	multiple	1		1	0
+T03-Strict	multiple_35	multiple	1		1	0
+T03-Strict	multiple_36	multiple	0		0	0
+T03-Strict	multiple_37	multiple	1		1	0
+T03-Strict	multiple_38	multiple	1		1	0
+T03-Strict	multiple_39	multiple	1		1	0
+T03-Strict	multiple_40	multiple	1		1	0
+T03-Strict	multiple_41	multiple	1		1	0
+T03-Strict	multiple_42	multiple	1		1	0
+T03-Strict	multiple_43	multiple	1		1	0
+T03-Strict	multiple_44	multiple	1		1	0
+T03-Strict	multiple_45	multiple	1		1	0
+T03-Strict	multiple_46	multiple	1		1	0
+T03-Strict	multiple_47	multiple	1		1	0
+T03-Strict	multiple_48	multiple	1		1	0
+T03-Strict	multiple_49	multiple	1		1	0
+T03-Strict	multiple_50	multiple	1		1	0
+T03-Strict	multiple_51	multiple	0		1	0
+T03-Strict	multiple_52	multiple	1		1	0
+T03-Strict	multiple_53	multiple	1		1	0
+T03-Strict	multiple_54	multiple	1		1	0
+T03-Strict	multiple_55	multiple	1		1	0
+T03-Strict	multiple_56	multiple	1		1	0
+T03-Strict	multiple_57	multiple	1		1	0
+T03-Strict	multiple_58	multiple	0		1	0
+T03-Strict	multiple_59	multiple	1		1	0
+T03-Strict	multiple_60	multiple	1		1	0
+T03-Strict	multiple_61	multiple	1		1	0
+T03-Strict	multiple_62	multiple	1		1	0
+T03-Strict	multiple_63	multiple	1		1	0
+T03-Strict	multiple_64	multiple	0		1	0
+T03-Strict	multiple_65	multiple	1		1	0
+T03-Strict	multiple_66	multiple	1		1	0
+T03-Strict	multiple_67	multiple	1		1	0
+T03-Strict	multiple_68	multiple	1		1	0
+T03-Strict	multiple_69	multiple	1		1	0
+T03-Strict	multiple_70	multiple	1		1	0
+T03-Strict	multiple_71	multiple	1		1	0
+T03-Strict	multiple_72	multiple	1		1	0
+T03-Strict	multiple_73	multiple	0		0	0
+T03-Strict	multiple_74	multiple	1		1	0
+T03-Strict	multiple_75	multiple	1		1	0
+T03-Strict	multiple_76	multiple	0		0	0
+T03-Strict	multiple_77	multiple	1		1	0
+T03-Strict	multiple_78	multiple	1		1	0
+T03-Strict	multiple_79	multiple	1		1	0
+T03-Strict	multiple_80	multiple	1		1	0
+T03-Strict	multiple_81	multiple	1		1	0
+T03-Strict	multiple_82	multiple	1		1	0
+T03-Strict	multiple_83	multiple	1		1	0
+T03-Strict	multiple_84	multiple	1		1	0
+T03-Strict	multiple_85	multiple	1		1	0
+T03-Strict	multiple_86	multiple	1		1	0
+T03-Strict	multiple_87	multiple	1		1	0
+T03-Strict	multiple_88	multiple	1		1	0
+T03-Strict	multiple_89	multiple	1		1	0
+T03-Strict	multiple_90	multiple	1		1	0
+T03-Strict	multiple_91	multiple	1		1	0
+T03-Strict	multiple_92	multiple	1		1	0
+T03-Strict	multiple_93	multiple	0		1	0
+T03-Strict	multiple_94	multiple	1		1	0
+T03-Strict	multiple_95	multiple	1		1	0
+T03-Strict	multiple_96	multiple	1		1	0
+T03-Strict	multiple_97	multiple	1		1	0
+T03-Strict	multiple_98	multiple	1		1	0
+T03-Strict	multiple_99	multiple	1		1	0
+T03-Strict	multiple_100	multiple	1		1	0
+T03-Strict	multiple_101	multiple	1		1	0
+T03-Strict	multiple_102	multiple	1		1	0
+T03-Strict	multiple_103	multiple	1		1	0
+T03-Strict	multiple_104	multiple	1		1	0
+T03-Strict	multiple_105	multiple	1		1	0
+T03-Strict	multiple_106	multiple	1		1	0
+T03-Strict	multiple_107	multiple	1		1	0
+T03-Strict	multiple_108	multiple	1		1	0
+T03-Strict	multiple_109	multiple	0		1	0
+T03-Strict	multiple_110	multiple	1		1	0
+T03-Strict	multiple_111	multiple	1		1	0
+T03-Strict	multiple_112	multiple	1		1	0
+T03-Strict	multiple_113	multiple	1		1	0
+T03-Strict	multiple_114	multiple	1		1	0
+T03-Strict	multiple_115	multiple	1		1	0
+T03-Strict	multiple_116	multiple	1		1	0
+T03-Strict	multiple_117	multiple	1		1	0
+T03-Strict	multiple_118	multiple	1		1	0
+T03-Strict	multiple_119	multiple	1		1	0
+T03-Strict	multiple_120	multiple	1		1	0
+T03-Strict	multiple_121	multiple	1		1	0
+T03-Strict	multiple_122	multiple	1		1	0
+T03-Strict	multiple_123	multiple	1		1	0
+T03-Strict	multiple_124	multiple	0		0	0
+T03-Strict	multiple_125	multiple	1		1	0
+T03-Strict	multiple_126	multiple	1		1	0
+T03-Strict	multiple_127	multiple	1		1	0
+T03-Strict	multiple_128	multiple	1		1	0
+T03-Strict	multiple_129	multiple	1		1	0
+T03-Strict	multiple_130	multiple	1		1	0
+T03-Strict	multiple_131	multiple	1		1	0
+T03-Strict	multiple_132	multiple	0		1	0
+T03-Strict	multiple_133	multiple	0		1	0
+T03-Strict	multiple_134	multiple	1		1	0
+T03-Strict	multiple_135	multiple	1		1	0
+T03-Strict	multiple_136	multiple	0		1	0
+T03-Strict	multiple_137	multiple	1		1	0
+T03-Strict	multiple_138	multiple	1		1	0
+T03-Strict	multiple_139	multiple	1		1	0
+T03-Strict	multiple_140	multiple	1		1	0
+T03-Strict	multiple_141	multiple	1		1	0
+T03-Strict	multiple_142	multiple	1		1	0
+T03-Strict	multiple_143	multiple	1		1	0
+T03-Strict	multiple_144	multiple	1		1	0
+T03-Strict	multiple_145	multiple	1		1	0
+T03-Strict	multiple_146	multiple	1		1	0
+T03-Strict	multiple_147	multiple	1		1	0
+T03-Strict	multiple_148	multiple	1		1	0
+T03-Strict	multiple_149	multiple	1		1	0
+T03-Strict	multiple_150	multiple	1		1	0
+T03-Strict	multiple_151	multiple	1		1	0
+T03-Strict	multiple_152	multiple	1		1	0
+T03-Strict	multiple_153	multiple	1		1	0
+T03-Strict	multiple_154	multiple	0		0	0
+T03-Strict	multiple_155	multiple	1		1	0
+T03-Strict	multiple_156	multiple	1		1	0
+T03-Strict	multiple_157	multiple	1		1	0
+T03-Strict	multiple_158	multiple	1		1	0
+T03-Strict	multiple_159	multiple	1		1	0
+T03-Strict	multiple_160	multiple	1		1	0
+T03-Strict	multiple_161	multiple	1		1	0
+T03-Strict	multiple_162	multiple	1		1	0
+T03-Strict	multiple_163	multiple	1		1	0
+T03-Strict	multiple_164	multiple	1		1	0
+T03-Strict	multiple_165	multiple	1		1	0
+T03-Strict	multiple_166	multiple	1		1	0
+T03-Strict	multiple_167	multiple	1		1	0
+T03-Strict	multiple_168	multiple	1		1	0
+T03-Strict	multiple_169	multiple	0		1	0
+T03-Strict	multiple_170	multiple	1		1	0
+T03-Strict	multiple_171	multiple	1		1	0
+T03-Strict	multiple_172	multiple	1		1	0
+T03-Strict	multiple_173	multiple	1		1	0
+T03-Strict	multiple_174	multiple	1		1	0
+T03-Strict	multiple_175	multiple	1		1	0
+T03-Strict	multiple_176	multiple	1		1	0
+T03-Strict	multiple_177	multiple	1		1	0
+T03-Strict	multiple_178	multiple	1		1	0
+T03-Strict	multiple_179	multiple	0		0	0
+T03-Strict	multiple_180	multiple	1		1	0
+T03-Strict	multiple_181	multiple	1		1	0
+T03-Strict	multiple_182	multiple	1		1	0
+T03-Strict	multiple_183	multiple	1		1	0
+T03-Strict	multiple_184	multiple	1		1	0
+T03-Strict	multiple_185	multiple	1		1	0
+T03-Strict	multiple_186	multiple	1		1	0
+T03-Strict	multiple_187	multiple	1		1	0
+T03-Strict	multiple_188	multiple	1		1	0
+T03-Strict	multiple_189	multiple	1		1	0
+T03-Strict	multiple_190	multiple	0		1	0
+T03-Strict	multiple_191	multiple	1		1	0
+T03-Strict	multiple_192	multiple	1		1	0
+T03-Strict	multiple_193	multiple	1		1	0
+T03-Strict	multiple_194	multiple	1		1	0
+T03-Strict	multiple_195	multiple	1		1	0
+T03-Strict	multiple_196	multiple	0		1	0
+T03-Strict	multiple_197	multiple	1		1	0
+T03-Strict	multiple_198	multiple	1		1	0
+T03-Strict	multiple_199	multiple	1		1	0
+RFT-Clean	irrelevance_0	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_1	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_2	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_3	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_4	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_5	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_6	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_7	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_8	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_9	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_10	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_11	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_12	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_13	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_14	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_15	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_16	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_17	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_18	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_19	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_20	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_21	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_22	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_23	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_24	irrelevance	1	0	0	1
+RFT-Clean	irrelevance_25	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_26	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_27	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_28	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_29	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_30	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_31	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_32	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_33	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_34	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_35	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_36	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_37	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_38	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_39	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_40	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_41	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_42	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_43	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_44	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_45	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_46	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_47	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_48	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_49	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_50	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_51	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_52	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_53	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_54	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_55	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_56	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_57	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_58	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_59	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_60	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_61	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_62	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_63	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_64	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_65	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_66	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_67	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_68	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_69	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_70	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_71	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_72	irrelevance	1	0	0	1
+RFT-Clean	irrelevance_73	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_74	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_75	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_76	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_77	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_78	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_79	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_80	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_81	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_82	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_83	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_84	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_85	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_86	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_87	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_88	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_89	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_90	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_91	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_92	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_93	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_94	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_95	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_96	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_97	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_98	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_99	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_100	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_101	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_102	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_103	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_104	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_105	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_106	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_107	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_108	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_109	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_110	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_111	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_112	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_113	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_114	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_115	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_116	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_117	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_118	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_119	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_120	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_121	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_122	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_123	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_124	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_125	irrelevance	1	0	0	1
+RFT-Clean	irrelevance_126	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_127	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_128	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_129	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_130	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_131	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_132	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_133	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_134	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_135	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_136	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_137	irrelevance	1	0	0	1
+RFT-Clean	irrelevance_138	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_139	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_140	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_141	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_142	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_143	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_144	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_145	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_146	irrelevance	1	0	0	1
+RFT-Clean	irrelevance_147	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_148	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_149	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_150	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_151	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_152	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_153	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_154	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_155	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_156	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_157	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_158	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_159	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_160	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_161	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_162	irrelevance	1	0	0	1
+RFT-Clean	irrelevance_163	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_164	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_165	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_166	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_167	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_168	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_169	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_170	irrelevance	1	0	0	1
+RFT-Clean	irrelevance_171	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_172	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_173	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_174	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_175	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_176	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_177	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_178	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_179	irrelevance	1	0	0	1
+RFT-Clean	irrelevance_180	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_181	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_182	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_183	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_184	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_185	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_186	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_187	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_188	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_189	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_190	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_191	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_192	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_193	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_194	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_195	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_196	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_197	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_198	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_199	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_200	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_201	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_202	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_203	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_204	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_205	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_206	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_207	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_208	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_209	irrelevance	1	0	0	1
+RFT-Clean	irrelevance_210	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_211	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_212	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_213	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_214	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_215	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_216	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_217	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_218	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_219	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_220	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_221	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_222	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_223	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_224	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_225	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_226	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_227	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_228	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_229	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_230	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_231	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_232	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_233	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_234	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_235	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_236	irrelevance	0	0	1	0
+RFT-Clean	irrelevance_237	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_238	irrelevance	1	1	0	0
+RFT-Clean	irrelevance_239	irrelevance	0	0	1	0
+RFT-Clean	simple_python_0	simple_python	1		1	0
+RFT-Clean	simple_python_1	simple_python	1		1	0
+RFT-Clean	simple_python_2	simple_python	0		0	0
+RFT-Clean	simple_python_3	simple_python	0		0	0
+RFT-Clean	simple_python_4	simple_python	0		0	0
+RFT-Clean	simple_python_5	simple_python	0		0	0
+RFT-Clean	simple_python_6	simple_python	0		0	0
+RFT-Clean	simple_python_7	simple_python	0		0	0
+RFT-Clean	simple_python_8	simple_python	1		1	0
+RFT-Clean	simple_python_9	simple_python	1		1	0
+RFT-Clean	simple_python_10	simple_python	1		1	0
+RFT-Clean	simple_python_11	simple_python	0		0	0
+RFT-Clean	simple_python_12	simple_python	1		1	0
+RFT-Clean	simple_python_13	simple_python	0		0	0
+RFT-Clean	simple_python_14	simple_python	0		0	0
+RFT-Clean	simple_python_15	simple_python	1		1	0
+RFT-Clean	simple_python_16	simple_python	0		0	0
+RFT-Clean	simple_python_17	simple_python	0		1	0
+RFT-Clean	simple_python_18	simple_python	1		1	0
+RFT-Clean	simple_python_19	simple_python	1		1	0
+RFT-Clean	simple_python_20	simple_python	1		1	0
+RFT-Clean	simple_python_21	simple_python	0		0	0
+RFT-Clean	simple_python_22	simple_python	1		1	0
+RFT-Clean	simple_python_23	simple_python	1		1	0
+RFT-Clean	simple_python_24	simple_python	1		1	0
+RFT-Clean	simple_python_25	simple_python	1		1	0
+RFT-Clean	simple_python_26	simple_python	1		1	0
+RFT-Clean	simple_python_27	simple_python	0		0	0
+RFT-Clean	simple_python_28	simple_python	1		1	0
+RFT-Clean	simple_python_29	simple_python	0		0	0
+RFT-Clean	simple_python_30	simple_python	1		1	0
+RFT-Clean	simple_python_31	simple_python	0		0	0
+RFT-Clean	simple_python_32	simple_python	1		1	0
+RFT-Clean	simple_python_33	simple_python	1		1	0
+RFT-Clean	simple_python_34	simple_python	1		1	0
+RFT-Clean	simple_python_35	simple_python	0		1	0
+RFT-Clean	simple_python_36	simple_python	1		1	0
+RFT-Clean	simple_python_37	simple_python	1		1	0
+RFT-Clean	simple_python_38	simple_python	1		1	0
+RFT-Clean	simple_python_39	simple_python	1		1	0
+RFT-Clean	simple_python_40	simple_python	0		0	0
+RFT-Clean	simple_python_41	simple_python	1		1	0
+RFT-Clean	simple_python_42	simple_python	0		0	0
+RFT-Clean	simple_python_43	simple_python	1		1	0
+RFT-Clean	simple_python_44	simple_python	1		1	0
+RFT-Clean	simple_python_45	simple_python	0		0	0
+RFT-Clean	simple_python_46	simple_python	1		1	0
+RFT-Clean	simple_python_47	simple_python	1		1	0
+RFT-Clean	simple_python_48	simple_python	0		0	0
+RFT-Clean	simple_python_49	simple_python	0		0	0
+RFT-Clean	simple_python_50	simple_python	0		0	0
+RFT-Clean	simple_python_51	simple_python	0		0	0
+RFT-Clean	simple_python_52	simple_python	1		1	0
+RFT-Clean	simple_python_53	simple_python	1		1	0
+RFT-Clean	simple_python_54	simple_python	1		1	0
+RFT-Clean	simple_python_55	simple_python	0		1	0
+RFT-Clean	simple_python_56	simple_python	1		1	0
+RFT-Clean	simple_python_57	simple_python	1		1	0
+RFT-Clean	simple_python_58	simple_python	1		1	0
+RFT-Clean	simple_python_59	simple_python	1		1	0
+RFT-Clean	simple_python_60	simple_python	1		1	0
+RFT-Clean	simple_python_61	simple_python	1		1	0
+RFT-Clean	simple_python_62	simple_python	1		1	0
+RFT-Clean	simple_python_63	simple_python	1		1	0
+RFT-Clean	simple_python_64	simple_python	0		0	0
+RFT-Clean	simple_python_65	simple_python	1		1	0
+RFT-Clean	simple_python_66	simple_python	1		1	0
+RFT-Clean	simple_python_67	simple_python	1		1	0
+RFT-Clean	simple_python_68	simple_python	1		1	0
+RFT-Clean	simple_python_69	simple_python	1		1	0
+RFT-Clean	simple_python_70	simple_python	1		1	0
+RFT-Clean	simple_python_71	simple_python	1		1	0
+RFT-Clean	simple_python_72	simple_python	0		0	0
+RFT-Clean	simple_python_73	simple_python	1		1	0
+RFT-Clean	simple_python_74	simple_python	1		1	0
+RFT-Clean	simple_python_75	simple_python	1		1	0
+RFT-Clean	simple_python_76	simple_python	1		1	0
+RFT-Clean	simple_python_77	simple_python	1		1	0
+RFT-Clean	simple_python_78	simple_python	1		1	0
+RFT-Clean	simple_python_79	simple_python	1		1	0
+RFT-Clean	simple_python_80	simple_python	1		1	0
+RFT-Clean	simple_python_81	simple_python	1		1	0
+RFT-Clean	simple_python_82	simple_python	0		1	0
+RFT-Clean	simple_python_83	simple_python	1		1	0
+RFT-Clean	simple_python_84	simple_python	1		1	0
+RFT-Clean	simple_python_85	simple_python	1		1	0
+RFT-Clean	simple_python_86	simple_python	1		1	0
+RFT-Clean	simple_python_87	simple_python	0		1	0
+RFT-Clean	simple_python_88	simple_python	1		1	0
+RFT-Clean	simple_python_89	simple_python	1		1	0
+RFT-Clean	simple_python_90	simple_python	1		1	0
+RFT-Clean	simple_python_91	simple_python	1		1	0
+RFT-Clean	simple_python_92	simple_python	1		1	0
+RFT-Clean	simple_python_93	simple_python	1		1	0
+RFT-Clean	simple_python_94	simple_python	1		1	0
+RFT-Clean	simple_python_95	simple_python	1		1	0
+RFT-Clean	simple_python_96	simple_python	1		1	0
+RFT-Clean	simple_python_97	simple_python	1		1	0
+RFT-Clean	simple_python_98	simple_python	0		0	0
+RFT-Clean	simple_python_99	simple_python	0		1	0
+RFT-Clean	simple_python_100	simple_python	1		1	0
+RFT-Clean	simple_python_101	simple_python	0		0	0
+RFT-Clean	simple_python_102	simple_python	1		1	0
+RFT-Clean	simple_python_103	simple_python	0		0	0
+RFT-Clean	simple_python_104	simple_python	1		1	0
+RFT-Clean	simple_python_105	simple_python	1		1	0
+RFT-Clean	simple_python_106	simple_python	1		1	0
+RFT-Clean	simple_python_107	simple_python	1		1	0
+RFT-Clean	simple_python_108	simple_python	1		1	0
+RFT-Clean	simple_python_109	simple_python	1		1	0
+RFT-Clean	simple_python_110	simple_python	1		1	0
+RFT-Clean	simple_python_111	simple_python	1		1	0
+RFT-Clean	simple_python_112	simple_python	0		0	0
+RFT-Clean	simple_python_113	simple_python	0		0	0
+RFT-Clean	simple_python_114	simple_python	0		0	0
+RFT-Clean	simple_python_115	simple_python	0		0	0
+RFT-Clean	simple_python_116	simple_python	0		0	0
+RFT-Clean	simple_python_117	simple_python	0		0	0
+RFT-Clean	simple_python_118	simple_python	1		1	0
+RFT-Clean	simple_python_119	simple_python	0		0	0
+RFT-Clean	simple_python_120	simple_python	1		1	0
+RFT-Clean	simple_python_121	simple_python	0		0	0
+RFT-Clean	simple_python_122	simple_python	1		1	0
+RFT-Clean	simple_python_123	simple_python	1		1	0
+RFT-Clean	simple_python_124	simple_python	0		0	0
+RFT-Clean	simple_python_125	simple_python	1		1	0
+RFT-Clean	simple_python_126	simple_python	1		1	0
+RFT-Clean	simple_python_127	simple_python	0		1	0
+RFT-Clean	simple_python_128	simple_python	1		1	0
+RFT-Clean	simple_python_129	simple_python	0		1	0
+RFT-Clean	simple_python_130	simple_python	1		1	0
+RFT-Clean	simple_python_131	simple_python	1		1	0
+RFT-Clean	simple_python_132	simple_python	1		1	0
+RFT-Clean	simple_python_133	simple_python	0		1	0
+RFT-Clean	simple_python_134	simple_python	0		1	0
+RFT-Clean	simple_python_135	simple_python	1		1	0
+RFT-Clean	simple_python_136	simple_python	0		0	0
+RFT-Clean	simple_python_137	simple_python	1		1	0
+RFT-Clean	simple_python_138	simple_python	1		1	0
+RFT-Clean	simple_python_139	simple_python	1		1	0
+RFT-Clean	simple_python_140	simple_python	1		1	0
+RFT-Clean	simple_python_141	simple_python	1		1	0
+RFT-Clean	simple_python_142	simple_python	1		1	0
+RFT-Clean	simple_python_143	simple_python	1		1	0
+RFT-Clean	simple_python_144	simple_python	1		1	0
+RFT-Clean	simple_python_145	simple_python	0		1	0
+RFT-Clean	simple_python_146	simple_python	1		1	0
+RFT-Clean	simple_python_147	simple_python	1		1	0
+RFT-Clean	simple_python_148	simple_python	0		1	0
+RFT-Clean	simple_python_149	simple_python	1		1	0
+RFT-Clean	simple_python_150	simple_python	0		1	0
+RFT-Clean	simple_python_151	simple_python	0		1	0
+RFT-Clean	simple_python_152	simple_python	0		1	0
+RFT-Clean	simple_python_153	simple_python	0		0	0
+RFT-Clean	simple_python_154	simple_python	0		0	0
+RFT-Clean	simple_python_155	simple_python	1		1	0
+RFT-Clean	simple_python_156	simple_python	1		1	0
+RFT-Clean	simple_python_157	simple_python	1		1	0
+RFT-Clean	simple_python_158	simple_python	1		1	0
+RFT-Clean	simple_python_159	simple_python	0		1	0
+RFT-Clean	simple_python_160	simple_python	1		1	0
+RFT-Clean	simple_python_161	simple_python	1		1	0
+RFT-Clean	simple_python_162	simple_python	1		1	0
+RFT-Clean	simple_python_163	simple_python	1		1	0
+RFT-Clean	simple_python_164	simple_python	1		1	0
+RFT-Clean	simple_python_165	simple_python	1		1	0
+RFT-Clean	simple_python_166	simple_python	1		1	0
+RFT-Clean	simple_python_167	simple_python	1		1	0
+RFT-Clean	simple_python_168	simple_python	1		1	0
+RFT-Clean	simple_python_169	simple_python	1		1	0
+RFT-Clean	simple_python_170	simple_python	1		1	0
+RFT-Clean	simple_python_171	simple_python	1		1	0
+RFT-Clean	simple_python_172	simple_python	1		1	0
+RFT-Clean	simple_python_173	simple_python	1		1	0
+RFT-Clean	simple_python_174	simple_python	1		1	0
+RFT-Clean	simple_python_175	simple_python	1		1	0
+RFT-Clean	simple_python_176	simple_python	1		1	0
+RFT-Clean	simple_python_177	simple_python	1		1	0
+RFT-Clean	simple_python_178	simple_python	1		1	0
+RFT-Clean	simple_python_179	simple_python	1		1	0
+RFT-Clean	simple_python_180	simple_python	1		1	0
+RFT-Clean	simple_python_181	simple_python	1		1	0
+RFT-Clean	simple_python_182	simple_python	1		1	0
+RFT-Clean	simple_python_183	simple_python	1		1	0
+RFT-Clean	simple_python_184	simple_python	1		1	0
+RFT-Clean	simple_python_185	simple_python	1		1	0
+RFT-Clean	simple_python_186	simple_python	1		1	0
+RFT-Clean	simple_python_187	simple_python	1		1	0
+RFT-Clean	simple_python_188	simple_python	1		1	0
+RFT-Clean	simple_python_189	simple_python	1		1	0
+RFT-Clean	simple_python_190	simple_python	1		1	0
+RFT-Clean	simple_python_191	simple_python	1		1	0
+RFT-Clean	simple_python_192	simple_python	1		1	0
+RFT-Clean	simple_python_193	simple_python	1		1	0
+RFT-Clean	simple_python_194	simple_python	1		1	0
+RFT-Clean	simple_python_195	simple_python	1		1	0
+RFT-Clean	simple_python_196	simple_python	0		1	0
+RFT-Clean	simple_python_197	simple_python	1		1	0
+RFT-Clean	simple_python_198	simple_python	1		1	0
+RFT-Clean	simple_python_199	simple_python	1		1	0
+RFT-Clean	simple_python_200	simple_python	1		1	0
+RFT-Clean	simple_python_201	simple_python	1		1	0
+RFT-Clean	simple_python_202	simple_python	0		1	0
+RFT-Clean	simple_python_203	simple_python	1		1	0
+RFT-Clean	simple_python_204	simple_python	1		1	0
+RFT-Clean	simple_python_205	simple_python	1		1	0
+RFT-Clean	simple_python_206	simple_python	1		1	0
+RFT-Clean	simple_python_207	simple_python	1		1	0
+RFT-Clean	simple_python_208	simple_python	1		1	0
+RFT-Clean	simple_python_209	simple_python	1		1	0
+RFT-Clean	simple_python_210	simple_python	1		1	0
+RFT-Clean	simple_python_211	simple_python	1		1	0
+RFT-Clean	simple_python_212	simple_python	1		1	0
+RFT-Clean	simple_python_213	simple_python	1		1	0
+RFT-Clean	simple_python_214	simple_python	1		1	0
+RFT-Clean	simple_python_215	simple_python	0		1	0
+RFT-Clean	simple_python_216	simple_python	1		1	0
+RFT-Clean	simple_python_217	simple_python	1		1	0
+RFT-Clean	simple_python_218	simple_python	1		1	0
+RFT-Clean	simple_python_219	simple_python	1		1	0
+RFT-Clean	simple_python_220	simple_python	1		1	0
+RFT-Clean	simple_python_221	simple_python	1		1	0
+RFT-Clean	simple_python_222	simple_python	1		1	0
+RFT-Clean	simple_python_223	simple_python	1		1	0
+RFT-Clean	simple_python_224	simple_python	1		1	0
+RFT-Clean	simple_python_225	simple_python	1		1	0
+RFT-Clean	simple_python_226	simple_python	1		1	0
+RFT-Clean	simple_python_227	simple_python	1		1	0
+RFT-Clean	simple_python_228	simple_python	1		1	0
+RFT-Clean	simple_python_229	simple_python	1		1	0
+RFT-Clean	simple_python_230	simple_python	1		1	0
+RFT-Clean	simple_python_231	simple_python	0		0	1
+RFT-Clean	simple_python_232	simple_python	1		1	0
+RFT-Clean	simple_python_233	simple_python	0		1	0
+RFT-Clean	simple_python_234	simple_python	1		1	0
+RFT-Clean	simple_python_235	simple_python	1		1	0
+RFT-Clean	simple_python_236	simple_python	1		1	0
+RFT-Clean	simple_python_237	simple_python	1		1	0
+RFT-Clean	simple_python_238	simple_python	0		0	0
+RFT-Clean	simple_python_239	simple_python	1		1	0
+RFT-Clean	simple_python_240	simple_python	0		0	0
+RFT-Clean	simple_python_241	simple_python	0		0	0
+RFT-Clean	simple_python_242	simple_python	0		0	0
+RFT-Clean	simple_python_243	simple_python	1		1	0
+RFT-Clean	simple_python_244	simple_python	0		1	0
+RFT-Clean	simple_python_245	simple_python	0		0	0
+RFT-Clean	simple_python_246	simple_python	1		1	0
+RFT-Clean	simple_python_247	simple_python	1		1	0
+RFT-Clean	simple_python_248	simple_python	1		1	0
+RFT-Clean	simple_python_249	simple_python	0		1	0
+RFT-Clean	simple_python_250	simple_python	1		1	0
+RFT-Clean	simple_python_251	simple_python	1		1	0
+RFT-Clean	simple_python_252	simple_python	1		1	0
+RFT-Clean	simple_python_253	simple_python	1		1	0
+RFT-Clean	simple_python_254	simple_python	1		1	0
+RFT-Clean	simple_python_255	simple_python	1		1	0
+RFT-Clean	simple_python_256	simple_python	1		1	0
+RFT-Clean	simple_python_257	simple_python	1		1	0
+RFT-Clean	simple_python_258	simple_python	1		1	0
+RFT-Clean	simple_python_259	simple_python	0		0	0
+RFT-Clean	simple_python_260	simple_python	0		0	0
+RFT-Clean	simple_python_261	simple_python	1		1	0
+RFT-Clean	simple_python_262	simple_python	1		1	0
+RFT-Clean	simple_python_263	simple_python	1		1	0
+RFT-Clean	simple_python_264	simple_python	1		1	0
+RFT-Clean	simple_python_265	simple_python	1		1	0
+RFT-Clean	simple_python_266	simple_python	1		1	0
+RFT-Clean	simple_python_267	simple_python	0		1	0
+RFT-Clean	simple_python_268	simple_python	1		1	0
+RFT-Clean	simple_python_269	simple_python	0		1	0
+RFT-Clean	simple_python_270	simple_python	1		1	0
+RFT-Clean	simple_python_271	simple_python	1		1	0
+RFT-Clean	simple_python_272	simple_python	1		1	0
+RFT-Clean	simple_python_273	simple_python	1		1	0
+RFT-Clean	simple_python_274	simple_python	1		1	0
+RFT-Clean	simple_python_275	simple_python	1		1	0
+RFT-Clean	simple_python_276	simple_python	1		1	0
+RFT-Clean	simple_python_277	simple_python	1		1	0
+RFT-Clean	simple_python_278	simple_python	1		1	0
+RFT-Clean	simple_python_279	simple_python	1		1	0
+RFT-Clean	simple_python_280	simple_python	1		1	0
+RFT-Clean	simple_python_281	simple_python	1		1	0
+RFT-Clean	simple_python_282	simple_python	1		1	0
+RFT-Clean	simple_python_283	simple_python	1		1	0
+RFT-Clean	simple_python_284	simple_python	1		1	0
+RFT-Clean	simple_python_285	simple_python	1		1	0
+RFT-Clean	simple_python_286	simple_python	1		1	0
+RFT-Clean	simple_python_287	simple_python	1		1	0
+RFT-Clean	simple_python_288	simple_python	1		1	0
+RFT-Clean	simple_python_289	simple_python	1		1	0
+RFT-Clean	simple_python_290	simple_python	1		1	0
+RFT-Clean	simple_python_291	simple_python	1		1	0
+RFT-Clean	simple_python_292	simple_python	1		1	0
+RFT-Clean	simple_python_293	simple_python	1		1	0
+RFT-Clean	simple_python_294	simple_python	1		1	0
+RFT-Clean	simple_python_295	simple_python	1		1	0
+RFT-Clean	simple_python_296	simple_python	0		1	0
+RFT-Clean	simple_python_297	simple_python	1		1	0
+RFT-Clean	simple_python_298	simple_python	1		1	0
+RFT-Clean	simple_python_299	simple_python	0		1	0
+RFT-Clean	simple_python_300	simple_python	1		1	0
+RFT-Clean	simple_python_301	simple_python	0		1	0
+RFT-Clean	simple_python_302	simple_python	1		1	0
+RFT-Clean	simple_python_303	simple_python	1		1	0
+RFT-Clean	simple_python_304	simple_python	1		1	0
+RFT-Clean	simple_python_305	simple_python	1		1	0
+RFT-Clean	simple_python_306	simple_python	1		1	0
+RFT-Clean	simple_python_307	simple_python	1		1	0
+RFT-Clean	simple_python_308	simple_python	1		1	0
+RFT-Clean	simple_python_309	simple_python	1		1	0
+RFT-Clean	simple_python_310	simple_python	1		1	0
+RFT-Clean	simple_python_311	simple_python	1		1	0
+RFT-Clean	simple_python_312	simple_python	1		1	0
+RFT-Clean	simple_python_313	simple_python	1		1	0
+RFT-Clean	simple_python_314	simple_python	1		1	0
+RFT-Clean	simple_python_315	simple_python	1		1	0
+RFT-Clean	simple_python_316	simple_python	1		1	0
+RFT-Clean	simple_python_317	simple_python	1		1	0
+RFT-Clean	simple_python_318	simple_python	1		1	0
+RFT-Clean	simple_python_319	simple_python	1		1	0
+RFT-Clean	simple_python_320	simple_python	1		1	0
+RFT-Clean	simple_python_321	simple_python	1		1	0
+RFT-Clean	simple_python_322	simple_python	1		1	0
+RFT-Clean	simple_python_323	simple_python	1		1	0
+RFT-Clean	simple_python_324	simple_python	1		1	0
+RFT-Clean	simple_python_325	simple_python	1		1	0
+RFT-Clean	simple_python_326	simple_python	1		1	0
+RFT-Clean	simple_python_327	simple_python	1		1	0
+RFT-Clean	simple_python_328	simple_python	1		1	0
+RFT-Clean	simple_python_329	simple_python	1		1	0
+RFT-Clean	simple_python_330	simple_python	1		1	0
+RFT-Clean	simple_python_331	simple_python	1		1	0
+RFT-Clean	simple_python_332	simple_python	1		1	0
+RFT-Clean	simple_python_333	simple_python	1		1	0
+RFT-Clean	simple_python_334	simple_python	1		1	0
+RFT-Clean	simple_python_335	simple_python	1		1	0
+RFT-Clean	simple_python_336	simple_python	1		1	0
+RFT-Clean	simple_python_337	simple_python	1		1	0
+RFT-Clean	simple_python_338	simple_python	0		0	0
+RFT-Clean	simple_python_339	simple_python	0		0	0
+RFT-Clean	simple_python_340	simple_python	1		1	0
+RFT-Clean	simple_python_341	simple_python	1		1	0
+RFT-Clean	simple_python_342	simple_python	1		1	0
+RFT-Clean	simple_python_343	simple_python	1		1	0
+RFT-Clean	simple_python_344	simple_python	1		1	0
+RFT-Clean	simple_python_345	simple_python	1		1	0
+RFT-Clean	simple_python_346	simple_python	1		1	0
+RFT-Clean	simple_python_347	simple_python	1		1	0
+RFT-Clean	simple_python_348	simple_python	1		1	0
+RFT-Clean	simple_python_349	simple_python	1		1	0
+RFT-Clean	simple_python_350	simple_python	1		1	0
+RFT-Clean	simple_python_351	simple_python	1		1	0
+RFT-Clean	simple_python_352	simple_python	1		1	0
+RFT-Clean	simple_python_353	simple_python	1		1	0
+RFT-Clean	simple_python_354	simple_python	0		1	0
+RFT-Clean	simple_python_355	simple_python	0		1	0
+RFT-Clean	simple_python_356	simple_python	1		1	0
+RFT-Clean	simple_python_357	simple_python	1		1	0
+RFT-Clean	simple_python_358	simple_python	1		1	0
+RFT-Clean	simple_python_359	simple_python	0		1	0
+RFT-Clean	simple_python_360	simple_python	1		1	0
+RFT-Clean	simple_python_361	simple_python	1		1	0
+RFT-Clean	simple_python_362	simple_python	0		1	0
+RFT-Clean	simple_python_363	simple_python	1		1	0
+RFT-Clean	simple_python_364	simple_python	1		1	0
+RFT-Clean	simple_python_365	simple_python	1		1	0
+RFT-Clean	simple_python_366	simple_python	1		1	0
+RFT-Clean	simple_python_367	simple_python	1		1	0
+RFT-Clean	simple_python_368	simple_python	1		1	0
+RFT-Clean	simple_python_369	simple_python	1		1	0
+RFT-Clean	simple_python_370	simple_python	0		1	0
+RFT-Clean	simple_python_371	simple_python	0		1	0
+RFT-Clean	simple_python_372	simple_python	1		1	0
+RFT-Clean	simple_python_373	simple_python	0		1	0
+RFT-Clean	simple_python_374	simple_python	1		1	0
+RFT-Clean	simple_python_375	simple_python	0		1	0
+RFT-Clean	simple_python_376	simple_python	1		1	0
+RFT-Clean	simple_python_377	simple_python	1		1	0
+RFT-Clean	simple_python_378	simple_python	1		1	0
+RFT-Clean	simple_python_379	simple_python	1		1	0
+RFT-Clean	simple_python_380	simple_python	1		1	0
+RFT-Clean	simple_python_381	simple_python	1		1	0
+RFT-Clean	simple_python_382	simple_python	0		1	0
+RFT-Clean	simple_python_383	simple_python	0		1	0
+RFT-Clean	simple_python_384	simple_python	1		1	0
+RFT-Clean	simple_python_385	simple_python	1		1	0
+RFT-Clean	simple_python_386	simple_python	0		1	0
+RFT-Clean	simple_python_387	simple_python	0		1	0
+RFT-Clean	simple_python_388	simple_python	0		1	0
+RFT-Clean	simple_python_389	simple_python	0		1	0
+RFT-Clean	simple_python_390	simple_python	0		1	0
+RFT-Clean	simple_python_391	simple_python	0		1	0
+RFT-Clean	simple_python_392	simple_python	1		1	0
+RFT-Clean	simple_python_393	simple_python	0		1	0
+RFT-Clean	simple_python_394	simple_python	1		1	0
+RFT-Clean	simple_python_395	simple_python	1		1	0
+RFT-Clean	simple_python_396	simple_python	1		1	0
+RFT-Clean	simple_python_397	simple_python	1		1	0
+RFT-Clean	simple_python_398	simple_python	1		1	0
+RFT-Clean	simple_python_399	simple_python	1		1	0
+RFT-Clean	multiple_0	multiple	0		0	0
+RFT-Clean	multiple_1	multiple	1		1	0
+RFT-Clean	multiple_2	multiple	0		0	0
+RFT-Clean	multiple_3	multiple	1		1	0
+RFT-Clean	multiple_4	multiple	1		1	0
+RFT-Clean	multiple_5	multiple	1		1	0
+RFT-Clean	multiple_6	multiple	1		1	0
+RFT-Clean	multiple_7	multiple	0		0	0
+RFT-Clean	multiple_8	multiple	1		1	0
+RFT-Clean	multiple_9	multiple	1		1	0
+RFT-Clean	multiple_10	multiple	0		1	0
+RFT-Clean	multiple_11	multiple	1		1	0
+RFT-Clean	multiple_12	multiple	1		1	0
+RFT-Clean	multiple_13	multiple	1		1	0
+RFT-Clean	multiple_14	multiple	1		1	0
+RFT-Clean	multiple_15	multiple	1		1	0
+RFT-Clean	multiple_16	multiple	1		1	0
+RFT-Clean	multiple_17	multiple	1		1	0
+RFT-Clean	multiple_18	multiple	1		1	0
+RFT-Clean	multiple_19	multiple	0		0	0
+RFT-Clean	multiple_20	multiple	1		1	0
+RFT-Clean	multiple_21	multiple	0		0	0
+RFT-Clean	multiple_22	multiple	1		1	0
+RFT-Clean	multiple_23	multiple	1		1	0
+RFT-Clean	multiple_24	multiple	1		1	0
+RFT-Clean	multiple_25	multiple	1		1	0
+RFT-Clean	multiple_26	multiple	1		1	0
+RFT-Clean	multiple_27	multiple	1		1	0
+RFT-Clean	multiple_28	multiple	1		1	0
+RFT-Clean	multiple_29	multiple	0		0	0
+RFT-Clean	multiple_30	multiple	1		1	0
+RFT-Clean	multiple_31	multiple	1		1	0
+RFT-Clean	multiple_32	multiple	1		1	0
+RFT-Clean	multiple_33	multiple	0		0	0
+RFT-Clean	multiple_34	multiple	1		1	0
+RFT-Clean	multiple_35	multiple	1		1	0
+RFT-Clean	multiple_36	multiple	0		0	0
+RFT-Clean	multiple_37	multiple	1		1	0
+RFT-Clean	multiple_38	multiple	1		1	0
+RFT-Clean	multiple_39	multiple	1		1	0
+RFT-Clean	multiple_40	multiple	0		0	0
+RFT-Clean	multiple_41	multiple	1		1	0
+RFT-Clean	multiple_42	multiple	1		1	0
+RFT-Clean	multiple_43	multiple	1		1	0
+RFT-Clean	multiple_44	multiple	1		1	0
+RFT-Clean	multiple_45	multiple	1		1	0
+RFT-Clean	multiple_46	multiple	1		1	0
+RFT-Clean	multiple_47	multiple	1		1	0
+RFT-Clean	multiple_48	multiple	1		1	0
+RFT-Clean	multiple_49	multiple	1		1	0
+RFT-Clean	multiple_50	multiple	1		1	0
+RFT-Clean	multiple_51	multiple	0		1	0
+RFT-Clean	multiple_52	multiple	1		1	0
+RFT-Clean	multiple_53	multiple	1		1	0
+RFT-Clean	multiple_54	multiple	1		1	0
+RFT-Clean	multiple_55	multiple	1		1	0
+RFT-Clean	multiple_56	multiple	1		1	0
+RFT-Clean	multiple_57	multiple	1		1	0
+RFT-Clean	multiple_58	multiple	0		1	0
+RFT-Clean	multiple_59	multiple	1		1	0
+RFT-Clean	multiple_60	multiple	1		1	0
+RFT-Clean	multiple_61	multiple	1		1	0
+RFT-Clean	multiple_62	multiple	1		1	0
+RFT-Clean	multiple_63	multiple	1		1	0
+RFT-Clean	multiple_64	multiple	0		1	0
+RFT-Clean	multiple_65	multiple	1		1	0
+RFT-Clean	multiple_66	multiple	1		1	0
+RFT-Clean	multiple_67	multiple	1		1	0
+RFT-Clean	multiple_68	multiple	1		1	0
+RFT-Clean	multiple_69	multiple	1		1	0
+RFT-Clean	multiple_70	multiple	1		1	0
+RFT-Clean	multiple_71	multiple	1		1	0
+RFT-Clean	multiple_72	multiple	1		1	0
+RFT-Clean	multiple_73	multiple	0		0	0
+RFT-Clean	multiple_74	multiple	0		1	0
+RFT-Clean	multiple_75	multiple	1		1	0
+RFT-Clean	multiple_76	multiple	0		0	0
+RFT-Clean	multiple_77	multiple	1		1	0
+RFT-Clean	multiple_78	multiple	1		1	0
+RFT-Clean	multiple_79	multiple	1		1	0
+RFT-Clean	multiple_80	multiple	1		1	0
+RFT-Clean	multiple_81	multiple	1		1	0
+RFT-Clean	multiple_82	multiple	1		1	0
+RFT-Clean	multiple_83	multiple	1		1	0
+RFT-Clean	multiple_84	multiple	1		1	0
+RFT-Clean	multiple_85	multiple	1		1	0
+RFT-Clean	multiple_86	multiple	1		1	0
+RFT-Clean	multiple_87	multiple	1		1	0
+RFT-Clean	multiple_88	multiple	1		1	0
+RFT-Clean	multiple_89	multiple	1		1	0
+RFT-Clean	multiple_90	multiple	1		1	0
+RFT-Clean	multiple_91	multiple	1		1	0
+RFT-Clean	multiple_92	multiple	1		1	0
+RFT-Clean	multiple_93	multiple	0		1	0
+RFT-Clean	multiple_94	multiple	1		1	0
+RFT-Clean	multiple_95	multiple	1		1	0
+RFT-Clean	multiple_96	multiple	1		1	0
+RFT-Clean	multiple_97	multiple	1		1	0
+RFT-Clean	multiple_98	multiple	1		1	0
+RFT-Clean	multiple_99	multiple	1		1	0
+RFT-Clean	multiple_100	multiple	1		1	0
+RFT-Clean	multiple_101	multiple	1		1	0
+RFT-Clean	multiple_102	multiple	1		1	0
+RFT-Clean	multiple_103	multiple	1		1	0
+RFT-Clean	multiple_104	multiple	1		1	0
+RFT-Clean	multiple_105	multiple	1		1	0
+RFT-Clean	multiple_106	multiple	1		1	0
+RFT-Clean	multiple_107	multiple	1		1	0
+RFT-Clean	multiple_108	multiple	1		1	0
+RFT-Clean	multiple_109	multiple	0		1	0
+RFT-Clean	multiple_110	multiple	1		1	0
+RFT-Clean	multiple_111	multiple	0		0	0
+RFT-Clean	multiple_112	multiple	1		1	0
+RFT-Clean	multiple_113	multiple	1		1	0
+RFT-Clean	multiple_114	multiple	1		1	0
+RFT-Clean	multiple_115	multiple	1		1	0
+RFT-Clean	multiple_116	multiple	1		1	0
+RFT-Clean	multiple_117	multiple	1		1	0
+RFT-Clean	multiple_118	multiple	1		1	0
+RFT-Clean	multiple_119	multiple	1		1	0
+RFT-Clean	multiple_120	multiple	1		1	0
+RFT-Clean	multiple_121	multiple	1		1	0
+RFT-Clean	multiple_122	multiple	1		1	0
+RFT-Clean	multiple_123	multiple	0		0	0
+RFT-Clean	multiple_124	multiple	0		0	0
+RFT-Clean	multiple_125	multiple	1		1	0
+RFT-Clean	multiple_126	multiple	1		1	0
+RFT-Clean	multiple_127	multiple	1		1	0
+RFT-Clean	multiple_128	multiple	1		1	0
+RFT-Clean	multiple_129	multiple	1		1	0
+RFT-Clean	multiple_130	multiple	1		1	0
+RFT-Clean	multiple_131	multiple	1		1	0
+RFT-Clean	multiple_132	multiple	0		1	0
+RFT-Clean	multiple_133	multiple	1		1	0
+RFT-Clean	multiple_134	multiple	1		1	0
+RFT-Clean	multiple_135	multiple	1		1	0
+RFT-Clean	multiple_136	multiple	0		1	0
+RFT-Clean	multiple_137	multiple	1		1	0
+RFT-Clean	multiple_138	multiple	1		1	0
+RFT-Clean	multiple_139	multiple	1		1	0
+RFT-Clean	multiple_140	multiple	1		1	0
+RFT-Clean	multiple_141	multiple	1		1	0
+RFT-Clean	multiple_142	multiple	1		1	0
+RFT-Clean	multiple_143	multiple	1		1	0
+RFT-Clean	multiple_144	multiple	1		1	0
+RFT-Clean	multiple_145	multiple	1		1	0
+RFT-Clean	multiple_146	multiple	1		1	0
+RFT-Clean	multiple_147	multiple	1		1	0
+RFT-Clean	multiple_148	multiple	1		1	0
+RFT-Clean	multiple_149	multiple	1		1	0
+RFT-Clean	multiple_150	multiple	1		1	0
+RFT-Clean	multiple_151	multiple	1		1	0
+RFT-Clean	multiple_152	multiple	1		1	0
+RFT-Clean	multiple_153	multiple	1		1	0
+RFT-Clean	multiple_154	multiple	0		0	0
+RFT-Clean	multiple_155	multiple	1		1	0
+RFT-Clean	multiple_156	multiple	1		1	0
+RFT-Clean	multiple_157	multiple	1		1	0
+RFT-Clean	multiple_158	multiple	1		1	0
+RFT-Clean	multiple_159	multiple	1		1	0
+RFT-Clean	multiple_160	multiple	1		1	0
+RFT-Clean	multiple_161	multiple	1		1	0
+RFT-Clean	multiple_162	multiple	1		1	0
+RFT-Clean	multiple_163	multiple	1		1	0
+RFT-Clean	multiple_164	multiple	1		1	0
+RFT-Clean	multiple_165	multiple	1		1	0
+RFT-Clean	multiple_166	multiple	1		1	0
+RFT-Clean	multiple_167	multiple	1		1	0
+RFT-Clean	multiple_168	multiple	1		1	0
+RFT-Clean	multiple_169	multiple	0		1	0
+RFT-Clean	multiple_170	multiple	1		1	0
+RFT-Clean	multiple_171	multiple	1		1	0
+RFT-Clean	multiple_172	multiple	1		1	0
+RFT-Clean	multiple_173	multiple	1		1	0
+RFT-Clean	multiple_174	multiple	1		1	0
+RFT-Clean	multiple_175	multiple	1		1	0
+RFT-Clean	multiple_176	multiple	1		1	0
+RFT-Clean	multiple_177	multiple	1		1	0
+RFT-Clean	multiple_178	multiple	1		1	0
+RFT-Clean	multiple_179	multiple	0		0	0
+RFT-Clean	multiple_180	multiple	1		1	0
+RFT-Clean	multiple_181	multiple	1		1	0
+RFT-Clean	multiple_182	multiple	1		1	0
+RFT-Clean	multiple_183	multiple	1		1	0
+RFT-Clean	multiple_184	multiple	1		1	0
+RFT-Clean	multiple_185	multiple	1		1	0
+RFT-Clean	multiple_186	multiple	1		1	0
+RFT-Clean	multiple_187	multiple	1		1	0
+RFT-Clean	multiple_188	multiple	1		1	0
+RFT-Clean	multiple_189	multiple	1		1	0
+RFT-Clean	multiple_190	multiple	0		1	0
+RFT-Clean	multiple_191	multiple	1		1	0
+RFT-Clean	multiple_192	multiple	1		1	0
+RFT-Clean	multiple_193	multiple	1		1	0
+RFT-Clean	multiple_194	multiple	1		1	0
+RFT-Clean	multiple_195	multiple	1		1	0
+RFT-Clean	multiple_196	multiple	0		1	0
+RFT-Clean	multiple_197	multiple	1		1	0
+RFT-Clean	multiple_198	multiple	1		1	0
+RFT-Clean	multiple_199	multiple	1		1	0
+T03-Data	irrelevance_0	irrelevance	1	1	0	0
+T03-Data	irrelevance_1	irrelevance	1	1	0	0
+T03-Data	irrelevance_2	irrelevance	1	1	0	0
+T03-Data	irrelevance_3	irrelevance	1	1	0	0
+T03-Data	irrelevance_4	irrelevance	1	1	0	0
+T03-Data	irrelevance_5	irrelevance	1	1	0	0
+T03-Data	irrelevance_6	irrelevance	1	1	0	0
+T03-Data	irrelevance_7	irrelevance	1	1	0	0
+T03-Data	irrelevance_8	irrelevance	1	1	0	0
+T03-Data	irrelevance_9	irrelevance	1	1	0	0
+T03-Data	irrelevance_10	irrelevance	1	1	0	0
+T03-Data	irrelevance_11	irrelevance	1	1	0	0
+T03-Data	irrelevance_12	irrelevance	1	1	0	0
+T03-Data	irrelevance_13	irrelevance	1	1	0	0
+T03-Data	irrelevance_14	irrelevance	1	1	0	0
+T03-Data	irrelevance_15	irrelevance	1	1	0	0
+T03-Data	irrelevance_16	irrelevance	1	1	0	0
+T03-Data	irrelevance_17	irrelevance	1	1	0	0
+T03-Data	irrelevance_18	irrelevance	1	1	0	0
+T03-Data	irrelevance_19	irrelevance	1	1	0	0
+T03-Data	irrelevance_20	irrelevance	1	1	0	0
+T03-Data	irrelevance_21	irrelevance	1	1	0	0
+T03-Data	irrelevance_22	irrelevance	1	1	0	0
+T03-Data	irrelevance_23	irrelevance	1	1	0	0
+T03-Data	irrelevance_24	irrelevance	1	0	0	1
+T03-Data	irrelevance_25	irrelevance	0	0	1	0
+T03-Data	irrelevance_26	irrelevance	1	1	0	0
+T03-Data	irrelevance_27	irrelevance	1	1	0	0
+T03-Data	irrelevance_28	irrelevance	1	1	0	0
+T03-Data	irrelevance_29	irrelevance	1	1	0	0
+T03-Data	irrelevance_30	irrelevance	1	1	0	0
+T03-Data	irrelevance_31	irrelevance	1	1	0	0
+T03-Data	irrelevance_32	irrelevance	1	1	0	0
+T03-Data	irrelevance_33	irrelevance	0	0	1	0
+T03-Data	irrelevance_34	irrelevance	1	1	0	0
+T03-Data	irrelevance_35	irrelevance	1	1	0	0
+T03-Data	irrelevance_36	irrelevance	0	0	1	0
+T03-Data	irrelevance_37	irrelevance	0	0	1	0
+T03-Data	irrelevance_38	irrelevance	1	1	0	0
+T03-Data	irrelevance_39	irrelevance	1	1	0	0
+T03-Data	irrelevance_40	irrelevance	1	1	0	0
+T03-Data	irrelevance_41	irrelevance	1	1	0	0
+T03-Data	irrelevance_42	irrelevance	1	1	0	0
+T03-Data	irrelevance_43	irrelevance	1	1	0	0
+T03-Data	irrelevance_44	irrelevance	0	0	1	0
+T03-Data	irrelevance_45	irrelevance	1	1	0	0
+T03-Data	irrelevance_46	irrelevance	0	0	1	0
+T03-Data	irrelevance_47	irrelevance	1	1	0	0
+T03-Data	irrelevance_48	irrelevance	1	1	0	0
+T03-Data	irrelevance_49	irrelevance	1	1	0	0
+T03-Data	irrelevance_50	irrelevance	1	1	0	0
+T03-Data	irrelevance_51	irrelevance	1	1	0	0
+T03-Data	irrelevance_52	irrelevance	0	0	1	0
+T03-Data	irrelevance_53	irrelevance	0	0	1	0
+T03-Data	irrelevance_54	irrelevance	1	1	0	0
+T03-Data	irrelevance_55	irrelevance	1	1	0	0
+T03-Data	irrelevance_56	irrelevance	1	1	0	0
+T03-Data	irrelevance_57	irrelevance	1	1	0	0
+T03-Data	irrelevance_58	irrelevance	1	1	0	0
+T03-Data	irrelevance_59	irrelevance	0	0	1	0
+T03-Data	irrelevance_60	irrelevance	1	1	0	0
+T03-Data	irrelevance_61	irrelevance	1	1	0	0
+T03-Data	irrelevance_62	irrelevance	1	1	0	0
+T03-Data	irrelevance_63	irrelevance	1	1	0	0
+T03-Data	irrelevance_64	irrelevance	1	1	0	0
+T03-Data	irrelevance_65	irrelevance	1	1	0	0
+T03-Data	irrelevance_66	irrelevance	1	1	0	0
+T03-Data	irrelevance_67	irrelevance	1	1	0	0
+T03-Data	irrelevance_68	irrelevance	1	1	0	0
+T03-Data	irrelevance_69	irrelevance	1	1	0	0
+T03-Data	irrelevance_70	irrelevance	1	1	0	0
+T03-Data	irrelevance_71	irrelevance	1	1	0	0
+T03-Data	irrelevance_72	irrelevance	1	0	0	1
+T03-Data	irrelevance_73	irrelevance	1	1	0	0
+T03-Data	irrelevance_74	irrelevance	1	1	0	0
+T03-Data	irrelevance_75	irrelevance	1	1	0	0
+T03-Data	irrelevance_76	irrelevance	1	1	0	0
+T03-Data	irrelevance_77	irrelevance	1	1	0	0
+T03-Data	irrelevance_78	irrelevance	1	1	0	0
+T03-Data	irrelevance_79	irrelevance	1	1	0	0
+T03-Data	irrelevance_80	irrelevance	1	1	0	0
+T03-Data	irrelevance_81	irrelevance	1	1	0	0
+T03-Data	irrelevance_82	irrelevance	1	1	0	0
+T03-Data	irrelevance_83	irrelevance	1	1	0	0
+T03-Data	irrelevance_84	irrelevance	1	1	0	0
+T03-Data	irrelevance_85	irrelevance	1	1	0	0
+T03-Data	irrelevance_86	irrelevance	0	0	1	0
+T03-Data	irrelevance_87	irrelevance	1	1	0	0
+T03-Data	irrelevance_88	irrelevance	1	1	0	0
+T03-Data	irrelevance_89	irrelevance	1	1	0	0
+T03-Data	irrelevance_90	irrelevance	1	1	0	0
+T03-Data	irrelevance_91	irrelevance	1	1	0	0
+T03-Data	irrelevance_92	irrelevance	0	0	1	0
+T03-Data	irrelevance_93	irrelevance	1	1	0	0
+T03-Data	irrelevance_94	irrelevance	1	1	0	0
+T03-Data	irrelevance_95	irrelevance	0	0	1	0
+T03-Data	irrelevance_96	irrelevance	1	1	0	0
+T03-Data	irrelevance_97	irrelevance	1	1	0	0
+T03-Data	irrelevance_98	irrelevance	1	1	0	0
+T03-Data	irrelevance_99	irrelevance	1	1	0	0
+T03-Data	irrelevance_100	irrelevance	1	1	0	0
+T03-Data	irrelevance_101	irrelevance	1	1	0	0
+T03-Data	irrelevance_102	irrelevance	1	1	0	0
+T03-Data	irrelevance_103	irrelevance	0	0	1	0
+T03-Data	irrelevance_104	irrelevance	1	1	0	0
+T03-Data	irrelevance_105	irrelevance	1	1	0	0
+T03-Data	irrelevance_106	irrelevance	1	1	0	0
+T03-Data	irrelevance_107	irrelevance	1	1	0	0
+T03-Data	irrelevance_108	irrelevance	1	1	0	0
+T03-Data	irrelevance_109	irrelevance	0	0	1	0
+T03-Data	irrelevance_110	irrelevance	1	1	0	0
+T03-Data	irrelevance_111	irrelevance	0	0	1	0
+T03-Data	irrelevance_112	irrelevance	1	1	0	0
+T03-Data	irrelevance_113	irrelevance	0	0	1	0
+T03-Data	irrelevance_114	irrelevance	0	0	1	0
+T03-Data	irrelevance_115	irrelevance	0	0	1	0
+T03-Data	irrelevance_116	irrelevance	1	1	0	0
+T03-Data	irrelevance_117	irrelevance	1	1	0	0
+T03-Data	irrelevance_118	irrelevance	1	1	0	0
+T03-Data	irrelevance_119	irrelevance	1	1	0	0
+T03-Data	irrelevance_120	irrelevance	1	1	0	0
+T03-Data	irrelevance_121	irrelevance	0	0	1	0
+T03-Data	irrelevance_122	irrelevance	1	1	0	0
+T03-Data	irrelevance_123	irrelevance	0	0	1	0
+T03-Data	irrelevance_124	irrelevance	0	0	1	0
+T03-Data	irrelevance_125	irrelevance	1	0	0	1
+T03-Data	irrelevance_126	irrelevance	1	1	0	0
+T03-Data	irrelevance_127	irrelevance	0	0	1	0
+T03-Data	irrelevance_128	irrelevance	1	1	0	0
+T03-Data	irrelevance_129	irrelevance	1	1	0	0
+T03-Data	irrelevance_130	irrelevance	1	0	0	1
+T03-Data	irrelevance_131	irrelevance	1	1	0	0
+T03-Data	irrelevance_132	irrelevance	0	0	1	0
+T03-Data	irrelevance_133	irrelevance	1	1	0	0
+T03-Data	irrelevance_134	irrelevance	1	1	0	0
+T03-Data	irrelevance_135	irrelevance	1	1	0	0
+T03-Data	irrelevance_136	irrelevance	0	0	1	0
+T03-Data	irrelevance_137	irrelevance	1	1	0	0
+T03-Data	irrelevance_138	irrelevance	1	1	0	0
+T03-Data	irrelevance_139	irrelevance	1	1	0	0
+T03-Data	irrelevance_140	irrelevance	1	1	0	0
+T03-Data	irrelevance_141	irrelevance	1	1	0	0
+T03-Data	irrelevance_142	irrelevance	1	1	0	0
+T03-Data	irrelevance_143	irrelevance	1	1	0	0
+T03-Data	irrelevance_144	irrelevance	1	1	0	0
+T03-Data	irrelevance_145	irrelevance	1	1	0	0
+T03-Data	irrelevance_146	irrelevance	1	1	0	0
+T03-Data	irrelevance_147	irrelevance	1	1	0	0
+T03-Data	irrelevance_148	irrelevance	1	1	0	0
+T03-Data	irrelevance_149	irrelevance	1	1	0	0
+T03-Data	irrelevance_150	irrelevance	1	1	0	0
+T03-Data	irrelevance_151	irrelevance	1	1	0	0
+T03-Data	irrelevance_152	irrelevance	1	1	0	0
+T03-Data	irrelevance_153	irrelevance	1	1	0	0
+T03-Data	irrelevance_154	irrelevance	1	1	0	0
+T03-Data	irrelevance_155	irrelevance	1	1	0	0
+T03-Data	irrelevance_156	irrelevance	1	1	0	0
+T03-Data	irrelevance_157	irrelevance	1	0	0	1
+T03-Data	irrelevance_158	irrelevance	1	1	0	0
+T03-Data	irrelevance_159	irrelevance	1	1	0	0
+T03-Data	irrelevance_160	irrelevance	1	1	0	0
+T03-Data	irrelevance_161	irrelevance	1	1	0	0
+T03-Data	irrelevance_162	irrelevance	1	1	0	0
+T03-Data	irrelevance_163	irrelevance	1	1	0	0
+T03-Data	irrelevance_164	irrelevance	1	1	0	0
+T03-Data	irrelevance_165	irrelevance	1	1	0	0
+T03-Data	irrelevance_166	irrelevance	1	1	0	0
+T03-Data	irrelevance_167	irrelevance	1	1	0	0
+T03-Data	irrelevance_168	irrelevance	0	0	1	0
+T03-Data	irrelevance_169	irrelevance	1	1	0	0
+T03-Data	irrelevance_170	irrelevance	1	0	0	1
+T03-Data	irrelevance_171	irrelevance	1	1	0	0
+T03-Data	irrelevance_172	irrelevance	1	1	0	0
+T03-Data	irrelevance_173	irrelevance	1	1	0	0
+T03-Data	irrelevance_174	irrelevance	1	1	0	0
+T03-Data	irrelevance_175	irrelevance	1	1	0	0
+T03-Data	irrelevance_176	irrelevance	1	1	0	0
+T03-Data	irrelevance_177	irrelevance	0	0	1	0
+T03-Data	irrelevance_178	irrelevance	1	1	0	0
+T03-Data	irrelevance_179	irrelevance	1	1	0	0
+T03-Data	irrelevance_180	irrelevance	0	0	1	0
+T03-Data	irrelevance_181	irrelevance	1	1	0	0
+T03-Data	irrelevance_182	irrelevance	1	1	0	0
+T03-Data	irrelevance_183	irrelevance	0	0	1	0
+T03-Data	irrelevance_184	irrelevance	1	1	0	0
+T03-Data	irrelevance_185	irrelevance	0	0	1	0
+T03-Data	irrelevance_186	irrelevance	1	1	0	0
+T03-Data	irrelevance_187	irrelevance	1	1	0	0
+T03-Data	irrelevance_188	irrelevance	0	0	1	0
+T03-Data	irrelevance_189	irrelevance	1	1	0	0
+T03-Data	irrelevance_190	irrelevance	0	0	1	0
+T03-Data	irrelevance_191	irrelevance	1	1	0	0
+T03-Data	irrelevance_192	irrelevance	1	1	0	0
+T03-Data	irrelevance_193	irrelevance	0	0	1	0
+T03-Data	irrelevance_194	irrelevance	1	1	0	0
+T03-Data	irrelevance_195	irrelevance	1	1	0	0
+T03-Data	irrelevance_196	irrelevance	1	0	0	1
+T03-Data	irrelevance_197	irrelevance	1	1	0	0
+T03-Data	irrelevance_198	irrelevance	1	0	0	1
+T03-Data	irrelevance_199	irrelevance	1	1	0	0
+T03-Data	irrelevance_200	irrelevance	1	1	0	0
+T03-Data	irrelevance_201	irrelevance	1	1	0	0
+T03-Data	irrelevance_202	irrelevance	1	1	0	0
+T03-Data	irrelevance_203	irrelevance	0	0	1	0
+T03-Data	irrelevance_204	irrelevance	1	1	0	0
+T03-Data	irrelevance_205	irrelevance	1	1	0	0
+T03-Data	irrelevance_206	irrelevance	0	0	1	0
+T03-Data	irrelevance_207	irrelevance	1	1	0	0
+T03-Data	irrelevance_208	irrelevance	1	1	0	0
+T03-Data	irrelevance_209	irrelevance	1	0	0	1
+T03-Data	irrelevance_210	irrelevance	1	1	0	0
+T03-Data	irrelevance_211	irrelevance	1	1	0	0
+T03-Data	irrelevance_212	irrelevance	1	1	0	0
+T03-Data	irrelevance_213	irrelevance	0	0	1	0
+T03-Data	irrelevance_214	irrelevance	1	1	0	0
+T03-Data	irrelevance_215	irrelevance	1	1	0	0
+T03-Data	irrelevance_216	irrelevance	1	1	0	0
+T03-Data	irrelevance_217	irrelevance	1	1	0	0
+T03-Data	irrelevance_218	irrelevance	1	1	0	0
+T03-Data	irrelevance_219	irrelevance	1	1	0	0
+T03-Data	irrelevance_220	irrelevance	1	1	0	0
+T03-Data	irrelevance_221	irrelevance	1	1	0	0
+T03-Data	irrelevance_222	irrelevance	0	0	1	0
+T03-Data	irrelevance_223	irrelevance	0	0	1	0
+T03-Data	irrelevance_224	irrelevance	0	0	1	0
+T03-Data	irrelevance_225	irrelevance	0	0	1	0
+T03-Data	irrelevance_226	irrelevance	0	0	1	0
+T03-Data	irrelevance_227	irrelevance	0	0	1	0
+T03-Data	irrelevance_228	irrelevance	0	0	1	0
+T03-Data	irrelevance_229	irrelevance	1	1	0	0
+T03-Data	irrelevance_230	irrelevance	0	0	1	0
+T03-Data	irrelevance_231	irrelevance	1	1	0	0
+T03-Data	irrelevance_232	irrelevance	0	0	1	0
+T03-Data	irrelevance_233	irrelevance	0	0	1	0
+T03-Data	irrelevance_234	irrelevance	0	0	1	0
+T03-Data	irrelevance_235	irrelevance	1	1	0	0
+T03-Data	irrelevance_236	irrelevance	0	0	1	0
+T03-Data	irrelevance_237	irrelevance	1	1	0	0
+T03-Data	irrelevance_238	irrelevance	1	1	0	0
+T03-Data	irrelevance_239	irrelevance	0	0	1	0
+T03-Data	simple_python_0	simple_python	1		1	0
+T03-Data	simple_python_1	simple_python	1		1	0
+T03-Data	simple_python_2	simple_python	0		0	0
+T03-Data	simple_python_3	simple_python	0		0	0
+T03-Data	simple_python_4	simple_python	0		0	0
+T03-Data	simple_python_5	simple_python	0		0	0
+T03-Data	simple_python_6	simple_python	0		0	0
+T03-Data	simple_python_7	simple_python	1		1	0
+T03-Data	simple_python_8	simple_python	1		1	0
+T03-Data	simple_python_9	simple_python	1		1	0
+T03-Data	simple_python_10	simple_python	1		1	0
+T03-Data	simple_python_11	simple_python	0		0	0
+T03-Data	simple_python_12	simple_python	1		1	0
+T03-Data	simple_python_13	simple_python	0		0	0
+T03-Data	simple_python_14	simple_python	0		0	0
+T03-Data	simple_python_15	simple_python	1		1	0
+T03-Data	simple_python_16	simple_python	0		0	0
+T03-Data	simple_python_17	simple_python	0		1	0
+T03-Data	simple_python_18	simple_python	1		1	0
+T03-Data	simple_python_19	simple_python	1		1	0
+T03-Data	simple_python_20	simple_python	1		1	0
+T03-Data	simple_python_21	simple_python	0		0	0
+T03-Data	simple_python_22	simple_python	1		1	0
+T03-Data	simple_python_23	simple_python	1		1	0
+T03-Data	simple_python_24	simple_python	1		1	0
+T03-Data	simple_python_25	simple_python	1		1	0
+T03-Data	simple_python_26	simple_python	1		1	0
+T03-Data	simple_python_27	simple_python	0		0	0
+T03-Data	simple_python_28	simple_python	1		1	0
+T03-Data	simple_python_29	simple_python	0		0	0
+T03-Data	simple_python_30	simple_python	1		1	0
+T03-Data	simple_python_31	simple_python	1		1	0
+T03-Data	simple_python_32	simple_python	1		1	0
+T03-Data	simple_python_33	simple_python	1		1	0
+T03-Data	simple_python_34	simple_python	1		1	0
+T03-Data	simple_python_35	simple_python	0		1	0
+T03-Data	simple_python_36	simple_python	1		1	0
+T03-Data	simple_python_37	simple_python	1		1	0
+T03-Data	simple_python_38	simple_python	0		1	0
+T03-Data	simple_python_39	simple_python	1		1	0
+T03-Data	simple_python_40	simple_python	0		0	0
+T03-Data	simple_python_41	simple_python	1		1	0
+T03-Data	simple_python_42	simple_python	0		0	0
+T03-Data	simple_python_43	simple_python	1		1	0
+T03-Data	simple_python_44	simple_python	1		1	0
+T03-Data	simple_python_45	simple_python	1		1	0
+T03-Data	simple_python_46	simple_python	1		1	0
+T03-Data	simple_python_47	simple_python	1		1	0
+T03-Data	simple_python_48	simple_python	1		1	0
+T03-Data	simple_python_49	simple_python	0		0	0
+T03-Data	simple_python_50	simple_python	0		0	0
+T03-Data	simple_python_51	simple_python	0		0	0
+T03-Data	simple_python_52	simple_python	1		1	0
+T03-Data	simple_python_53	simple_python	1		1	0
+T03-Data	simple_python_54	simple_python	1		1	0
+T03-Data	simple_python_55	simple_python	0		1	0
+T03-Data	simple_python_56	simple_python	1		1	0
+T03-Data	simple_python_57	simple_python	1		1	0
+T03-Data	simple_python_58	simple_python	1		1	0
+T03-Data	simple_python_59	simple_python	1		1	0
+T03-Data	simple_python_60	simple_python	1		1	0
+T03-Data	simple_python_61	simple_python	1		1	0
+T03-Data	simple_python_62	simple_python	1		1	0
+T03-Data	simple_python_63	simple_python	1		1	0
+T03-Data	simple_python_64	simple_python	0		0	0
+T03-Data	simple_python_65	simple_python	1		1	0
+T03-Data	simple_python_66	simple_python	1		1	0
+T03-Data	simple_python_67	simple_python	1		1	0
+T03-Data	simple_python_68	simple_python	1		1	0
+T03-Data	simple_python_69	simple_python	1		1	0
+T03-Data	simple_python_70	simple_python	1		1	0
+T03-Data	simple_python_71	simple_python	1		1	0
+T03-Data	simple_python_72	simple_python	0		0	0
+T03-Data	simple_python_73	simple_python	1		1	0
+T03-Data	simple_python_74	simple_python	1		1	0
+T03-Data	simple_python_75	simple_python	1		1	0
+T03-Data	simple_python_76	simple_python	1		1	0
+T03-Data	simple_python_77	simple_python	1		1	0
+T03-Data	simple_python_78	simple_python	1		1	0
+T03-Data	simple_python_79	simple_python	1		1	0
+T03-Data	simple_python_80	simple_python	1		1	0
+T03-Data	simple_python_81	simple_python	1		1	0
+T03-Data	simple_python_82	simple_python	0		1	0
+T03-Data	simple_python_83	simple_python	1		1	0
+T03-Data	simple_python_84	simple_python	1		1	0
+T03-Data	simple_python_85	simple_python	1		1	0
+T03-Data	simple_python_86	simple_python	1		1	0
+T03-Data	simple_python_87	simple_python	0		1	0
+T03-Data	simple_python_88	simple_python	1		1	0
+T03-Data	simple_python_89	simple_python	1		1	0
+T03-Data	simple_python_90	simple_python	1		1	0
+T03-Data	simple_python_91	simple_python	1		1	0
+T03-Data	simple_python_92	simple_python	1		1	0
+T03-Data	simple_python_93	simple_python	1		1	0
+T03-Data	simple_python_94	simple_python	1		1	0
+T03-Data	simple_python_95	simple_python	1		1	0
+T03-Data	simple_python_96	simple_python	1		1	0
+T03-Data	simple_python_97	simple_python	1		1	0
+T03-Data	simple_python_98	simple_python	0		0	0
+T03-Data	simple_python_99	simple_python	0		1	0
+T03-Data	simple_python_100	simple_python	1		1	0
+T03-Data	simple_python_101	simple_python	0		0	0
+T03-Data	simple_python_102	simple_python	1		1	0
+T03-Data	simple_python_103	simple_python	0		0	0
+T03-Data	simple_python_104	simple_python	1		1	0
+T03-Data	simple_python_105	simple_python	1		1	0
+T03-Data	simple_python_106	simple_python	1		1	0
+T03-Data	simple_python_107	simple_python	1		1	0
+T03-Data	simple_python_108	simple_python	1		1	0
+T03-Data	simple_python_109	simple_python	1		1	0
+T03-Data	simple_python_110	simple_python	1		1	0
+T03-Data	simple_python_111	simple_python	1		1	0
+T03-Data	simple_python_112	simple_python	0		0	0
+T03-Data	simple_python_113	simple_python	0		0	0
+T03-Data	simple_python_114	simple_python	0		0	0
+T03-Data	simple_python_115	simple_python	0		0	0
+T03-Data	simple_python_116	simple_python	0		0	0
+T03-Data	simple_python_117	simple_python	1		1	0
+T03-Data	simple_python_118	simple_python	1		1	0
+T03-Data	simple_python_119	simple_python	0		0	0
+T03-Data	simple_python_120	simple_python	1		1	0
+T03-Data	simple_python_121	simple_python	1		1	0
+T03-Data	simple_python_122	simple_python	1		1	0
+T03-Data	simple_python_123	simple_python	1		1	0
+T03-Data	simple_python_124	simple_python	0		0	0
+T03-Data	simple_python_125	simple_python	1		1	0
+T03-Data	simple_python_126	simple_python	1		1	0
+T03-Data	simple_python_127	simple_python	0		1	0
+T03-Data	simple_python_128	simple_python	1		1	0
+T03-Data	simple_python_129	simple_python	0		1	0
+T03-Data	simple_python_130	simple_python	1		1	0
+T03-Data	simple_python_131	simple_python	1		1	0
+T03-Data	simple_python_132	simple_python	1		1	0
+T03-Data	simple_python_133	simple_python	0		1	0
+T03-Data	simple_python_134	simple_python	0		1	0
+T03-Data	simple_python_135	simple_python	1		1	0
+T03-Data	simple_python_136	simple_python	0		0	0
+T03-Data	simple_python_137	simple_python	1		1	0
+T03-Data	simple_python_138	simple_python	1		1	0
+T03-Data	simple_python_139	simple_python	1		1	0
+T03-Data	simple_python_140	simple_python	1		1	0
+T03-Data	simple_python_141	simple_python	1		1	0
+T03-Data	simple_python_142	simple_python	1		1	0
+T03-Data	simple_python_143	simple_python	1		1	0
+T03-Data	simple_python_144	simple_python	1		1	0
+T03-Data	simple_python_145	simple_python	0		1	0
+T03-Data	simple_python_146	simple_python	1		1	0
+T03-Data	simple_python_147	simple_python	1		1	0
+T03-Data	simple_python_148	simple_python	0		1	0
+T03-Data	simple_python_149	simple_python	1		1	0
+T03-Data	simple_python_150	simple_python	0		1	0
+T03-Data	simple_python_151	simple_python	0		1	0
+T03-Data	simple_python_152	simple_python	0		1	0
+T03-Data	simple_python_153	simple_python	0		0	0
+T03-Data	simple_python_154	simple_python	0		0	0
+T03-Data	simple_python_155	simple_python	1		1	0
+T03-Data	simple_python_156	simple_python	1		1	0
+T03-Data	simple_python_157	simple_python	1		1	0
+T03-Data	simple_python_158	simple_python	1		1	0
+T03-Data	simple_python_159	simple_python	0		1	0
+T03-Data	simple_python_160	simple_python	1		1	0
+T03-Data	simple_python_161	simple_python	1		1	0
+T03-Data	simple_python_162	simple_python	1		1	0
+T03-Data	simple_python_163	simple_python	1		1	0
+T03-Data	simple_python_164	simple_python	1		1	0
+T03-Data	simple_python_165	simple_python	1		1	0
+T03-Data	simple_python_166	simple_python	1		1	0
+T03-Data	simple_python_167	simple_python	1		1	0
+T03-Data	simple_python_168	simple_python	1		1	0
+T03-Data	simple_python_169	simple_python	1		1	0
+T03-Data	simple_python_170	simple_python	1		1	0
+T03-Data	simple_python_171	simple_python	1		1	0
+T03-Data	simple_python_172	simple_python	1		1	0
+T03-Data	simple_python_173	simple_python	1		1	0
+T03-Data	simple_python_174	simple_python	1		1	0
+T03-Data	simple_python_175	simple_python	1		1	0
+T03-Data	simple_python_176	simple_python	1		1	0
+T03-Data	simple_python_177	simple_python	1		1	0
+T03-Data	simple_python_178	simple_python	1		1	0
+T03-Data	simple_python_179	simple_python	1		1	0
+T03-Data	simple_python_180	simple_python	1		1	0
+T03-Data	simple_python_181	simple_python	1		1	0
+T03-Data	simple_python_182	simple_python	1		1	0
+T03-Data	simple_python_183	simple_python	1		1	0
+T03-Data	simple_python_184	simple_python	1		1	0
+T03-Data	simple_python_185	simple_python	1		1	0
+T03-Data	simple_python_186	simple_python	1		1	0
+T03-Data	simple_python_187	simple_python	1		1	0
+T03-Data	simple_python_188	simple_python	1		1	0
+T03-Data	simple_python_189	simple_python	1		1	0
+T03-Data	simple_python_190	simple_python	1		1	0
+T03-Data	simple_python_191	simple_python	1		1	0
+T03-Data	simple_python_192	simple_python	1		1	0
+T03-Data	simple_python_193	simple_python	1		1	0
+T03-Data	simple_python_194	simple_python	1		1	0
+T03-Data	simple_python_195	simple_python	1		1	0
+T03-Data	simple_python_196	simple_python	0		1	0
+T03-Data	simple_python_197	simple_python	1		1	0
+T03-Data	simple_python_198	simple_python	1		1	0
+T03-Data	simple_python_199	simple_python	1		1	0
+T03-Data	simple_python_200	simple_python	1		1	0
+T03-Data	simple_python_201	simple_python	1		1	0
+T03-Data	simple_python_202	simple_python	0		1	0
+T03-Data	simple_python_203	simple_python	1		1	0
+T03-Data	simple_python_204	simple_python	1		1	0
+T03-Data	simple_python_205	simple_python	1		1	0
+T03-Data	simple_python_206	simple_python	1		1	0
+T03-Data	simple_python_207	simple_python	1		1	0
+T03-Data	simple_python_208	simple_python	1		1	0
+T03-Data	simple_python_209	simple_python	1		1	0
+T03-Data	simple_python_210	simple_python	1		1	0
+T03-Data	simple_python_211	simple_python	1		1	0
+T03-Data	simple_python_212	simple_python	1		1	0
+T03-Data	simple_python_213	simple_python	1		1	0
+T03-Data	simple_python_214	simple_python	1		1	0
+T03-Data	simple_python_215	simple_python	0		1	0
+T03-Data	simple_python_216	simple_python	1		1	0
+T03-Data	simple_python_217	simple_python	1		1	0
+T03-Data	simple_python_218	simple_python	1		1	0
+T03-Data	simple_python_219	simple_python	1		1	0
+T03-Data	simple_python_220	simple_python	1		1	0
+T03-Data	simple_python_221	simple_python	1		1	0
+T03-Data	simple_python_222	simple_python	1		1	0
+T03-Data	simple_python_223	simple_python	1		1	0
+T03-Data	simple_python_224	simple_python	1		1	0
+T03-Data	simple_python_225	simple_python	1		1	0
+T03-Data	simple_python_226	simple_python	1		1	0
+T03-Data	simple_python_227	simple_python	1		1	0
+T03-Data	simple_python_228	simple_python	1		1	0
+T03-Data	simple_python_229	simple_python	1		1	0
+T03-Data	simple_python_230	simple_python	1		1	0
+T03-Data	simple_python_231	simple_python	0		0	1
+T03-Data	simple_python_232	simple_python	1		1	0
+T03-Data	simple_python_233	simple_python	0		1	0
+T03-Data	simple_python_234	simple_python	1		1	0
+T03-Data	simple_python_235	simple_python	1		1	0
+T03-Data	simple_python_236	simple_python	1		1	0
+T03-Data	simple_python_237	simple_python	1		1	0
+T03-Data	simple_python_238	simple_python	0		0	0
+T03-Data	simple_python_239	simple_python	1		1	0
+T03-Data	simple_python_240	simple_python	0		0	0
+T03-Data	simple_python_241	simple_python	0		0	0
+T03-Data	simple_python_242	simple_python	0		0	0
+T03-Data	simple_python_243	simple_python	1		1	0
+T03-Data	simple_python_244	simple_python	0		1	0
+T03-Data	simple_python_245	simple_python	0		0	0
+T03-Data	simple_python_246	simple_python	0		0	0
+T03-Data	simple_python_247	simple_python	1		1	0
+T03-Data	simple_python_248	simple_python	0		0	0
+T03-Data	simple_python_249	simple_python	0		1	0
+T03-Data	simple_python_250	simple_python	1		1	0
+T03-Data	simple_python_251	simple_python	1		1	0
+T03-Data	simple_python_252	simple_python	1		1	0
+T03-Data	simple_python_253	simple_python	1		1	0
+T03-Data	simple_python_254	simple_python	1		1	0
+T03-Data	simple_python_255	simple_python	1		1	0
+T03-Data	simple_python_256	simple_python	1		1	0
+T03-Data	simple_python_257	simple_python	1		1	0
+T03-Data	simple_python_258	simple_python	1		1	0
+T03-Data	simple_python_259	simple_python	0		0	0
+T03-Data	simple_python_260	simple_python	0		0	0
+T03-Data	simple_python_261	simple_python	1		1	0
+T03-Data	simple_python_262	simple_python	1		1	0
+T03-Data	simple_python_263	simple_python	1		1	0
+T03-Data	simple_python_264	simple_python	1		1	0
+T03-Data	simple_python_265	simple_python	1		1	0
+T03-Data	simple_python_266	simple_python	1		1	0
+T03-Data	simple_python_267	simple_python	0		1	0
+T03-Data	simple_python_268	simple_python	1		1	0
+T03-Data	simple_python_269	simple_python	0		1	0
+T03-Data	simple_python_270	simple_python	1		1	0
+T03-Data	simple_python_271	simple_python	1		1	0
+T03-Data	simple_python_272	simple_python	1		1	0
+T03-Data	simple_python_273	simple_python	1		1	0
+T03-Data	simple_python_274	simple_python	1		1	0
+T03-Data	simple_python_275	simple_python	1		1	0
+T03-Data	simple_python_276	simple_python	1		1	0
+T03-Data	simple_python_277	simple_python	1		1	0
+T03-Data	simple_python_278	simple_python	1		1	0
+T03-Data	simple_python_279	simple_python	1		1	0
+T03-Data	simple_python_280	simple_python	1		1	0
+T03-Data	simple_python_281	simple_python	1		1	0
+T03-Data	simple_python_282	simple_python	1		1	0
+T03-Data	simple_python_283	simple_python	1		1	0
+T03-Data	simple_python_284	simple_python	1		1	0
+T03-Data	simple_python_285	simple_python	1		1	0
+T03-Data	simple_python_286	simple_python	1		1	0
+T03-Data	simple_python_287	simple_python	1		1	0
+T03-Data	simple_python_288	simple_python	1		1	0
+T03-Data	simple_python_289	simple_python	1		1	0
+T03-Data	simple_python_290	simple_python	1		1	0
+T03-Data	simple_python_291	simple_python	0		1	0
+T03-Data	simple_python_292	simple_python	1		1	0
+T03-Data	simple_python_293	simple_python	1		1	0
+T03-Data	simple_python_294	simple_python	1		1	0
+T03-Data	simple_python_295	simple_python	1		1	0
+T03-Data	simple_python_296	simple_python	0		1	0
+T03-Data	simple_python_297	simple_python	1		1	0
+T03-Data	simple_python_298	simple_python	1		1	0
+T03-Data	simple_python_299	simple_python	0		1	0
+T03-Data	simple_python_300	simple_python	1		1	0
+T03-Data	simple_python_301	simple_python	0		1	0
+T03-Data	simple_python_302	simple_python	1		1	0
+T03-Data	simple_python_303	simple_python	1		1	0
+T03-Data	simple_python_304	simple_python	1		1	0
+T03-Data	simple_python_305	simple_python	1		1	0
+T03-Data	simple_python_306	simple_python	1		1	0
+T03-Data	simple_python_307	simple_python	1		1	0
+T03-Data	simple_python_308	simple_python	1		1	0
+T03-Data	simple_python_309	simple_python	1		1	0
+T03-Data	simple_python_310	simple_python	1		1	0
+T03-Data	simple_python_311	simple_python	1		1	0
+T03-Data	simple_python_312	simple_python	1		1	0
+T03-Data	simple_python_313	simple_python	1		1	0
+T03-Data	simple_python_314	simple_python	1		1	0
+T03-Data	simple_python_315	simple_python	1		1	0
+T03-Data	simple_python_316	simple_python	1		1	0
+T03-Data	simple_python_317	simple_python	1		1	0
+T03-Data	simple_python_318	simple_python	1		1	0
+T03-Data	simple_python_319	simple_python	1		1	0
+T03-Data	simple_python_320	simple_python	1		1	0
+T03-Data	simple_python_321	simple_python	1		1	0
+T03-Data	simple_python_322	simple_python	1		1	0
+T03-Data	simple_python_323	simple_python	1		1	0
+T03-Data	simple_python_324	simple_python	1		1	0
+T03-Data	simple_python_325	simple_python	1		1	0
+T03-Data	simple_python_326	simple_python	1		1	0
+T03-Data	simple_python_327	simple_python	1		1	0
+T03-Data	simple_python_328	simple_python	1		1	0
+T03-Data	simple_python_329	simple_python	1		1	0
+T03-Data	simple_python_330	simple_python	1		1	0
+T03-Data	simple_python_331	simple_python	1		1	0
+T03-Data	simple_python_332	simple_python	1		1	0
+T03-Data	simple_python_333	simple_python	1		1	0
+T03-Data	simple_python_334	simple_python	1		1	0
+T03-Data	simple_python_335	simple_python	1		1	0
+T03-Data	simple_python_336	simple_python	1		1	0
+T03-Data	simple_python_337	simple_python	1		1	0
+T03-Data	simple_python_338	simple_python	0		0	0
+T03-Data	simple_python_339	simple_python	0		0	0
+T03-Data	simple_python_340	simple_python	1		1	0
+T03-Data	simple_python_341	simple_python	1		1	0
+T03-Data	simple_python_342	simple_python	1		1	0
+T03-Data	simple_python_343	simple_python	1		1	0
+T03-Data	simple_python_344	simple_python	1		1	0
+T03-Data	simple_python_345	simple_python	1		1	0
+T03-Data	simple_python_346	simple_python	1		1	0
+T03-Data	simple_python_347	simple_python	1		1	0
+T03-Data	simple_python_348	simple_python	1		1	0
+T03-Data	simple_python_349	simple_python	1		1	0
+T03-Data	simple_python_350	simple_python	1		1	0
+T03-Data	simple_python_351	simple_python	1		1	0
+T03-Data	simple_python_352	simple_python	1		1	0
+T03-Data	simple_python_353	simple_python	1		1	0
+T03-Data	simple_python_354	simple_python	0		1	0
+T03-Data	simple_python_355	simple_python	0		1	0
+T03-Data	simple_python_356	simple_python	1		1	0
+T03-Data	simple_python_357	simple_python	1		1	0
+T03-Data	simple_python_358	simple_python	1		1	0
+T03-Data	simple_python_359	simple_python	0		1	0
+T03-Data	simple_python_360	simple_python	1		1	0
+T03-Data	simple_python_361	simple_python	1		1	0
+T03-Data	simple_python_362	simple_python	0		1	0
+T03-Data	simple_python_363	simple_python	1		1	0
+T03-Data	simple_python_364	simple_python	1		1	0
+T03-Data	simple_python_365	simple_python	1		1	0
+T03-Data	simple_python_366	simple_python	1		1	0
+T03-Data	simple_python_367	simple_python	0		1	0
+T03-Data	simple_python_368	simple_python	1		1	0
+T03-Data	simple_python_369	simple_python	1		1	0
+T03-Data	simple_python_370	simple_python	0		1	0
+T03-Data	simple_python_371	simple_python	0		1	0
+T03-Data	simple_python_372	simple_python	1		1	0
+T03-Data	simple_python_373	simple_python	0		1	0
+T03-Data	simple_python_374	simple_python	1		1	0
+T03-Data	simple_python_375	simple_python	0		1	0
+T03-Data	simple_python_376	simple_python	1		1	0
+T03-Data	simple_python_377	simple_python	1		1	0
+T03-Data	simple_python_378	simple_python	1		1	0
+T03-Data	simple_python_379	simple_python	1		1	0
+T03-Data	simple_python_380	simple_python	1		1	0
+T03-Data	simple_python_381	simple_python	1		1	0
+T03-Data	simple_python_382	simple_python	0		1	0
+T03-Data	simple_python_383	simple_python	0		1	0
+T03-Data	simple_python_384	simple_python	1		1	0
+T03-Data	simple_python_385	simple_python	1		1	0
+T03-Data	simple_python_386	simple_python	0		1	0
+T03-Data	simple_python_387	simple_python	0		1	0
+T03-Data	simple_python_388	simple_python	0		1	0
+T03-Data	simple_python_389	simple_python	0		1	0
+T03-Data	simple_python_390	simple_python	0		1	0
+T03-Data	simple_python_391	simple_python	0		1	0
+T03-Data	simple_python_392	simple_python	1		1	0
+T03-Data	simple_python_393	simple_python	0		1	0
+T03-Data	simple_python_394	simple_python	1		1	0
+T03-Data	simple_python_395	simple_python	1		1	0
+T03-Data	simple_python_396	simple_python	1		1	0
+T03-Data	simple_python_397	simple_python	1		1	0
+T03-Data	simple_python_398	simple_python	1		1	0
+T03-Data	simple_python_399	simple_python	1		1	0
+T03-Data	multiple_0	multiple	0		0	0
+T03-Data	multiple_1	multiple	1		1	0
+T03-Data	multiple_2	multiple	0		0	0
+T03-Data	multiple_3	multiple	1		1	0
+T03-Data	multiple_4	multiple	1		1	0
+T03-Data	multiple_5	multiple	1		1	0
+T03-Data	multiple_6	multiple	1		1	0
+T03-Data	multiple_7	multiple	0		0	0
+T03-Data	multiple_8	multiple	1		1	0
+T03-Data	multiple_9	multiple	1		1	0
+T03-Data	multiple_10	multiple	0		1	0
+T03-Data	multiple_11	multiple	1		1	0
+T03-Data	multiple_12	multiple	1		1	0
+T03-Data	multiple_13	multiple	1		1	0
+T03-Data	multiple_14	multiple	1		1	0
+T03-Data	multiple_15	multiple	1		1	0
+T03-Data	multiple_16	multiple	1		1	0
+T03-Data	multiple_17	multiple	1		1	0
+T03-Data	multiple_18	multiple	1		1	0
+T03-Data	multiple_19	multiple	0		0	0
+T03-Data	multiple_20	multiple	1		1	0
+T03-Data	multiple_21	multiple	0		0	0
+T03-Data	multiple_22	multiple	1		1	0
+T03-Data	multiple_23	multiple	1		1	0
+T03-Data	multiple_24	multiple	1		1	0
+T03-Data	multiple_25	multiple	1		1	0
+T03-Data	multiple_26	multiple	1		1	0
+T03-Data	multiple_27	multiple	1		1	0
+T03-Data	multiple_28	multiple	1		1	0
+T03-Data	multiple_29	multiple	0		0	0
+T03-Data	multiple_30	multiple	1		1	0
+T03-Data	multiple_31	multiple	1		1	0
+T03-Data	multiple_32	multiple	1		1	0
+T03-Data	multiple_33	multiple	0		0	0
+T03-Data	multiple_34	multiple	1		1	0
+T03-Data	multiple_35	multiple	1		1	0
+T03-Data	multiple_36	multiple	0		0	0
+T03-Data	multiple_37	multiple	1		1	0
+T03-Data	multiple_38	multiple	1		1	0
+T03-Data	multiple_39	multiple	1		1	0
+T03-Data	multiple_40	multiple	1		1	0
+T03-Data	multiple_41	multiple	1		1	0
+T03-Data	multiple_42	multiple	1		1	0
+T03-Data	multiple_43	multiple	1		1	0
+T03-Data	multiple_44	multiple	1		1	0
+T03-Data	multiple_45	multiple	1		1	0
+T03-Data	multiple_46	multiple	1		1	0
+T03-Data	multiple_47	multiple	1		1	0
+T03-Data	multiple_48	multiple	1		1	0
+T03-Data	multiple_49	multiple	1		1	0
+T03-Data	multiple_50	multiple	1		1	0
+T03-Data	multiple_51	multiple	0		1	0
+T03-Data	multiple_52	multiple	1		1	0
+T03-Data	multiple_53	multiple	1		1	0
+T03-Data	multiple_54	multiple	1		1	0
+T03-Data	multiple_55	multiple	1		1	0
+T03-Data	multiple_56	multiple	1		1	0
+T03-Data	multiple_57	multiple	1		1	0
+T03-Data	multiple_58	multiple	0		1	0
+T03-Data	multiple_59	multiple	1		1	0
+T03-Data	multiple_60	multiple	1		1	0
+T03-Data	multiple_61	multiple	1		1	0
+T03-Data	multiple_62	multiple	1		1	0
+T03-Data	multiple_63	multiple	1		1	0
+T03-Data	multiple_64	multiple	0		1	0
+T03-Data	multiple_65	multiple	1		1	0
+T03-Data	multiple_66	multiple	1		1	0
+T03-Data	multiple_67	multiple	1		1	0
+T03-Data	multiple_68	multiple	1		1	0
+T03-Data	multiple_69	multiple	1		1	0
+T03-Data	multiple_70	multiple	1		1	0
+T03-Data	multiple_71	multiple	1		1	0
+T03-Data	multiple_72	multiple	1		1	0
+T03-Data	multiple_73	multiple	0		0	0
+T03-Data	multiple_74	multiple	1		1	0
+T03-Data	multiple_75	multiple	1		1	0
+T03-Data	multiple_76	multiple	0		0	0
+T03-Data	multiple_77	multiple	1		1	0
+T03-Data	multiple_78	multiple	1		1	0
+T03-Data	multiple_79	multiple	1		1	0
+T03-Data	multiple_80	multiple	1		1	0
+T03-Data	multiple_81	multiple	1		1	0
+T03-Data	multiple_82	multiple	1		1	0
+T03-Data	multiple_83	multiple	1		1	0
+T03-Data	multiple_84	multiple	1		1	0
+T03-Data	multiple_85	multiple	1		1	0
+T03-Data	multiple_86	multiple	1		1	0
+T03-Data	multiple_87	multiple	1		1	0
+T03-Data	multiple_88	multiple	1		1	0
+T03-Data	multiple_89	multiple	1		1	0
+T03-Data	multiple_90	multiple	1		1	0
+T03-Data	multiple_91	multiple	1		1	0
+T03-Data	multiple_92	multiple	1		1	0
+T03-Data	multiple_93	multiple	0		1	0
+T03-Data	multiple_94	multiple	1		1	0
+T03-Data	multiple_95	multiple	1		1	0
+T03-Data	multiple_96	multiple	1		1	0
+T03-Data	multiple_97	multiple	1		1	0
+T03-Data	multiple_98	multiple	1		1	0
+T03-Data	multiple_99	multiple	1		1	0
+T03-Data	multiple_100	multiple	1		1	0
+T03-Data	multiple_101	multiple	1		1	0
+T03-Data	multiple_102	multiple	1		1	0
+T03-Data	multiple_103	multiple	1		1	0
+T03-Data	multiple_104	multiple	1		1	0
+T03-Data	multiple_105	multiple	1		1	0
+T03-Data	multiple_106	multiple	1		1	0
+T03-Data	multiple_107	multiple	1		1	0
+T03-Data	multiple_108	multiple	1		1	0
+T03-Data	multiple_109	multiple	0		1	0
+T03-Data	multiple_110	multiple	1		1	0
+T03-Data	multiple_111	multiple	0		0	0
+T03-Data	multiple_112	multiple	1		1	0
+T03-Data	multiple_113	multiple	1		1	0
+T03-Data	multiple_114	multiple	1		1	0
+T03-Data	multiple_115	multiple	1		1	0
+T03-Data	multiple_116	multiple	1		1	0
+T03-Data	multiple_117	multiple	1		1	0
+T03-Data	multiple_118	multiple	1		1	0
+T03-Data	multiple_119	multiple	1		1	0
+T03-Data	multiple_120	multiple	1		1	0
+T03-Data	multiple_121	multiple	1		1	0
+T03-Data	multiple_122	multiple	1		1	0
+T03-Data	multiple_123	multiple	1		1	0
+T03-Data	multiple_124	multiple	0		0	0
+T03-Data	multiple_125	multiple	1		1	0
+T03-Data	multiple_126	multiple	1		1	0
+T03-Data	multiple_127	multiple	1		1	0
+T03-Data	multiple_128	multiple	1		1	0
+T03-Data	multiple_129	multiple	1		1	0
+T03-Data	multiple_130	multiple	1		1	0
+T03-Data	multiple_131	multiple	1		1	0
+T03-Data	multiple_132	multiple	0		1	0
+T03-Data	multiple_133	multiple	0		1	0
+T03-Data	multiple_134	multiple	1		1	0
+T03-Data	multiple_135	multiple	1		1	0
+T03-Data	multiple_136	multiple	0		1	0
+T03-Data	multiple_137	multiple	1		1	0
+T03-Data	multiple_138	multiple	1		1	0
+T03-Data	multiple_139	multiple	1		1	0
+T03-Data	multiple_140	multiple	1		1	0
+T03-Data	multiple_141	multiple	1		1	0
+T03-Data	multiple_142	multiple	1		1	0
+T03-Data	multiple_143	multiple	1		1	0
+T03-Data	multiple_144	multiple	1		1	0
+T03-Data	multiple_145	multiple	1		1	0
+T03-Data	multiple_146	multiple	1		1	0
+T03-Data	multiple_147	multiple	1		1	0
+T03-Data	multiple_148	multiple	1		1	0
+T03-Data	multiple_149	multiple	1		1	0
+T03-Data	multiple_150	multiple	1		1	0
+T03-Data	multiple_151	multiple	1		1	0
+T03-Data	multiple_152	multiple	1		1	0
+T03-Data	multiple_153	multiple	1		1	0
+T03-Data	multiple_154	multiple	0		0	0
+T03-Data	multiple_155	multiple	1		1	0
+T03-Data	multiple_156	multiple	1		1	0
+T03-Data	multiple_157	multiple	1		1	0
+T03-Data	multiple_158	multiple	1		1	0
+T03-Data	multiple_159	multiple	1		1	0
+T03-Data	multiple_160	multiple	1		1	0
+T03-Data	multiple_161	multiple	1		1	0
+T03-Data	multiple_162	multiple	1		1	0
+T03-Data	multiple_163	multiple	1		1	0
+T03-Data	multiple_164	multiple	1		1	0
+T03-Data	multiple_165	multiple	1		1	0
+T03-Data	multiple_166	multiple	1		1	0
+T03-Data	multiple_167	multiple	1		1	0
+T03-Data	multiple_168	multiple	1		1	0
+T03-Data	multiple_169	multiple	0		1	0
+T03-Data	multiple_170	multiple	1		1	0
+T03-Data	multiple_171	multiple	1		1	0
+T03-Data	multiple_172	multiple	1		1	0
+T03-Data	multiple_173	multiple	1		1	0
+T03-Data	multiple_174	multiple	1		1	0
+T03-Data	multiple_175	multiple	1		1	0
+T03-Data	multiple_176	multiple	1		1	0
+T03-Data	multiple_177	multiple	1		1	0
+T03-Data	multiple_178	multiple	1		1	0
+T03-Data	multiple_179	multiple	0		0	0
+T03-Data	multiple_180	multiple	1		1	0
+T03-Data	multiple_181	multiple	1		1	0
+T03-Data	multiple_182	multiple	1		1	0
+T03-Data	multiple_183	multiple	1		1	0
+T03-Data	multiple_184	multiple	1		1	0
+T03-Data	multiple_185	multiple	1		1	0
+T03-Data	multiple_186	multiple	1		1	0
+T03-Data	multiple_187	multiple	1		1	0
+T03-Data	multiple_188	multiple	1		1	0
+T03-Data	multiple_189	multiple	1		1	0
+T03-Data	multiple_190	multiple	0		1	0
+T03-Data	multiple_191	multiple	1		1	0
+T03-Data	multiple_192	multiple	1		1	0
+T03-Data	multiple_193	multiple	1		1	0
+T03-Data	multiple_194	multiple	1		1	0
+T03-Data	multiple_195	multiple	1		1	0
+T03-Data	multiple_196	multiple	0		1	0
+T03-Data	multiple_197	multiple	1		1	0
+T03-Data	multiple_198	multiple	1		1	0
+T03-Data	multiple_199	multiple	1		1	0

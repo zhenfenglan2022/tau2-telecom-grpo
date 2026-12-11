@@ -1,0 +1,3152 @@
+{
+  "SL-001": {
+    "group": "A0",
+    "display": 272,
+    "raw": 42,
+    "uuid": "9f9cbbea-cebc-4776-9042-0fe1b887f470",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-002": {
+    "group": "A",
+    "display": 99,
+    "raw": 130,
+    "uuid": "92a1d32f-2283-47a7-90d6-4bac2d358896",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-003": {
+    "group": "A0",
+    "display": 115,
+    "raw": 138,
+    "uuid": "665e75dd-2abe-4caf-b28a-b7551ef7d8a9",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-004": {
+    "group": "A0",
+    "display": 186,
+    "raw": 102,
+    "uuid": "11e4ab98-d45a-4cef-bcdc-3dc65a639621",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-005": {
+    "group": "B",
+    "display": 164,
+    "raw": 182,
+    "uuid": "f92e7107-b80a-4794-9fdb-ef5771bac63c",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-006": {
+    "group": "A0",
+    "display": 165,
+    "raw": 222,
+    "uuid": "06cc6fda-34d0-4037-a804-466240f4f15b",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-007": {
+    "group": "B",
+    "display": 139,
+    "raw": 135,
+    "uuid": "aedb84be-978c-4c0b-a7d9-8f0963249836",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-008": {
+    "group": "B",
+    "display": 185,
+    "raw": 62,
+    "uuid": "93501c58-a61d-4ffc-98f5-e1f905090778",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-009": {
+    "group": "A",
+    "display": 94,
+    "raw": 252,
+    "uuid": "ddafcd9d-d0da-4a6b-ae30-f5ea8ca758bb",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-010": {
+    "group": "A0",
+    "display": 308,
+    "raw": 201,
+    "uuid": "cc14c149-33b5-45bf-acbb-ac54c21ceead",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-011": {
+    "group": "A0",
+    "display": 39,
+    "raw": 284,
+    "uuid": "5f5e5baa-94ab-42be-8af9-00e638cfc6e3",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-012": {
+    "group": "A",
+    "display": 284,
+    "raw": 198,
+    "uuid": "3ad9f81e-0e95-4ddb-984f-c33473a37be6",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-013": {
+    "group": "A0",
+    "display": 251,
+    "raw": 154,
+    "uuid": "946772e3-b393-4b6d-9e28-871d559f2a5d",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-014": {
+    "group": "B",
+    "display": 101,
+    "raw": 212,
+    "uuid": "e3186c50-21d1-4129-b9f8-ee17315c9523",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-015": {
+    "group": "A",
+    "display": 105,
+    "raw": 57,
+    "uuid": "677387ea-04fa-493f-8abe-f0546ff44e29",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-016": {
+    "group": "B",
+    "display": 138,
+    "raw": 95,
+    "uuid": "e7984462-6862-4bc1-b276-69470c05a023",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-017": {
+    "group": "A",
+    "display": 169,
+    "raw": 60,
+    "uuid": "f07e40e2-1366-45f4-8404-05cdac5e4619",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-018": {
+    "group": "B",
+    "display": 190,
+    "raw": 263,
+    "uuid": "848f0ad6-47dd-443c-8a3c-3044b6ceb166",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-019": {
+    "group": "A0",
+    "display": 157,
+    "raw": 219,
+    "uuid": "a756541f-492c-4919-81ea-a434eec933f8",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-020": {
+    "group": "B",
+    "display": 156,
+    "raw": 178,
+    "uuid": "132d114f-5587-42d4-a1d6-fd42a2dd4e7e",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-021": {
+    "group": "A",
+    "display": 142,
+    "raw": 258,
+    "uuid": "b4715ef1-814b-44dd-b0fd-939b1e3a7845",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-022": {
+    "group": "A",
+    "display": 171,
+    "raw": 141,
+    "uuid": "aebe6fd7-5189-4cd4-9584-e638173c147b",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-023": {
+    "group": "A",
+    "display": 144,
+    "raw": 15,
+    "uuid": "a24f500a-8006-44c5-b14a-6e44ea0ed6af",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-024": {
+    "group": "B",
+    "display": 144,
+    "raw": 5,
+    "uuid": "237681a6-7957-414d-a8b0-90e872ef39fe",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-025": {
+    "group": "A0",
+    "display": 142,
+    "raw": 256,
+    "uuid": "518f3044-39cd-491d-b2a4-efc6e1923bf1",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-026": {
+    "group": "B",
+    "display": 72,
+    "raw": 13,
+    "uuid": "28aff2f9-c49a-454a-95d2-e056ca1a5ad2",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-027": {
+    "group": "A0",
+    "display": 298,
+    "raw": 120,
+    "uuid": "9e127834-8bc7-4543-90cd-8961cb81a4b7",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-028": {
+    "group": "A",
+    "display": 138,
+    "raw": 95,
+    "uuid": "52e99105-cc9d-491e-b441-3625ec13cf67",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-029": {
+    "group": "A0",
+    "display": 146,
+    "raw": 98,
+    "uuid": "4f399e90-22c8-4cfd-aa5f-4f27e48069c3",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-030": {
+    "group": "A",
+    "display": 313,
+    "raw": 81,
+    "uuid": "83e122cc-8249-4d1a-8bb6-235144f9e3b5",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-031": {
+    "group": "B",
+    "display": 99,
+    "raw": 132,
+    "uuid": "45bd5715-0802-4402-90ec-9d26e8ecaaa2",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-032": {
+    "group": "A",
+    "display": 76,
+    "raw": 167,
+    "uuid": "276e8713-ec0a-496b-9979-b9204051827e",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-033": {
+    "group": "A",
+    "display": 160,
+    "raw": 32,
+    "uuid": "f6d74fe7-cd80-41fb-8ed9-9207fcd7007b",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-034": {
+    "group": "A",
+    "display": 147,
+    "raw": 139,
+    "uuid": "92f6bd25-ac2d-4a85-94bd-1effb53104ac",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-035": {
+    "group": "A0",
+    "display": 250,
+    "raw": 113,
+    "uuid": "875be094-c901-4bd1-b455-599e461788b2",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-036": {
+    "group": "A0",
+    "display": 190,
+    "raw": 265,
+    "uuid": "9017c5de-b482-4280-b6c7-9ef4c63cf925",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-037": {
+    "group": "A",
+    "display": 100,
+    "raw": 171,
+    "uuid": "292b8e81-f837-4843-b1ee-750269a687fb",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-038": {
+    "group": "A0",
+    "display": 152,
+    "raw": 24,
+    "uuid": "e01d69f4-16da-4bf9-b917-123192ae1c6f",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-039": {
+    "group": "A",
+    "display": 308,
+    "raw": 201,
+    "uuid": "936ce1eb-b2d6-4f60-8c59-a60373814307",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-040": {
+    "group": "A0",
+    "display": 187,
+    "raw": 142,
+    "uuid": "41b942cf-87d2-4bf8-892e-fa7b8ae20042",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-041": {
+    "group": "A0",
+    "display": 112,
+    "raw": 12,
+    "uuid": "2371c84a-aeac-4543-9d87-fda69380c85b",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-042": {
+    "group": "A",
+    "display": 261,
+    "raw": 232,
+    "uuid": "53cb095b-2ab1-42f6-95ff-8f00505b2113",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-043": {
+    "group": "A0",
+    "display": 311,
+    "raw": 319,
+    "uuid": "0bba8df1-1c07-44a9-8395-db2dc03bcabc",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-044": {
+    "group": "A",
+    "display": 190,
+    "raw": 263,
+    "uuid": "e66f4cf7-aea9-429c-97d4-5415e95cce40",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-045": {
+    "group": "A0",
+    "display": 140,
+    "raw": 177,
+    "uuid": "110e525c-f06e-4843-b675-86e7fba133a0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-046": {
+    "group": "A0",
+    "display": 164,
+    "raw": 181,
+    "uuid": "113817be-c6d9-42cd-b004-c1e9144db40c",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-047": {
+    "group": "B",
+    "display": 162,
+    "raw": 101,
+    "uuid": "25c3c92a-c156-4c58-a035-120742cb812f",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-048": {
+    "group": "A",
+    "display": 107,
+    "raw": 131,
+    "uuid": "41fe3700-9b76-49de-9363-fa5f01da8fd8",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-049": {
+    "group": "A0",
+    "display": 177,
+    "raw": 63,
+    "uuid": "f4d0775f-6637-4b6f-aac2-7d0e507a8446",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-050": {
+    "group": "A0",
+    "display": 182,
+    "raw": 261,
+    "uuid": "c3018946-9d01-4de1-ba65-a944d4b7709d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-051": {
+    "group": "A",
+    "display": 255,
+    "raw": 312,
+    "uuid": "63540153-6c0d-4fce-8095-e57af546e2a8",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-052": {
+    "group": "B",
+    "display": 130,
+    "raw": 99,
+    "uuid": "ebc11617-398d-4dbf-9a00-13e5ffcc12f0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-053": {
+    "group": "B",
+    "display": 97,
+    "raw": 45,
+    "uuid": "fbf0c835-b91c-4f69-907d-283c322249fb",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-054": {
+    "group": "B",
+    "display": 137,
+    "raw": 55,
+    "uuid": "953ac5c5-9377-4ebb-bd59-85746b162bf3",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-055": {
+    "group": "B",
+    "display": 78,
+    "raw": 248,
+    "uuid": "260e05e6-243d-441f-9a3a-b73ab159212d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-056": {
+    "group": "A",
+    "display": 182,
+    "raw": 261,
+    "uuid": "4eb936a5-6282-4ed0-ab10-ca06afbdd739",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-057": {
+    "group": "A0",
+    "display": 143,
+    "raw": 299,
+    "uuid": "38517bc3-8d40-4263-980d-7a5c61d34e78",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-058": {
+    "group": "A",
+    "display": 311,
+    "raw": 318,
+    "uuid": "0c52f605-daa2-4ec2-a783-61349c78a5ad",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-059": {
+    "group": "B",
+    "display": 172,
+    "raw": 180,
+    "uuid": "93260136-c61b-4c86-960a-7d0c82be3885",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-060": {
+    "group": "B",
+    "display": 150,
+    "raw": 258,
+    "uuid": "c401a692-df5c-40c2-b701-c220613ae1e1",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-061": {
+    "group": "A0",
+    "display": 107,
+    "raw": 133,
+    "uuid": "8da294f7-2492-4849-a25a-7df6953fc2a6",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-062": {
+    "group": "A0",
+    "display": 167,
+    "raw": 302,
+    "uuid": "c07ad84e-4997-414d-bf2e-d2e265f46ac0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-063": {
+    "group": "B",
+    "display": 136,
+    "raw": 0,
+    "uuid": "7a5748cd-2b13-49cb-bf1a-81cd2901e88d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-064": {
+    "group": "A0",
+    "display": 203,
+    "raw": 147,
+    "uuid": "137e1119-c66e-4ece-b992-479770c92b1d",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-065": {
+    "group": "A0",
+    "display": 47,
+    "raw": 287,
+    "uuid": "87e90fcf-105d-4bf6-9e35-66d961b5917c",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-066": {
+    "group": "A0",
+    "display": 173,
+    "raw": 220,
+    "uuid": "bd4d5eb9-6647-4f42-8a77-1b6ffe14605c",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-067": {
+    "group": "A0",
+    "display": 72,
+    "raw": 11,
+    "uuid": "c350b8f0-6644-4ebf-b90e-d38d57c5fc32",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-068": {
+    "group": "B",
+    "display": 159,
+    "raw": 299,
+    "uuid": "c7acd40b-ad80-4e11-b5cb-8e7dfc40e053",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-069": {
+    "group": "A",
+    "display": 271,
+    "raw": 314,
+    "uuid": "cf37beff-8ced-45b2-86d2-bc3aaab15e5d",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-070": {
+    "group": "B",
+    "display": 146,
+    "raw": 98,
+    "uuid": "16baf2e9-b27f-45af-8769-ccdbd96e97eb",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-071": {
+    "group": "A0",
+    "display": 163,
+    "raw": 143,
+    "uuid": "37761bb5-16c3-4dc3-bcdb-fcd51ffb1e2c",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-072": {
+    "group": "B",
+    "display": 169,
+    "raw": 60,
+    "uuid": "ca76c2e0-d93d-42fa-a41a-69fbbde65402",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-073": {
+    "group": "A0",
+    "display": 79,
+    "raw": 288,
+    "uuid": "7d049ca4-7889-413b-ada8-590f3dac15b2",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-074": {
+    "group": "B",
+    "display": 110,
+    "raw": 253,
+    "uuid": "df1ead98-5ecc-4201-9c2a-3d256cf82d18",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-075": {
+    "group": "A0",
+    "display": 109,
+    "raw": 211,
+    "uuid": "d7da3d55-7930-4925-a306-bc432ebe14b5",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-076": {
+    "group": "A0",
+    "display": 176,
+    "raw": 5,
+    "uuid": "02d6fe8d-2af7-4c71-87ae-e6b1503913d0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-077": {
+    "group": "A",
+    "display": 39,
+    "raw": 284,
+    "uuid": "a1eab91a-04c0-4ea1-ab35-4efa5b66b597",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-078": {
+    "group": "A",
+    "display": 141,
+    "raw": 217,
+    "uuid": "2fbe3111-8a68-4b71-a568-de8617c36eb0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-079": {
+    "group": "B",
+    "display": 106,
+    "raw": 92,
+    "uuid": "21a79c3c-2bc3-4b6d-8729-6389941d2428",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-080": {
+    "group": "A0",
+    "display": 189,
+    "raw": 223,
+    "uuid": "a9520ea5-8fe1-4c50-ac07-814966261009",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-081": {
+    "group": "A",
+    "display": 140,
+    "raw": 175,
+    "uuid": "f6c6dc04-17b6-4891-858a-d79f91adde5d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-082": {
+    "group": "A",
+    "display": 37,
+    "raw": 206,
+    "uuid": "214c7b46-848b-497d-b1d7-23b2c73b1804",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-083": {
+    "group": "A0",
+    "display": 101,
+    "raw": 212,
+    "uuid": "4999ee6a-9a48-471c-a00a-4cf2b8f3c421",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-084": {
+    "group": "A0",
+    "display": 77,
+    "raw": 207,
+    "uuid": "d0341094-dd40-4061-90e7-0ed32c793cca",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-085": {
+    "group": "B",
+    "display": 140,
+    "raw": 176,
+    "uuid": "720e4dce-bbfc-4b1e-bab7-f6be651123aa",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-086": {
+    "group": "A",
+    "display": 156,
+    "raw": 180,
+    "uuid": "b2ba68c9-47b8-425f-9b48-9f3b3ad6caac",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-087": {
+    "group": "A",
+    "display": 180,
+    "raw": 182,
+    "uuid": "9b844e0a-aa3d-4cd4-ba77-7991b656aba3",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-088": {
+    "group": "A",
+    "display": 109,
+    "raw": 213,
+    "uuid": "42ef167f-1493-4566-9d45-a82b80e63394",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-089": {
+    "group": "A",
+    "display": 135,
+    "raw": 297,
+    "uuid": "5c774db4-a371-4f4a-bc50-fe524d196687",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-090": {
+    "group": "A",
+    "display": 79,
+    "raw": 288,
+    "uuid": "74c62374-fb2d-48db-a99e-289bf9c3df87",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-091": {
+    "group": "A0",
+    "display": 139,
+    "raw": 134,
+    "uuid": "57da5fc3-8174-452a-b5b6-b3c233a8d961",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-092": {
+    "group": "A0",
+    "display": 184,
+    "raw": 20,
+    "uuid": "6af75820-911b-40e7-9bcc-661b21f615cb",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-093": {
+    "group": "A0",
+    "display": 159,
+    "raw": 298,
+    "uuid": "490b439d-6baa-46ff-ab7e-47c5e3ef8183",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-094": {
+    "group": "A0",
+    "display": 172,
+    "raw": 180,
+    "uuid": "1fc31d21-d4c1-4152-8116-21848e1a0bc2",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-095": {
+    "group": "A0",
+    "display": 181,
+    "raw": 221,
+    "uuid": "152c1cd2-a920-4c7c-bf8c-70ac194d6d63",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-096": {
+    "group": "B",
+    "display": 74,
+    "raw": 89,
+    "uuid": "45cf6f7b-71b5-4e8b-9fb2-41eab97dc2c5",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-097": {
+    "group": "A",
+    "display": 159,
+    "raw": 299,
+    "uuid": "d83e0dd7-927a-4a87-a447-a7681b45fdc3",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-098": {
+    "group": "A0",
+    "display": 160,
+    "raw": 28,
+    "uuid": "dedc5498-ff2a-4ec8-9182-6d0126a7f170",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-099": {
+    "group": "A",
+    "display": 101,
+    "raw": 211,
+    "uuid": "2b9aa327-d33b-4b40-9dd0-04891ea81528",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-100": {
+    "group": "A0",
+    "display": 32,
+    "raw": 30,
+    "uuid": "e714228b-c212-4a4c-a8d4-e6d782d109a7",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-101": {
+    "group": "A0",
+    "display": 147,
+    "raw": 139,
+    "uuid": "96dba699-01a8-4037-b6b0-d1b924bf822e",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-102": {
+    "group": "A0",
+    "display": 75,
+    "raw": 126,
+    "uuid": "3e9616ce-7be0-4f67-9cd1-10bf59d009a6",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-103": {
+    "group": "A0",
+    "display": 103,
+    "raw": 291,
+    "uuid": "c011badb-6192-4ce0-8af8-1286b0ebb1a6",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-104": {
+    "group": "A",
+    "display": 155,
+    "raw": 138,
+    "uuid": "4852efc7-e32c-4c8c-b740-f48a3b9dd61c",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-105": {
+    "group": "A0",
+    "display": 316,
+    "raw": 202,
+    "uuid": "3d34287b-351b-4c19-8679-e7432c571d16",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-106": {
+    "group": "B",
+    "display": 128,
+    "raw": 12,
+    "uuid": "8cc4188a-f841-4563-8c21-093ff9c76ed4",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-107": {
+    "group": "A0",
+    "display": 98,
+    "raw": 91,
+    "uuid": "13516b33-26f5-4804-808f-a6790320ab67",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-108": {
+    "group": "A",
+    "display": 163,
+    "raw": 140,
+    "uuid": "98a98bb9-72fd-4c07-8b13-6823455e1237",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-109": {
+    "group": "A",
+    "display": 309,
+    "raw": 242,
+    "uuid": "545d6dd6-4319-4fd4-a401-fe7ef58c513a",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-110": {
+    "group": "A",
+    "display": 132,
+    "raw": 177,
+    "uuid": "dfba4001-91aa-4840-ab75-56bd5e7b1b59",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-111": {
+    "group": "B",
+    "display": 131,
+    "raw": 137,
+    "uuid": "012a4b4e-ab2b-4274-b9dc-41b5b876ddf1",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-112": {
+    "group": "A",
+    "display": 164,
+    "raw": 181,
+    "uuid": "34aab60a-643c-4af7-ade5-37c309447d83",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-113": {
+    "group": "A0",
+    "display": 269,
+    "raw": 233,
+    "uuid": "f5b8faec-d8fb-4ee5-bfcf-6355f2686859",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-114": {
+    "group": "A0",
+    "display": 155,
+    "raw": 137,
+    "uuid": "e1eb8b36-f985-46bf-b633-81f1b2c500ae",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-115": {
+    "group": "B",
+    "display": 180,
+    "raw": 181,
+    "uuid": "66db7c85-9e80-48de-ac48-2d2d0b02e166",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-116": {
+    "group": "B",
+    "display": 70,
+    "raw": 250,
+    "uuid": "1c905b74-22bd-4640-b677-8be3f076b29e",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-117": {
+    "group": "B",
+    "display": 175,
+    "raw": 301,
+    "uuid": "8a9e5f21-09cc-4ea4-adaa-a5472c7a8be1",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-118": {
+    "group": "A0",
+    "display": 76,
+    "raw": 166,
+    "uuid": "8b048310-1c93-4268-8c15-8469d21d2230",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-119": {
+    "group": "A0",
+    "display": 110,
+    "raw": 252,
+    "uuid": "f1c8d7df-5e13-48e1-a7bf-e9e75ded3520",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-120": {
+    "group": "B",
+    "display": 115,
+    "raw": 134,
+    "uuid": "a40a5313-65d5-4ada-b5ab-8153ca7c0c62",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-121": {
+    "group": "B",
+    "display": 163,
+    "raw": 140,
+    "uuid": "b8b57e56-fc6d-4ce6-9c54-3028cc2ccd21",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-122": {
+    "group": "B",
+    "display": 113,
+    "raw": 56,
+    "uuid": "43bfcdb9-b287-4f5a-b36d-8816ad6dc2e0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-123": {
+    "group": "A",
+    "display": 276,
+    "raw": 195,
+    "uuid": "4baa2009-9bf2-48f3-b1f4-c782b8511fa6",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-124": {
+    "group": "A0",
+    "display": 104,
+    "raw": 7,
+    "uuid": "276b85cc-d3ce-416f-8023-002d2bbe0f36",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-125": {
+    "group": "B",
+    "display": 77,
+    "raw": 207,
+    "uuid": "0a6fda48-7929-43f2-a60e-9f6b5249d745",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-126": {
+    "group": "A",
+    "display": 188,
+    "raw": 183,
+    "uuid": "83a0302b-4256-4ca0-a932-3a62d48e9e16",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-127": {
+    "group": "A0",
+    "display": 197,
+    "raw": 226,
+    "uuid": "acbb5756-dffb-40d0-8606-2486960557ba",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-128": {
+    "group": "A",
+    "display": 74,
+    "raw": 88,
+    "uuid": "5454276b-5f06-4772-9bea-b4c8154e9d6e",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-129": {
+    "group": "B",
+    "display": 191,
+    "raw": 303,
+    "uuid": "93529133-a62d-4a5e-84d7-572307174b37",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-130": {
+    "group": "B",
+    "display": 142,
+    "raw": 257,
+    "uuid": "4281ed9c-35f4-4eab-86c1-c19c6da9023c",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-131": {
+    "group": "A",
+    "display": 114,
+    "raw": 94,
+    "uuid": "7aa2c9cd-01fd-4203-81a7-fa2fcefe41fc",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-132": {
+    "group": "B",
+    "display": 170,
+    "raw": 100,
+    "uuid": "8633e4e0-85c1-480a-8866-9d96d8cbdd2e",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-133": {
+    "group": "B",
+    "display": 184,
+    "raw": 1,
+    "uuid": "22491175-c7b2-4cce-b39d-32e7509eb8e4",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-134": {
+    "group": "B",
+    "display": 176,
+    "raw": 2,
+    "uuid": "9d133890-de4e-4eb3-b889-0e7665480260",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-135": {
+    "group": "B",
+    "display": 73,
+    "raw": 37,
+    "uuid": "8dff1e9d-0835-4845-80ad-c503a05f0db5",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-136": {
+    "group": "A0",
+    "display": 48,
+    "raw": 31,
+    "uuid": "3d21c9df-de72-4dd3-9d57-5b0ee1b64f98",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-137": {
+    "group": "B",
+    "display": 109,
+    "raw": 214,
+    "uuid": "569ea95a-4f64-4a19-a390-e8fe03ea6936",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-138": {
+    "group": "B",
+    "display": 183,
+    "raw": 302,
+    "uuid": "a53cf54e-c645-47ea-b9f5-b5e9537df8d9",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-139": {
+    "group": "A",
+    "display": 56,
+    "raw": 31,
+    "uuid": "79669259-8c5c-4536-a036-7fac31d89880",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-140": {
+    "group": "A0",
+    "display": 183,
+    "raw": 301,
+    "uuid": "eb635a04-403a-4577-bafd-b9d1d7a0eccf",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-141": {
+    "group": "A0",
+    "display": 273,
+    "raw": 75,
+    "uuid": "cbc97a16-2adc-4c51-8012-cfcebde22edc",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-142": {
+    "group": "B",
+    "display": 96,
+    "raw": 3,
+    "uuid": "53748bbc-2841-4104-9163-4c250b06f3ca",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-143": {
+    "group": "B",
+    "display": 75,
+    "raw": 128,
+    "uuid": "78005a45-de7f-48bf-b2f9-9371c248c69a",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-144": {
+    "group": "A",
+    "display": 172,
+    "raw": 179,
+    "uuid": "b22e2464-48d2-42d7-aab4-74da67a0a758",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-145": {
+    "group": "A",
+    "display": 143,
+    "raw": 296,
+    "uuid": "b67aa892-ea8c-4905-8037-0655e23642f3",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-146": {
+    "group": "A0",
+    "display": 102,
+    "raw": 251,
+    "uuid": "530e62cb-f742-4fce-a9f7-619d7ad8122a",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-147": {
+    "group": "A",
+    "display": 110,
+    "raw": 253,
+    "uuid": "1d72deae-f64e-44a5-88ed-069e02094f49",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-148": {
+    "group": "B",
+    "display": 181,
+    "raw": 222,
+    "uuid": "e70bfaab-1852-404d-aed0-57ec465191cc",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-149": {
+    "group": "A0",
+    "display": 49,
+    "raw": 51,
+    "uuid": "5539884a-e111-4bd5-838b-f9adccb3019c",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-150": {
+    "group": "A0",
+    "display": 319,
+    "raw": 318,
+    "uuid": "0bac172e-7117-4dc9-9f17-aa1544c77744",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-151": {
+    "group": "B",
+    "display": 145,
+    "raw": 58,
+    "uuid": "c401ed17-e5f2-4501-ba5b-24ecbe4cbe54",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-152": {
+    "group": "A",
+    "display": 130,
+    "raw": 97,
+    "uuid": "e7958970-7f31-4553-a3c0-b79588e42a74",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-153": {
+    "group": "B",
+    "display": 100,
+    "raw": 170,
+    "uuid": "fa5a531c-a2ea-46f3-930f-e661f807e4bc",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-154": {
+    "group": "B",
+    "display": 173,
+    "raw": 221,
+    "uuid": "5719313a-a625-4da3-bfe2-e7910ee956e6",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-155": {
+    "group": "A",
+    "display": 318,
+    "raw": 282,
+    "uuid": "41ff094f-e9e9-4e1a-ad70-5c720e9e2e70",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-156": {
+    "group": "A0",
+    "display": 154,
+    "raw": 99,
+    "uuid": "8fc392cd-0e96-4582-91f3-c157e4b151da",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-157": {
+    "group": "B",
+    "display": 135,
+    "raw": 293,
+    "uuid": "bb80ed17-bb72-4b66-8c7f-4ce150449ae7",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-158": {
+    "group": "A0",
+    "display": 158,
+    "raw": 259,
+    "uuid": "e9056a47-2912-4d9a-9746-bab3eb344202",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-159": {
+    "group": "A0",
+    "display": 305,
+    "raw": 81,
+    "uuid": "82569aa4-58a5-462e-b183-647e6ea632de",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-160": {
+    "group": "A0",
+    "display": 74,
+    "raw": 88,
+    "uuid": "d07139d7-9078-4bf4-858f-969eefee3c40",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-161": {
+    "group": "A",
+    "display": 58,
+    "raw": 89,
+    "uuid": "8d94a6d0-0dad-401c-9e8e-b1be69dcaa83",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-162": {
+    "group": "A0",
+    "display": 108,
+    "raw": 172,
+    "uuid": "0d854c51-8198-4886-9841-592a0797e02d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-163": {
+    "group": "A",
+    "display": 173,
+    "raw": 221,
+    "uuid": "39fd0a68-7614-4989-b2b2-8c5410084a51",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-164": {
+    "group": "B",
+    "display": 159,
+    "raw": 299,
+    "uuid": "c7acd40b-ad80-4e11-b5cb-8e7dfc40e053",
+    "transfer_no": 1,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-165": {
+    "group": "A",
+    "display": 305,
+    "raw": 84,
+    "uuid": "8c8d999e-cb85-4da1-a884-a25b658a8ef0",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-166": {
+    "group": "A0",
+    "display": 136,
+    "raw": 6,
+    "uuid": "e0fffbf5-9084-4e50-b953-4c5f563b6caf",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-167": {
+    "group": "A",
+    "display": 183,
+    "raw": 302,
+    "uuid": "af087fbf-2989-4046-b344-78cd1734691f",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-168": {
+    "group": "B",
+    "display": 118,
+    "raw": 254,
+    "uuid": "46c63f6c-657d-4e77-acee-55326630f0aa",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-169": {
+    "group": "B",
+    "display": 158,
+    "raw": 259,
+    "uuid": "3b41abe6-a1a0-4db2-8049-00952ed8c39a",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-170": {
+    "group": "A0",
+    "display": 156,
+    "raw": 178,
+    "uuid": "f9232f13-3de2-4929-a577-035570398b66",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-171": {
+    "group": "A",
+    "display": 145,
+    "raw": 58,
+    "uuid": "d8be43a0-5c3e-404b-b874-d955ccc38c68",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-172": {
+    "group": "A",
+    "display": 97,
+    "raw": 48,
+    "uuid": "a8131b66-ac33-43cd-b19f-3306b9837da4",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-173": {
+    "group": "A0",
+    "display": 150,
+    "raw": 258,
+    "uuid": "256b84cc-0935-4af3-9820-52757651d308",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-174": {
+    "group": "A",
+    "display": 187,
+    "raw": 143,
+    "uuid": "3f7de887-c081-4dc6-81e5-face29eed123",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-175": {
+    "group": "A",
+    "display": 181,
+    "raw": 222,
+    "uuid": "7f68bec5-6c6e-4afa-a0d2-d2f6efaf068f",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-176": {
+    "group": "A",
+    "display": 282,
+    "raw": 117,
+    "uuid": "e3b84d8c-7778-40c9-89f9-44b551c46da2",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-177": {
+    "group": "A",
+    "display": 174,
+    "raw": 260,
+    "uuid": "50d4ac0f-6922-42b9-8901-fee0c09a08a7",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-178": {
+    "group": "B",
+    "display": 108,
+    "raw": 173,
+    "uuid": "eeb9fba6-50e3-4b7b-a373-9169c844c1d9",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-179": {
+    "group": "B",
+    "display": 141,
+    "raw": 215,
+    "uuid": "84611c8b-14cb-4a75-9e76-525cb955d7f0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-180": {
+    "group": "A0",
+    "display": 97,
+    "raw": 48,
+    "uuid": "477b9009-3c16-430b-95f0-4da73dc05601",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-181": {
+    "group": "A",
+    "display": 201,
+    "raw": 67,
+    "uuid": "251e87db-8d38-4adf-b464-187fb3b3e56c",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-182": {
+    "group": "A",
+    "display": 98,
+    "raw": 92,
+    "uuid": "e2f88c5a-3a59-4c19-b08c-7f11673902a0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-183": {
+    "group": "A",
+    "display": 283,
+    "raw": 157,
+    "uuid": "1b5c70dc-6e46-4ed9-814a-5363feafec6b",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-184": {
+    "group": "A0",
+    "display": 153,
+    "raw": 58,
+    "uuid": "618f57a0-fd0c-4a98-8ef9-4dbf06695f7f",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-185": {
+    "group": "B",
+    "display": 152,
+    "raw": 4,
+    "uuid": "db08c773-2e46-4180-90cc-29268ae8814b",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-186": {
+    "group": "B",
+    "display": 151,
+    "raw": 298,
+    "uuid": "330aff07-1546-44a2-ae42-08e98ca51a5f",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-187": {
+    "group": "A",
+    "display": 75,
+    "raw": 126,
+    "uuid": "f4eca6c9-e7b2-4cf8-9c52-4356be8bf8c9",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-188": {
+    "group": "A",
+    "display": 106,
+    "raw": 93,
+    "uuid": "79277ff2-7ba1-4378-b7b2-2e029794a939",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-189": {
+    "group": "A0",
+    "display": 315,
+    "raw": 161,
+    "uuid": "c10402a0-fb7e-4d72-b48c-6434968eccec",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-190": {
+    "group": "B",
+    "display": 102,
+    "raw": 251,
+    "uuid": "cc7da7bc-eb52-4195-97da-7816293ddb17",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-191": {
+    "group": "A",
+    "display": 136,
+    "raw": 5,
+    "uuid": "d0c7513e-9ebe-4c41-b9ff-4c9f1c81d357",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-192": {
+    "group": "A",
+    "display": 103,
+    "raw": 292,
+    "uuid": "90393008-841d-40fe-a6fe-f11fc427519d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-193": {
+    "group": "A",
+    "display": 139,
+    "raw": 136,
+    "uuid": "dd240c61-078d-45fb-9523-fa0260005829",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-194": {
+    "group": "A0",
+    "display": 312,
+    "raw": 47,
+    "uuid": "1f906f82-dfd5-4067-aaff-9f738512eba4",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-195": {
+    "group": "B",
+    "display": 117,
+    "raw": 213,
+    "uuid": "1f3bd00e-60ca-4cc5-8711-c67ed2873480",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-196": {
+    "group": "B",
+    "display": 178,
+    "raw": 102,
+    "uuid": "b371d803-ffc4-4652-b5e8-8a0bc3ade02a",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-197": {
+    "group": "A",
+    "display": 191,
+    "raw": 303,
+    "uuid": "dd96218a-40d6-476f-9b11-503c218b6dc6",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-198": {
+    "group": "A",
+    "display": 65,
+    "raw": 52,
+    "uuid": "d02f28d9-f53a-4239-83e4-ca39b5dedf91",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-199": {
+    "group": "A",
+    "display": 179,
+    "raw": 142,
+    "uuid": "03b4116a-b8b6-47b0-b454-7b278b15ef87",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-200": {
+    "group": "A",
+    "display": 184,
+    "raw": 26,
+    "uuid": "f89f3a29-9f00-4783-8c5d-ddaf116ff14d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-201": {
+    "group": "B",
+    "display": 119,
+    "raw": 294,
+    "uuid": "abe705da-1565-4486-8c31-2474839313a2",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-202": {
+    "group": "A",
+    "display": 303,
+    "raw": 317,
+    "uuid": "1de6d038-3ffd-4cf0-8fa2-675be80e971a",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-203": {
+    "group": "A0",
+    "display": 149,
+    "raw": 218,
+    "uuid": "4e014b8c-2e4d-4afc-8d8a-2c838fd172d8",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-204": {
+    "group": "A0",
+    "display": 170,
+    "raw": 100,
+    "uuid": "4ed97867-11db-4ba3-9f8b-7622412579f8",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-205": {
+    "group": "A0",
+    "display": 106,
+    "raw": 92,
+    "uuid": "581f9106-dc58-424a-84a5-711da1b8066b",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-206": {
+    "group": "A",
+    "display": 265,
+    "raw": 72,
+    "uuid": "12851c0e-559b-4cfb-95c5-ebdf593f39d4",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-207": {
+    "group": "A0",
+    "display": 185,
+    "raw": 62,
+    "uuid": "e4999b5a-3de6-4e8c-88ea-e68881df6bf0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-208": {
+    "group": "A0",
+    "display": 301,
+    "raw": 237,
+    "uuid": "a7e08af2-c834-4a5c-b81d-bbe7bbc0515e",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-209": {
+    "group": "A0",
+    "display": 148,
+    "raw": 179,
+    "uuid": "31704e4c-0d09-48fb-982d-62249fc63579",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-210": {
+    "group": "A",
+    "display": 178,
+    "raw": 101,
+    "uuid": "3b4aad2a-4d17-4fad-bff7-a66999b20e97",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-211": {
+    "group": "B",
+    "display": 167,
+    "raw": 300,
+    "uuid": "9d026b0b-dbac-4aaf-9b01-41d053597b16",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-212": {
+    "group": "B",
+    "display": 157,
+    "raw": 219,
+    "uuid": "dd9d60e8-dabf-463e-9395-5d00a9c6f5d8",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-213": {
+    "group": "A",
+    "display": 157,
+    "raw": 219,
+    "uuid": "f8736c1b-d22f-48f1-b605-63c30b894961",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-214": {
+    "group": "A",
+    "display": 38,
+    "raw": 245,
+    "uuid": "83975a60-956d-4937-a8a2-34337de981f5",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-215": {
+    "group": "A",
+    "display": 146,
+    "raw": 99,
+    "uuid": "ec28e954-790d-4028-af60-1efa8ddcd650",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-216": {
+    "group": "B",
+    "display": 171,
+    "raw": 141,
+    "uuid": "e3c3f744-1013-4c2c-b361-acc8ad4d53a6",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-217": {
+    "group": "B",
+    "display": 161,
+    "raw": 61,
+    "uuid": "deb46a20-0cb2-413c-a6ca-ead2ae8ae62d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-218": {
+    "group": "B",
+    "display": 79,
+    "raw": 287,
+    "uuid": "bae0c5e7-f8b9-4db5-bcf3-9ddc36e5d292",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-219": {
+    "group": "B",
+    "display": 148,
+    "raw": 179,
+    "uuid": "87f24d18-4d59-400d-afe9-4d61bd951132",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-220": {
+    "group": "B",
+    "display": 111,
+    "raw": 291,
+    "uuid": "5e732503-c1e7-4d71-80c6-03e108847f3d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-221": {
+    "group": "A",
+    "display": 119,
+    "raw": 295,
+    "uuid": "b74eaef9-cec6-46e3-9752-e99b9223231c",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-222": {
+    "group": "A0",
+    "display": 144,
+    "raw": 22,
+    "uuid": "ddfb0dea-87d0-41a7-a77c-2b8750262cd0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-223": {
+    "group": "A0",
+    "display": 145,
+    "raw": 57,
+    "uuid": "4a687f15-e48b-4df5-921d-5679b97e4f0d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-224": {
+    "group": "A",
+    "display": 116,
+    "raw": 174,
+    "uuid": "27d355ff-a9ed-4af2-b68f-b9e03657ea29",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-225": {
+    "group": "A0",
+    "display": 166,
+    "raw": 262,
+    "uuid": "41ad2f29-2b76-47fe-9d48-331fe175c2d0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-226": {
+    "group": "A0",
+    "display": 100,
+    "raw": 173,
+    "uuid": "98b42339-026c-4040-a473-ba8bef29f4e4",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-227": {
+    "group": "A0",
+    "display": 169,
+    "raw": 61,
+    "uuid": "3b0705a4-1a3c-418b-a1c7-02c77923b359",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-228": {
+    "group": "A",
+    "display": 120,
+    "raw": 13,
+    "uuid": "f9e97b2e-d47b-45e9-a73c-a312bbe8c5c0",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-229": {
+    "group": "A",
+    "display": 162,
+    "raw": 104,
+    "uuid": "307e4152-da8a-413c-8b68-68b0b46d0b81",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-230": {
+    "group": "B",
+    "display": 295,
+    "raw": 319,
+    "uuid": "b8de516c-ac1b-4d5c-af71-5b16d4edd8d8",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-231": {
+    "group": "A0",
+    "display": 67,
+    "raw": 128,
+    "uuid": "4a3e48e3-e01e-4da9-985d-bfa1c104dbe5",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-232": {
+    "group": "A",
+    "display": 51,
+    "raw": 128,
+    "uuid": "9edb49e9-73fe-4d72-9baa-7128fde479e6",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-233": {
+    "group": "A0",
+    "display": 268,
+    "raw": 197,
+    "uuid": "b0bea41f-f2a7-4007-b805-785acab3b347",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-234": {
+    "group": "A0",
+    "display": 171,
+    "raw": 140,
+    "uuid": "e30ed9c4-eed2-4d9d-add3-1d9e3254facf",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-235": {
+    "group": "B",
+    "display": 177,
+    "raw": 63,
+    "uuid": "8b040fe3-4b63-4b28-b4db-2af76ea3cfe2",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-236": {
+    "group": "A",
+    "display": 115,
+    "raw": 135,
+    "uuid": "777fcd11-bab9-4ed2-ac64-c938174578cd",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-237": {
+    "group": "A0",
+    "display": 178,
+    "raw": 101,
+    "uuid": "fbb78055-a860-4023-84fb-5ab49ecf4920",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-238": {
+    "group": "A",
+    "display": 189,
+    "raw": 223,
+    "uuid": "8bb948c0-b337-4db3-af53-739955fdd187",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-239": {
+    "group": "A",
+    "display": 151,
+    "raw": 298,
+    "uuid": "f0caa674-d462-4016-a477-062a4012010c",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-240": {
+    "group": "B",
+    "display": 155,
+    "raw": 139,
+    "uuid": "18b8a687-202e-4694-81f9-d8f9294bec2d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-241": {
+    "group": "B",
+    "display": 149,
+    "raw": 218,
+    "uuid": "675d96ea-4723-43d8-b98a-91769eb4e870",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-242": {
+    "group": "A",
+    "display": 102,
+    "raw": 251,
+    "uuid": "bef104a6-b70a-41d3-93f3-37aee3b011ed",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-243": {
+    "group": "A0",
+    "display": 314,
+    "raw": 123,
+    "uuid": "c9936512-7a1c-47da-9e02-93c126f96715",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-244": {
+    "group": "B",
+    "display": 107,
+    "raw": 133,
+    "uuid": "ed825922-e2f5-42e5-a87b-4405e3b25bde",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-245": {
+    "group": "A",
+    "display": 78,
+    "raw": 248,
+    "uuid": "560b576b-d7c1-4f3a-8b99-f12cfae58958",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-246": {
+    "group": "B",
+    "display": 98,
+    "raw": 91,
+    "uuid": "0eac7c3c-bf06-48be-bf52-84eb9238f111",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-247": {
+    "group": "A0",
+    "display": 138,
+    "raw": 97,
+    "uuid": "fbd0840f-3067-44fe-af14-a0c1ac3607f2",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-248": {
+    "group": "A",
+    "display": 77,
+    "raw": 208,
+    "uuid": "0cfa612f-2f61-45b7-b04c-6e34ea1ed9fa",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-249": {
+    "group": "A",
+    "display": 185,
+    "raw": 64,
+    "uuid": "76fc2dea-ae07-4404-b5be-d042f15ea4c1",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-250": {
+    "group": "A0",
+    "display": 36,
+    "raw": 164,
+    "uuid": "88ba0689-6ec4-4db3-a185-90248a49d985",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-251": {
+    "group": "A0",
+    "display": 204,
+    "raw": 186,
+    "uuid": "e27b70da-0c40-489c-9f76-28a5f766ac76",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-252": {
+    "group": "A0",
+    "display": 313,
+    "raw": 84,
+    "uuid": "4131ead6-2023-4259-afd0-629d706d4e50",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-253": {
+    "group": "A",
+    "display": 104,
+    "raw": 14,
+    "uuid": "017bc51a-7f40-4e8b-ba15-e8c0df08fa1a",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-254": {
+    "group": "A",
+    "display": 170,
+    "raw": 100,
+    "uuid": "10d61883-6acd-405c-8fbb-81dba4aa18d0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-255": {
+    "group": "B",
+    "display": 104,
+    "raw": 14,
+    "uuid": "7cabc73e-c50c-4ce5-91a9-5899b326cb8a",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-256": {
+    "group": "A",
+    "display": 175,
+    "raw": 301,
+    "uuid": "4615104a-2395-4665-9809-261a5e66f56e",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-257": {
+    "group": "A",
+    "display": 166,
+    "raw": 262,
+    "uuid": "2f1245fa-7294-4041-ab2f-c0888e5655a7",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-258": {
+    "group": "A",
+    "display": 73,
+    "raw": 46,
+    "uuid": "49cabf73-4e65-4000-8e77-0bae1c54e88e",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-259": {
+    "group": "A",
+    "display": 242,
+    "raw": 111,
+    "uuid": "c3698b98-fe32-4515-9c07-cd0f914d0707",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-260": {
+    "group": "A",
+    "display": 299,
+    "raw": 160,
+    "uuid": "64a983c0-495f-4379-b8a6-5c7eb2011f07",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-261": {
+    "group": "A0",
+    "display": 111,
+    "raw": 292,
+    "uuid": "447e210e-ea53-4a80-8f41-39ea0fa0b220",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-262": {
+    "group": "A0",
+    "display": 59,
+    "raw": 130,
+    "uuid": "05da3f88-f6c9-4a6b-8104-e20a02c3bee8",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-263": {
+    "group": "A0",
+    "display": 96,
+    "raw": 8,
+    "uuid": "47881991-f15d-432d-b919-c2656ed8e784",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-264": {
+    "group": "A0",
+    "display": 168,
+    "raw": 14,
+    "uuid": "72cfdfa8-667b-423c-83bd-8ef8e7a998ec",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-265": {
+    "group": "B",
+    "display": 217,
+    "raw": 69,
+    "uuid": "46ed8027-a567-4b57-9197-2e5c8a087f3f",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-266": {
+    "group": "A",
+    "display": 72,
+    "raw": 0,
+    "uuid": "f33fbfca-e453-4227-aad5-9cd773acc144",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-267": {
+    "group": "A0",
+    "display": 99,
+    "raw": 131,
+    "uuid": "1d3cf6ea-4950-4292-b296-97badd376011",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-268": {
+    "group": "A",
+    "display": 176,
+    "raw": 2,
+    "uuid": "001f44d3-9785-4b19-a81f-f9f9ce407d2e",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-269": {
+    "group": "B",
+    "display": 114,
+    "raw": 94,
+    "uuid": "0a200e29-cdd2-4c9e-9eb3-18b7a8b52a80",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-270": {
+    "group": "A",
+    "display": 148,
+    "raw": 176,
+    "uuid": "599c7fe3-ac84-4bd8-9545-6fc44a06aa0a",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-271": {
+    "group": "B",
+    "display": 166,
+    "raw": 261,
+    "uuid": "56eddb70-2a30-429c-b362-5b009aab264e",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-272": {
+    "group": "B",
+    "display": 116,
+    "raw": 175,
+    "uuid": "12e186e5-61f7-4cdf-95a6-56af273e423e",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-273": {
+    "group": "A0",
+    "display": 134,
+    "raw": 255,
+    "uuid": "26ed1a07-396a-4135-8430-c229bd099523",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-274": {
+    "group": "A",
+    "display": 158,
+    "raw": 259,
+    "uuid": "35422f4c-9141-47f6-a20d-52b88832226e",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-275": {
+    "group": "A",
+    "display": 301,
+    "raw": 240,
+    "uuid": "4449cb66-307b-47dd-ae0b-86a9315558f4",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-276": {
+    "group": "B",
+    "display": 76,
+    "raw": 168,
+    "uuid": "11f8e779-a297-4ee5-bbe0-5b914f593473",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-277": {
+    "group": "B",
+    "display": 182,
+    "raw": 262,
+    "uuid": "6494e1d1-1caa-4858-ace7-6111ce00b50f",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-278": {
+    "group": "B",
+    "display": 168,
+    "raw": 6,
+    "uuid": "cf8af7f6-b55c-4043-a032-0777064013e7",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-279": {
+    "group": "A",
+    "display": 96,
+    "raw": 6,
+    "uuid": "3c38e193-0942-4c7d-8e5d-d356e34a0b7d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-280": {
+    "group": "A0",
+    "display": 44,
+    "raw": 165,
+    "uuid": "a91c3eab-f496-4223-a7cc-5dccf6bbaf5a",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-281": {
+    "group": "B",
+    "display": 154,
+    "raw": 97,
+    "uuid": "f12f7c01-90e9-4784-a0ee-3752ae2825e8",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-282": {
+    "group": "A0",
+    "display": 64,
+    "raw": 27,
+    "uuid": "228602a8-f2c1-4fc9-a8dd-c061b787966d",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-283": {
+    "group": "B",
+    "display": 129,
+    "raw": 57,
+    "uuid": "fa3ae3c4-3c87-40ab-9ea5-35b704fb7e6d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-284": {
+    "group": "A0",
+    "display": 78,
+    "raw": 248,
+    "uuid": "e25d5ea2-e9a7-40df-a0da-126e555ca902",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-285": {
+    "group": "B",
+    "display": 153,
+    "raw": 59,
+    "uuid": "46729bf9-8a44-4ef1-a442-e414df1709a0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-286": {
+    "group": "B",
+    "display": 188,
+    "raw": 183,
+    "uuid": "590b1b27-97fe-4328-823b-a3b3318dc5ea",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-287": {
+    "group": "B",
+    "display": 189,
+    "raw": 223,
+    "uuid": "a39777c8-9272-460a-8f86-cb4e86a4068b",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-288": {
+    "group": "A",
+    "display": 46,
+    "raw": 247,
+    "uuid": "ffd5bc94-f8bb-44df-b32f-491b99bb2bd9",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-289": {
+    "group": "A0",
+    "display": 137,
+    "raw": 55,
+    "uuid": "6c69c19d-e7cc-42b9-ba7e-006cbe9b2435",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-290": {
+    "group": "B",
+    "display": 186,
+    "raw": 103,
+    "uuid": "4a1db845-b5d4-49ad-bc33-2d8ff1a68ab9",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-291": {
+    "group": "B",
+    "display": 160,
+    "raw": 8,
+    "uuid": "25b09d75-034e-4166-8a92-7556975e637f",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-292": {
+    "group": "A",
+    "display": 153,
+    "raw": 59,
+    "uuid": "ad7bb1d8-febd-4708-9968-4f2a69fdacdf",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-293": {
+    "group": "A0",
+    "display": 128,
+    "raw": 18,
+    "uuid": "f9ea3aa4-2ebb-4e49-a2d7-9f31de04bfb3",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-294": {
+    "group": "B",
+    "display": 103,
+    "raw": 292,
+    "uuid": "88d172dc-71ce-4ea8-b5db-84228dac92eb",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-295": {
+    "group": "A",
+    "display": 111,
+    "raw": 293,
+    "uuid": "37dc5612-fdaa-492a-8f0a-3548ab83f6c1",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-296": {
+    "group": "A0",
+    "display": 180,
+    "raw": 182,
+    "uuid": "c363a179-1764-428c-8e19-007616751702",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-297": {
+    "group": "A0",
+    "display": 151,
+    "raw": 297,
+    "uuid": "04ec5f4d-4f83-48f2-8a76-e8ee1383af91",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-298": {
+    "group": "A",
+    "display": 108,
+    "raw": 172,
+    "uuid": "5ed7706f-641a-4bac-8255-3c32126695db",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-299": {
+    "group": "A0",
+    "display": 191,
+    "raw": 303,
+    "uuid": "a76b10a8-94d2-41ba-bbee-63e60acb32a8",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-300": {
+    "group": "A0",
+    "display": 175,
+    "raw": 300,
+    "uuid": "0a478009-ea48-4d70-9e67-2cac8afb6077",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-301": {
+    "group": "A0",
+    "display": 105,
+    "raw": 50,
+    "uuid": "7c47beb3-8d16-4d79-a73c-e7c2282b44f3",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-302": {
+    "group": "A",
+    "display": 186,
+    "raw": 102,
+    "uuid": "018cf020-8423-4bf6-af07-2fb595b931c1",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-303": {
+    "group": "A",
+    "display": 168,
+    "raw": 21,
+    "uuid": "7f6d19bc-29c1-4fbb-9355-05534d89d1a6",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-304": {
+    "group": "A0",
+    "display": 174,
+    "raw": 260,
+    "uuid": "287c0baf-2d9c-430a-84d3-9a2514ef505b",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-305": {
+    "group": "B",
+    "display": 174,
+    "raw": 260,
+    "uuid": "69273460-f8c8-4abd-8879-4266f7c142a0",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-306": {
+    "group": "A",
+    "display": 154,
+    "raw": 98,
+    "uuid": "f180c871-337a-4db8-a47f-af8ef0601f21",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-307": {
+    "group": "B",
+    "display": 134,
+    "raw": 256,
+    "uuid": "16bcef9f-1242-4f0e-b775-e9b92f59e8a2",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-308": {
+    "group": "B",
+    "display": 147,
+    "raw": 138,
+    "uuid": "9a933f19-df21-4e68-be8a-fe831b371f9f",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-309": {
+    "group": "A0",
+    "display": 71,
+    "raw": 289,
+    "uuid": "2087c89a-0f27-4e83-bdbb-1c8f2c5264fb",
+    "transfer_no": 0,
+    "official_reward": 0.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-310": {
+    "group": "A",
+    "display": 177,
+    "raw": 62,
+    "uuid": "7531c9f5-36b7-4824-b78e-64d1e5aaa28c",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-311": {
+    "group": "B",
+    "display": 105,
+    "raw": 50,
+    "uuid": "dec378b7-22da-4c7f-8bb9-851d4b1d0960",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 0
+  },
+  "SL-312": {
+    "group": "A0",
+    "display": 129,
+    "raw": 59,
+    "uuid": "aca37573-81cf-4f27-ba87-0764ad906e3d",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-313": {
+    "group": "A0",
+    "display": 141,
+    "raw": 216,
+    "uuid": "73062a9c-9c73-472d-bce1-07b1bb823ef8",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-314": {
+    "group": "B",
+    "display": 143,
+    "raw": 296,
+    "uuid": "3b0eac99-cabb-4688-99e5-9d999eb69171",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  },
+  "SL-315": {
+    "group": "A0",
+    "display": 179,
+    "raw": 141,
+    "uuid": "059ebfc3-db7b-4961-b373-b26f6d2f7a49",
+    "transfer_no": 0,
+    "official_reward": 1.0,
+    "customer": "C1001",
+    "overdue_at_start": 1
+  }
+}

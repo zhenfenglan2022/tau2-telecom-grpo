@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   stats:
-    name: stats, splits and reports (pytest only)
+    name: stats, splits, reports and v2.0 tables (pytest + NumPy)
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -18,10 +18,12 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: Install pytest
-        run: python -m pip install pytest==9.2.0
+      - name: Install pytest and NumPy
+        run: python -m pip install pytest==9.2.0 numpy==2.3.5
       - name: Recompute the multi-caliber tables
         run: python scripts/audit_tables.py
+      - name: Recompute the v2.0 tables from the per-episode labels
+        run: python scripts/t03_tables.py
       - name: Unit tests
         run: >-
           python -m pytest -q
@@ -33,6 +35,17 @@ jobs:
           tests/test_per_task_table.py
           tests/test_report_scripts.py
           tests/test_split_core.py
+          tests/test_t03_tables.py
+      - name: Unit tests of the stop-loss code, its audit script and the BFCL scorer
+        working-directory: vendor/stoploss
+        run: >-
+          python -m pytest -q
+          bfcl/test_score_bfcl.py
+          tests/test_audit_compliance.py
+          tests/test_compare_runs.py
+          tests/test_evalstats.py
+          tests/test_evalstats_stratified.py
+          tests/test_report_scripts.py
 
   loss:
     name: GRPO loss and KL estimators (CPU torch)

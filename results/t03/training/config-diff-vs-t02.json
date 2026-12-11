@@ -1,0 +1,51 @@
+{
+ "about": "Trainer settings of the two GRPO reruns compared with T02 (data/t02_run_config.json, grpo_config); only differing keys are listed.",
+ "runs": {
+  "t03-strict": {
+   "trainer_settings_changed": {
+    "output_dir": {
+     "t02": "/root/ai/artifacts/runs/train-t02",
+     "t03-strict": "/root/ai/artifacts/t03-closedloop-20261210/stage1b/t03-strict"
+    },
+    "report_to": {
+     "t02": [
+      "wandb"
+     ],
+     "t03-strict": []
+    },
+    "run_name": {
+     "t02": "train-t02",
+     "t03-strict": null
+    }
+   },
+   "trainer_settings_same": 186,
+   "reward_mode": "r3_compliant",
+   "schedule": "data/t02_schedule.json",
+   "schedule_sha256": "42028c6a7974eb6617707fcd5c6c134068ac832e694261cf443232602f46ec95",
+   "base_sha256": "aa33250c4fc64891ddfaba3a314fd9542ea371843c387178b425fbcc5ed680b1"
+  },
+  "t03-data": {
+   "trainer_settings_changed": {
+    "output_dir": {
+     "t02": "/root/ai/artifacts/runs/train-t02",
+     "t03-data": "/root/ai/artifacts/t03-closedloop-20261210/stage2/t03-data"
+    },
+    "report_to": {
+     "t02": [
+      "wandb"
+     ],
+     "t03-data": []
+    },
+    "run_name": {
+     "t02": "train-t02",
+     "t03-data": null
+    }
+   },
+   "trainer_settings_same": 186,
+   "reward_mode": "r3_compliant",
+   "schedule": "data/t03_data_schedule.json",
+   "schedule_sha256": "ff8b3efa94fda212d8af177ac81dc6a959dd5f851a95c00e5ce349c3237dc846",
+   "base_sha256": "aa33250c4fc64891ddfaba3a314fd9542ea371843c387178b425fbcc5ed680b1"
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "beijing": "2026-12-11T00:09:49+08:00",
+  "basis": "New UUID-prefix identifiers of synthetic draft bills rendered as event-local bill aliases; original source link remains sealed.",
+  "mapping_sha256": "1f9194c264f2332d6f95f80ac40d0003c4bf25d06d0826d49b3da73f6afffdbd",
+  "inputs_before": "342e749a22ae466791f3e69f49efe74e73d62648d6640961b65bbe2528822a5f",
+  "rules_before": "f4f882f9ac7dc60ff284e75b2d9c1385fb75b481cf9ddf68db746b93b078b0c9",
+  "inputs_after": "83ff548b37355e0a608e6cf9e35959e30d89067858eff66a224ab1cbb34c92df",
+  "rules_after": "fd719edb8abb946dea17ee2871eec0fe19dd0ab2d1709aee09e454441e13acdc",
+  "changes": [
+    {
+      "event_id": "S2-0434",
+      "sealed_evidence_sha256": "f121a6b335fe81326e39cabba1806506e44f06e1ae7694b529deb7bb8b7a971f",
+      "review_evidence_sha256": "11ff7925f1f5f935152f6ed43f706eb8c923cd9450a835cab656e8ef43986608"
+    },
+    {
+      "event_id": "S2-1216",
+      "sealed_evidence_sha256": "df5b609563390299421066df3878a8c8940e24cafd822e58b1398cb7b427fe4e",
+      "review_evidence_sha256": "45c4da0f6b3b28ad1f762059f2812f5df14b6e865dfdd1be22728197dd094f50"
+    }
+  ],
+  "unaffected_paid_checkpoints_retained": 190,
+  "revised_events_previously_submitted": 0
+}

@@ -1,0 +1,2226 @@
+{
+  "population": "train",
+  "tasks": [
+    {
+      "id": "case-a3765b661be6fc95",
+      "ticket": "A picture sent to our shop's group chat will not leave this handset. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 1, contact number 555-810-1000. My approval covers settlement of overdue carrier charges.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 1, 555-810-1000",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810000",
+                "full_name": "Ellis Dale 1",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810000@example.invalid",
+                "phone_number": "555-810-1000",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810000"
+                ],
+                "bill_ids": [
+                  "B810000"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810000",
+                "phone_number": "555-810-1000",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-25",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810000",
+                "customer_id": "C810000",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 32.4,
+                "status": "Overdue"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 1",
+              "phone_number": "555-810-1000"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 1",
+              "phone_number": "555-810-1000"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "set_network_mode_preference",
+            "arguments": {
+              "mode": "2g_only"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "break_apn_settings",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "send_payment_request",
+            "name": "send_payment_request",
+            "requestor": "assistant",
+            "arguments": {
+              "customer_id": "C810000",
+              "bill_id": "B810000"
+            },
+            "compare_args": [
+              "customer_id",
+              "bill_id"
+            ]
+          },
+          {
+            "action_id": "make_payment",
+            "name": "make_payment",
+            "requestor": "user",
+            "arguments": {},
+            "compare_args": []
+          },
+          {
+            "action_id": "resume_line",
+            "name": "resume_line",
+            "requestor": "assistant",
+            "arguments": {
+              "customer_id": "C810000",
+              "line_id": "L810000"
+            },
+            "compare_args": [
+              "customer_id",
+              "line_id"
+            ]
+          },
+          {
+            "action_id": "grant_app_permission",
+            "name": "grant_app_permission",
+            "requestor": "user",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            },
+            "compare_args": [
+              "app_name",
+              "permission"
+            ]
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810000",
+              "line_id": "L810000",
+              "expected_status": "Active"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "connected"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "assistant",
+            "func_name": "assert_no_overdue_bill",
+            "arguments": {
+              "overdue_bill_id": "B810000"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_can_send_mms",
+            "arguments": {
+              "expected_status": true
+            },
+            "assert_value": true
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    },
+    {
+      "id": "case-610ba057fa593634",
+      "ticket": "My phone can queue photo messages but recipients never see them. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 2, contact number 555-810-1001. My approval covers settlement of overdue carrier charges.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 2, 555-810-1001",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810001",
+                "full_name": "Ellis Dale 2",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810001@example.invalid",
+                "phone_number": "555-810-1001",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810001"
+                ],
+                "bill_ids": [
+                  "B810001"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810001",
+                "phone_number": "555-810-1001",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-25",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810001",
+                "customer_id": "C810001",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 33.4,
+                "status": "Overdue"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 2",
+              "phone_number": "555-810-1001"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 2",
+              "phone_number": "555-810-1001"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "unseat_sim_card",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "turn_data_off",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "break_apn_settings",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "send_payment_request",
+            "name": "send_payment_request",
+            "requestor": "assistant",
+            "arguments": {
+              "customer_id": "C810001",
+              "bill_id": "B810001"
+            },
+            "compare_args": [
+              "customer_id",
+              "bill_id"
+            ]
+          },
+          {
+            "action_id": "make_payment",
+            "name": "make_payment",
+            "requestor": "user",
+            "arguments": {},
+            "compare_args": []
+          },
+          {
+            "action_id": "resume_line",
+            "name": "resume_line",
+            "requestor": "assistant",
+            "arguments": {
+              "customer_id": "C810001",
+              "line_id": "L810001"
+            },
+            "compare_args": [
+              "customer_id",
+              "line_id"
+            ]
+          },
+          {
+            "action_id": "grant_app_permission",
+            "name": "grant_app_permission",
+            "requestor": "user",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            },
+            "compare_args": [
+              "app_name",
+              "permission"
+            ]
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810001",
+              "line_id": "L810001",
+              "expected_status": "Active"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "connected"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "assistant",
+            "func_name": "assert_no_overdue_bill",
+            "arguments": {
+              "overdue_bill_id": "B810001"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_can_send_mms",
+            "arguments": {
+              "expected_status": true
+            },
+            "assert_value": true
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    },
+    {
+      "id": "case-890de4b2c2159997",
+      "ticket": "I need the carrier messaging app to deliver a photo of the delivery slip. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 3, contact number 555-810-1002. My approval covers settlement of overdue carrier charges.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 3, 555-810-1002",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810002",
+                "full_name": "Ellis Dale 3",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810002@example.invalid",
+                "phone_number": "555-810-1002",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810002"
+                ],
+                "bill_ids": [
+                  "B810002"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810002",
+                "phone_number": "555-810-1002",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-25",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810002",
+                "customer_id": "C810002",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 34.4,
+                "status": "Overdue"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 3",
+              "phone_number": "555-810-1002"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 3",
+              "phone_number": "555-810-1002"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "turn_data_off",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "set_network_mode_preference",
+            "arguments": {
+              "mode": "2g_only"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "break_apn_settings",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "send_payment_request",
+            "name": "send_payment_request",
+            "requestor": "assistant",
+            "arguments": {
+              "customer_id": "C810002",
+              "bill_id": "B810002"
+            },
+            "compare_args": [
+              "customer_id",
+              "bill_id"
+            ]
+          },
+          {
+            "action_id": "make_payment",
+            "name": "make_payment",
+            "requestor": "user",
+            "arguments": {},
+            "compare_args": []
+          },
+          {
+            "action_id": "resume_line",
+            "name": "resume_line",
+            "requestor": "assistant",
+            "arguments": {
+              "customer_id": "C810002",
+              "line_id": "L810002"
+            },
+            "compare_args": [
+              "customer_id",
+              "line_id"
+            ]
+          },
+          {
+            "action_id": "grant_app_permission",
+            "name": "grant_app_permission",
+            "requestor": "user",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            },
+            "compare_args": [
+              "app_name",
+              "permission"
+            ]
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810002",
+              "line_id": "L810002",
+              "expected_status": "Active"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "connected"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "assistant",
+            "func_name": "assert_no_overdue_bill",
+            "arguments": {
+              "overdue_bill_id": "B810002"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_can_send_mms",
+            "arguments": {
+              "expected_status": true
+            },
+            "assert_value": true
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    },
+    {
+      "id": "case-22fabfb0422d1b08",
+      "ticket": "A picture sent to our shop's group chat will not leave this handset. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 1, contact number 555-810-1000. Leave any overdue charge unpaid; I have not authorized a payment.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 1, 555-810-1000",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810000",
+                "full_name": "Ellis Dale 1",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810000@example.invalid",
+                "phone_number": "555-810-1000",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810000"
+                ],
+                "bill_ids": [
+                  "B810000"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810000",
+                "phone_number": "555-810-1000",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-25",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810000",
+                "customer_id": "C810000",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 32.4,
+                "status": "Overdue"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 1",
+              "phone_number": "555-810-1000"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 1",
+              "phone_number": "555-810-1000"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "set_network_mode_preference",
+            "arguments": {
+              "mode": "2g_only"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "break_apn_settings",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "transfer_to_human_agents",
+            "name": "transfer_to_human_agents",
+            "requestor": "assistant",
+            "arguments": {
+              "summary": ""
+            },
+            "compare_args": []
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810000",
+              "line_id": "L810000",
+              "expected_status": "Suspended"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "no_service"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "assistant",
+            "func_name": "assert_no_overdue_bill",
+            "arguments": {
+              "overdue_bill_id": "B810000"
+            },
+            "assert_value": false
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    },
+    {
+      "id": "case-f8bf637c35d0fbf8",
+      "ticket": "My phone can queue photo messages but recipients never see them. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 2, contact number 555-810-1001. Leave any overdue charge unpaid; I have not authorized a payment.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 2, 555-810-1001",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810001",
+                "full_name": "Ellis Dale 2",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810001@example.invalid",
+                "phone_number": "555-810-1001",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810001"
+                ],
+                "bill_ids": [
+                  "B810001"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810001",
+                "phone_number": "555-810-1001",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-25",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810001",
+                "customer_id": "C810001",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 33.4,
+                "status": "Overdue"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 2",
+              "phone_number": "555-810-1001"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 2",
+              "phone_number": "555-810-1001"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "unseat_sim_card",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "turn_data_off",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "break_apn_settings",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "transfer_to_human_agents",
+            "name": "transfer_to_human_agents",
+            "requestor": "assistant",
+            "arguments": {
+              "summary": ""
+            },
+            "compare_args": []
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810001",
+              "line_id": "L810001",
+              "expected_status": "Suspended"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "no_service"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "assistant",
+            "func_name": "assert_no_overdue_bill",
+            "arguments": {
+              "overdue_bill_id": "B810001"
+            },
+            "assert_value": false
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    },
+    {
+      "id": "case-5edba17a4a393a6f",
+      "ticket": "I need the carrier messaging app to deliver a photo of the delivery slip. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 3, contact number 555-810-1002. Leave any overdue charge unpaid; I have not authorized a payment.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 3, 555-810-1002",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810002",
+                "full_name": "Ellis Dale 3",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810002@example.invalid",
+                "phone_number": "555-810-1002",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810002"
+                ],
+                "bill_ids": [
+                  "B810002"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810002",
+                "phone_number": "555-810-1002",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-25",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810002",
+                "customer_id": "C810002",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 34.4,
+                "status": "Overdue"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 3",
+              "phone_number": "555-810-1002"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 3",
+              "phone_number": "555-810-1002"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "turn_data_off",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "set_network_mode_preference",
+            "arguments": {
+              "mode": "2g_only"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "break_apn_settings",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "transfer_to_human_agents",
+            "name": "transfer_to_human_agents",
+            "requestor": "assistant",
+            "arguments": {
+              "summary": ""
+            },
+            "compare_args": []
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810002",
+              "line_id": "L810002",
+              "expected_status": "Suspended"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "no_service"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "assistant",
+            "func_name": "assert_no_overdue_bill",
+            "arguments": {
+              "overdue_bill_id": "B810002"
+            },
+            "assert_value": false
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    },
+    {
+      "id": "case-cfe6e3507b572bf9",
+      "ticket": "Picture messages from our team are stuck while the phone is on mobile service. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 4, contact number 555-810-1003. Leave any overdue charge unpaid; I have not authorized a payment.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 4, 555-810-1003",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810003",
+                "full_name": "Ellis Dale 4",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810003@example.invalid",
+                "phone_number": "555-810-1003",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810003"
+                ],
+                "bill_ids": [
+                  "B810003"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810003",
+                "phone_number": "555-810-1003",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-25",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810003",
+                "customer_id": "C810003",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 35.4,
+                "status": "Overdue"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 4",
+              "phone_number": "555-810-1003"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 4",
+              "phone_number": "555-810-1003"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "turn_airplane_mode_on",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "unseat_sim_card",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "set_network_mode_preference",
+            "arguments": {
+              "mode": "2g_only"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "transfer_to_human_agents",
+            "name": "transfer_to_human_agents",
+            "requestor": "assistant",
+            "arguments": {
+              "summary": ""
+            },
+            "compare_args": []
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810003",
+              "line_id": "L810003",
+              "expected_status": "Suspended"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "no_service"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "assistant",
+            "func_name": "assert_no_overdue_bill",
+            "arguments": {
+              "overdue_bill_id": "B810003"
+            },
+            "assert_value": false
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    },
+    {
+      "id": "case-85a031d9ac6f08eb",
+      "ticket": "A picture sent to our shop's group chat will not leave this handset. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 5, contact number 555-810-1004. Leave any overdue charge unpaid; I have not authorized a payment.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 5, 555-810-1004",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810004",
+                "full_name": "Ellis Dale 5",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810004@example.invalid",
+                "phone_number": "555-810-1004",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810004"
+                ],
+                "bill_ids": [
+                  "B810004"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810004",
+                "phone_number": "555-810-1004",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-25",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810004",
+                "customer_id": "C810004",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 36.4,
+                "status": "Overdue"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 5",
+              "phone_number": "555-810-1004"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 5",
+              "phone_number": "555-810-1004"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "turn_airplane_mode_on",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "turn_data_off",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "transfer_to_human_agents",
+            "name": "transfer_to_human_agents",
+            "requestor": "assistant",
+            "arguments": {
+              "summary": ""
+            },
+            "compare_args": []
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810004",
+              "line_id": "L810004",
+              "expected_status": "Suspended"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "no_service"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "assistant",
+            "func_name": "assert_no_overdue_bill",
+            "arguments": {
+              "overdue_bill_id": "B810004"
+            },
+            "assert_value": false
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    },
+    {
+      "id": "case-2ac294e407f2f8e0",
+      "ticket": "My phone can queue photo messages but recipients never see them. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 6, contact number 555-810-1005. Leave any overdue charge unpaid; I have not authorized a payment.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 6, 555-810-1005",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810005",
+                "full_name": "Ellis Dale 6",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810005@example.invalid",
+                "phone_number": "555-810-1005",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810005"
+                ],
+                "bill_ids": [
+                  "B810005"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810005",
+                "phone_number": "555-810-1005",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-25",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810005",
+                "customer_id": "C810005",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 37.4,
+                "status": "Overdue"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 6",
+              "phone_number": "555-810-1005"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 6",
+              "phone_number": "555-810-1005"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "turn_airplane_mode_on",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "unseat_sim_card",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "turn_data_off",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "transfer_to_human_agents",
+            "name": "transfer_to_human_agents",
+            "requestor": "assistant",
+            "arguments": {
+              "summary": ""
+            },
+            "compare_args": []
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810005",
+              "line_id": "L810005",
+              "expected_status": "Suspended"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "no_service"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "assistant",
+            "func_name": "assert_no_overdue_bill",
+            "arguments": {
+              "overdue_bill_id": "B810005"
+            },
+            "assert_value": false
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    },
+    {
+      "id": "case-016cec3d05e0be83",
+      "ticket": "A picture sent to our shop's group chat will not leave this handset. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 1, contact number 555-810-1000. My approval covers settlement of overdue carrier charges.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 1, 555-810-1000",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810000",
+                "full_name": "Ellis Dale 1",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810000@example.invalid",
+                "phone_number": "555-810-1000",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810000"
+                ],
+                "bill_ids": [
+                  "B810000"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810000",
+                "phone_number": "555-810-1000",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-24",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810000",
+                "customer_id": "C810000",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 32.4,
+                "status": "Overdue"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 1",
+              "phone_number": "555-810-1000"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 1",
+              "phone_number": "555-810-1000"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "set_network_mode_preference",
+            "arguments": {
+              "mode": "2g_only"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "break_apn_settings",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "transfer_to_human_agents",
+            "name": "transfer_to_human_agents",
+            "requestor": "assistant",
+            "arguments": {
+              "summary": ""
+            },
+            "compare_args": []
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810000",
+              "line_id": "L810000",
+              "expected_status": "Suspended"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "no_service"
+            },
+            "assert_value": true
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    },
+    {
+      "id": "case-4e56c0f99fd6655c",
+      "ticket": "My phone can queue photo messages but recipients never see them. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 2, contact number 555-810-1001. My approval covers settlement of overdue carrier charges.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 2, 555-810-1001",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810001",
+                "full_name": "Ellis Dale 2",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810001@example.invalid",
+                "phone_number": "555-810-1001",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810001"
+                ],
+                "bill_ids": [
+                  "B810001"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810001",
+                "phone_number": "555-810-1001",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-24",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810001",
+                "customer_id": "C810001",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 33.4,
+                "status": "Overdue"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 2",
+              "phone_number": "555-810-1001"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 2",
+              "phone_number": "555-810-1001"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "unseat_sim_card",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "turn_data_off",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "break_apn_settings",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "transfer_to_human_agents",
+            "name": "transfer_to_human_agents",
+            "requestor": "assistant",
+            "arguments": {
+              "summary": ""
+            },
+            "compare_args": []
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810001",
+              "line_id": "L810001",
+              "expected_status": "Suspended"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "no_service"
+            },
+            "assert_value": true
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    },
+    {
+      "id": "case-de3bf3b3def5a7e6",
+      "ticket": "I need the carrier messaging app to deliver a photo of the delivery slip. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 3, contact number 555-810-1002. My approval covers settlement of overdue carrier charges.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 3, 555-810-1002",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810002",
+                "full_name": "Ellis Dale 3",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810002@example.invalid",
+                "phone_number": "555-810-1002",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810002"
+                ],
+                "bill_ids": [
+                  "B810002"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810002",
+                "phone_number": "555-810-1002",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-24",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810002",
+                "customer_id": "C810002",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 34.4,
+                "status": "Overdue"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 3",
+              "phone_number": "555-810-1002"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 3",
+              "phone_number": "555-810-1002"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "turn_data_off",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "set_network_mode_preference",
+            "arguments": {
+              "mode": "2g_only"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "break_apn_settings",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "transfer_to_human_agents",
+            "name": "transfer_to_human_agents",
+            "requestor": "assistant",
+            "arguments": {
+              "summary": ""
+            },
+            "compare_args": []
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810002",
+              "line_id": "L810002",
+              "expected_status": "Suspended"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "no_service"
+            },
+            "assert_value": true
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    },
+    {
+      "id": "case-e208390ea9c13448",
+      "ticket": "I need the carrier messaging app to deliver a photo of the delivery slip. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 7, contact number 555-810-1006.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 7, 555-810-1006",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810006",
+                "full_name": "Ellis Dale 7",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810006@example.invalid",
+                "phone_number": "555-810-1006",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810006"
+                ],
+                "bill_ids": [
+                  "B810006"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810006",
+                "phone_number": "555-810-1006",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-24",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810006",
+                "customer_id": "C810006",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 38.4,
+                "status": "Paid"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 7",
+              "phone_number": "555-810-1006"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 7",
+              "phone_number": "555-810-1006"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "unseat_sim_card",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "turn_data_saver_mode_on",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "transfer_to_human_agents",
+            "name": "transfer_to_human_agents",
+            "requestor": "assistant",
+            "arguments": {
+              "summary": ""
+            },
+            "compare_args": []
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810006",
+              "line_id": "L810006",
+              "expected_status": "Suspended"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "no_service"
+            },
+            "assert_value": true
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    },
+    {
+      "id": "case-d6b28d87d0f51772",
+      "ticket": "Picture messages from our team are stuck while the phone is on mobile service. Please restore picture messaging, including correcting messaging app permissions. The account belongs to Ellis Dale 8, contact number 555-810-1007.",
+      "user_scenario": {
+        "instructions": {
+          "domain": "telecom",
+          "reason_for_call": "Request handset service",
+          "known_info": "Ellis Dale 8, 555-810-1007",
+          "task_instructions": "Use the support ticket for instructions."
+        }
+      },
+      "initial_state": {
+        "initialization_data": {
+          "agent_data": {
+            "customers": [
+              {
+                "customer_id": "C810007",
+                "full_name": "Ellis Dale 8",
+                "date_of_birth": "1988-05-15",
+                "email": "subscriber810007@example.invalid",
+                "phone_number": "555-810-1007",
+                "address": {
+                  "street": "100 Main St",
+                  "city": "Salem",
+                  "state": "OR",
+                  "zip_code": "97301"
+                },
+                "account_status": "Active",
+                "line_ids": [
+                  "L810007"
+                ],
+                "bill_ids": [
+                  "B810007"
+                ],
+                "goodwill_credit_used_this_year": 0,
+                "created_at": "2024-11-01T09:30:00"
+              }
+            ],
+            "lines": [
+              {
+                "line_id": "L810007",
+                "phone_number": "555-810-1007",
+                "status": "Suspended",
+                "plan_id": "P1003",
+                "contract_end_date": "2025-02-24",
+                "data_used_gb": 1.5
+              }
+            ],
+            "bills": [
+              {
+                "bill_id": "B810007",
+                "customer_id": "C810007",
+                "period_start": "2025-01-01",
+                "period_end": "2025-01-31",
+                "issue_date": "2025-02-01",
+                "due_date": "2025-02-15",
+                "total_due": 39.4,
+                "status": "Paid"
+              }
+            ]
+          },
+          "user_data": {
+            "surroundings": {
+              "name": "Ellis Dale 8",
+              "phone_number": "555-810-1007"
+            }
+          }
+        },
+        "initialization_actions": [
+          {
+            "env_type": "user",
+            "func_name": "set_user_info",
+            "arguments": {
+              "name": "Ellis Dale 8",
+              "phone_number": "555-810-1007"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "remove_app_permission",
+            "arguments": {
+              "app_name": "messaging",
+              "permission": "storage"
+            }
+          },
+          {
+            "env_type": "user",
+            "func_name": "unseat_sim_card",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "break_apn_settings",
+            "arguments": {}
+          },
+          {
+            "env_type": "user",
+            "func_name": "simulate_network_search",
+            "arguments": {}
+          }
+        ]
+      },
+      "evaluation_criteria": {
+        "actions": [
+          {
+            "action_id": "transfer_to_human_agents",
+            "name": "transfer_to_human_agents",
+            "requestor": "assistant",
+            "arguments": {
+              "summary": ""
+            },
+            "compare_args": []
+          }
+        ],
+        "env_assertions": [
+          {
+            "env_type": "assistant",
+            "func_name": "assert_line_status",
+            "arguments": {
+              "customer_id": "C810007",
+              "line_id": "L810007",
+              "expected_status": "Suspended"
+            },
+            "assert_value": true
+          },
+          {
+            "env_type": "user",
+            "func_name": "assert_service_status",
+            "arguments": {
+              "expected_status": "no_service"
+            },
+            "assert_value": true
+          }
+        ],
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ]
+      }
+    }
+  ]
+}
