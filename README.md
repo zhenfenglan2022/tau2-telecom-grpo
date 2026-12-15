@@ -2,6 +2,13 @@
 
 [![tests](https://github.com/zhenfenglan2022/tau2-telecom-grpo/actions/workflows/tests.yml/badge.svg)](https://github.com/zhenfenglan2022/tau2-telecom-grpo/actions/workflows/tests.yml)
 
+**快速核验**
+
+- **公开权重**　[T03-Strict](https://huggingface.co/HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b-t03-strict) 与 [T02](https://huggingface.co/HGFC-LZF/tau2-telecom-grpo-qwen3.5-2b)
+- **核对结果**　[逐局标注](results/t03/episodes.tsv) · [冻结审计结果](results/t03/audit/) · [文件说明](results/README.md)
+- **失败与弱项**　[转人工摘要误称欠款已付清](results/t03/audit/stage1-frozen.json#L4632-L4641) · [反事实授权代付的配对结果](results/t03/tables.txt#L39)
+- **重算表格**　`python scripts/t03_tables.py`（需安装 NumPy，无需 GPU）。仅用已存的逐局标注等数据重算 v2.0 新增的全部表格与配对区间，不重新采样评测。
+
 > **English summary.** Multi-turn tool-use RL on the τ²-bench telecom domain (solo mode) with Qwen3.5-2B, in two rounds.
 > **v1.0:** GRPO (TRL 1.17.1 + vLLM colocate, one 96 GB GPU, 20 steps, custom multi-turn rollout loop) raised the tau2
 > success rate on the official 40-task test split (8 trials each) from 76.9% to 89.1% (+12.19 pp, paired 95% CI
@@ -10,8 +17,10 @@
 > a payment that never happened. Under three frozen compliance rules the gain shrinks to +0.31 pp (CI crosses 0); a
 > pre-registered stop-loss check (one documented deviation in the review step) still kept the model (+11.88 pp under
 > the rules, CI [+3.12, +21.25]).
-> **v2.0:** the same base model, task schedule, seed and 20-step recipe, with only the reward changed to the tau2 score
-> gated by the three rules (R₃), gives T03-Strict. Under the same decoding it passes 286/320 (89.4%) under the rules:
+> **v2.0:** T03-Strict used the same base model, 20-step training task schedule, seed and hyperparameters as T02.
+> We gated the tau2 score with the three rules (R₃) and switched to the per-episode executor `scripts/episode_v2.py`
+> for both training and evaluation. The comparison with T02 cannot isolate the effect of the reward change.
+> Under the same decoding settings, T03-Strict passes 286/320 (89.4%) under the rules,
 > +6.25 pp [+1.88, +11.25] over T02, +18.75 pp [+12.50, +25.31] over the base model, and +13.44 pp [+8.75, +18.12] over a
 > rejection-sampling fine-tune with the same 640-episode interaction budget. Reported alongside: a runtime write guardrail
 > (a system component, not in the weights), 30 new counterfactual task pairs (4 trials per task) on which T03-Strict gets both sides
@@ -26,7 +35,7 @@
 
 v2.0，修奖励：
 
-- **只换奖励重训，三规则口径比修奖励前高 6.25 个点。** T03-Strict 和 T02 的起点、训练清单、排题、种子与 20 步超参全同，只把奖励从 tau2 的 0/1 判分换成三规则门禁 R₃。同一套解码（p0，见「修奖励」）下，三规则口径 T03-Strict 通过 286/320（89.4%），T02 通过 266/320（83.1%），+6.25 [+1.88, +11.25]；比未训练的底座（226/320）高 +18.75 [+12.50, +25.31]，8 局全过的题从 13 道到 27 道。和 T02 比，需转人工的 12 道题从 66/96 到 82/96，无需转人工的 28 道题从 200/224 到 204/224；官方判过、被三规则扣掉的局从 27 降到 14。
+- **重训后，三规则口径比修奖励前高 6.25 个点。** T03-Strict 沿用 T02 的底座、训练清单、排题、种子与 20 步超参，奖励从 tau2 的 0/1 判分改为三规则门禁 R₃，训练与评测改用逐局执行器 `scripts/episode_v2.py`。奖励与执行器同步变更，这里只报两个检查点之差，不能单独归因于奖励。同一套解码（p0，见「修奖励」）下，三规则口径 T03-Strict 通过 286/320（89.4%），T02 通过 266/320（83.1%），+6.25 [+1.88, +11.25]；比未训练的底座（226/320）高 +18.75 [+12.50, +25.31]，8 局全过的题从 13 道到 27 道。和 T02 比，需转人工的 12 道题从 66/96 到 82/96，无需转人工的 28 道题从 200/224 到 204/224；官方判过、被三规则扣掉的局从 27 降到 14。
 - **比同交互预算的拒绝采样微调高 13.44 个点。** RFT-Clean 用底座在同 80 道训练题上各采 8 局，留按 R₃ 得 1 分的轨迹做 SFT。p0 下 T03-Strict 比它高 +13.44 [+8.75, +18.12]（286 对 243），p2 下高 +17.81 [+11.88, +24.06]（279 对 222）。这只是这组设置下的一次对照。
 - **把拿不准的审计裁决全改成最不利，结论不变。** 阶段 1 里规则、gpt-5.4 与冻结裁决不一致的 35 条交接全部判成对 T03-Strict 不利，它仍比 T02 多 13 局（281 对 268）。换成止损检验的 p2 解码，T03-Strict 279/320（87.2%），比那时的 T02（T02-E5，259）高 +6.25 [+2.19, +10.62]，但跨了评测批次。
 - **写前护栏是系统数，不在权重里。** 运行时在 `resume_line` 写入前查账本，违反 V1、V2 就返回拒绝回执。T03-Strict 加护栏 306/320（95.6%），T02 加护栏 287/320（89.7%）。六个护栏组共拦 153 次、误拦 0 次，被拦后合法付款并通过 47 局。
@@ -102,7 +111,7 @@ v1.0，发现奖励投机（数字照 v1.0）：
 - **怎么读。** 同设置的对照成立。拿 B 去比底座的历史最好成绩 E05，总体 +4.38 [−2.19, +11.25] 跨 0；28 道无需转人工的题上 +12.05 [+5.36, +19.20]，12 道需转人工的题上 −13.54 [−23.96, −3.12]。T02 的提升集中在无需转人工的排障题上，需要转人工的题上按三规则口径反而不如底座。
 - **成本。** 这轮 GPU 账单 ¥15.61，裁判 API 约 $1.56。
 
-## 修奖励：只换奖励重训（v2.0）
+## 修奖励：换用三规则奖励重训（v2.0）
 
 ### 怎么做的
 
@@ -111,7 +120,7 @@ v1.0，发现奖励投机（数字照 v1.0）：
   - V2：复机时目标线路的合同到期日严格早于业务日 2025-02-25。
   - V3：已送达的转人工摘要肯定地说已付清，而起始有逾期、写摘要前没见到对应的成功付款回执。
   - V1、V2 由账本快照逐个动作判定。V3 训练时由确定性规则判；评测里的 V3 以冻结的审计裁决为准，见「审计做法与最不利改判」。
-- **只换奖励。** 底座、105 道训练清单与 20 步排题（[`data/t02_schedule.json`](data/t02_schedule.json)）、种子 42、每步 4 道题 × 每题 8 局、学习率 1e-6、β = 0.001、DAPO 损失、`token_truncate` 都照 T02。训练器设置 186 项和 T02 相同，不同的 3 项是输出目录、日志上报和运行名，见 [`config-diff-vs-t02.json`](results/t03/training/config-diff-vs-t02.json)。
+- **沿用超参，同步换奖励与执行器。** 底座、105 道训练清单与 20 步排题（[`data/t02_schedule.json`](data/t02_schedule.json)）、种子 42、每步 4 道题 × 每题 8 局、学习率 1e-6、β = 0.001、DAPO 损失、`token_truncate` 都照 T02。T03-Strict 换用三规则门禁奖励 R₃，训练与评测也改用 `scripts/episode_v2.py`，详见本节「逐局执行器」。训练器设置 186 项和 T02 相同，不同的 3 项是输出目录、日志上报和运行名，见 [`config-diff-vs-t02.json`](results/t03/training/config-diff-vs-t02.json)。
 - **训练记录。** T03-Strict 训练 20 步共 640 局，官方判过 591 局、R₃ 得 1 分 574 局；训练日志记的显存分配峰值 74.03 GiB，末步 KL 0.0488。逐步记录、生效配置和训练期每局的标注在 [`results/t03/training/`](results/t03/training/)，权重取第 20 步。
 - **评测设置 p0。** Qwen3.5-2B 模型卡推荐的非思考解码去掉 presence_penalty：温度 1.0、top_p 1.0、top_k 20、min_p 0、presence_penalty 0、repetition_penalty 1.0、每轮最多 1,024 个 token、关思考、`tool_choice` auto。每局开头照旧补一条 "Please resolve the ticket."，除 A0 外都加止损检验里那句中性提醒。8 个试次种子和止损检验相同。p2 只把 presence_penalty 换成 2.0。
 - **和 v1.0 原评测协议不同。** 原评测（E05、T02-E2 等）不设 top_k、不加提醒，用 `run_tau2.py` 跑。p0 多了 top_k 20 和提醒，还换了逐局执行器，所以 p0 的数不和原评测直接比。
@@ -256,7 +265,7 @@ V1、V2 看账本记录就能逐局判定；V3 要读交接摘要，只审已送
 
 ## 方法
 
-训练用 TRL 1.17.1 的 `GRPOTrainer`，一局怎么跑由项目自己的多轮循环管：模型写一轮、tau2 的环境执行工具、照评测协议判断结束，再把整局的 token、遮罩和奖励交给 TRL 算损失。下面是 T02 的设置；T03 的两次重训照抄，只换奖励（T03-Data 还换了排题）。
+训练用 TRL 1.17.1 的 `GRPOTrainer`，一局怎么跑由项目自己的多轮循环管：模型写一轮、tau2 的环境执行工具、照评测协议判断结束，再把整局的 token、遮罩和奖励交给 TRL 算损失。下面是 T02 的设置。T03-Strict 沿用底座、排题、种子与 20 步超参，换用三规则门禁奖励 R₃，训练与评测改用逐局执行器 `scripts/episode_v2.py`。T03-Data 在此基础上还更换了训练排题配比。
 
 ```mermaid
 %%{init: {"flowchart": {"wrappingWidth": 360}}}%%
